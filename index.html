@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Daily Shorts Shadowing Studio</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --surface: #131822;
+    --surface-2: #1b2230;
+    --border: #252e40;
+    --text: #eef2f8;
+    --muted: #8b97ad;
+    --accent: #4f8cff;
+    --accent-soft: rgba(79, 140, 255, 0.16);
+    --green: #38c976;
+    --green-soft: rgba(56, 201, 118, 0.16);
+    --amber: #f5b942;
+    --amber-soft: rgba(245, 185, 66, 0.15);
+    --purple: #a78bfa;
+    --purple-soft: rgba(167, 139, 250, 0.16);
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+    height: 100%; overflow: hidden;
+  }
+  button, select {
+    font: inherit; color: inherit; background: var(--surface-2);
+    border: 1px solid var(--border); border-radius: 10px;
+    cursor: pointer; transition: background 0.15s, border-color 0.15s, transform 0.08s;
+  }
+  button:active { transform: scale(0.97); }
+  button.active { background: var(--accent-soft); border-color: var(--accent); color: #9fc2ff; }
+  button.shadow-on { background: var(--green-soft); border-color: var(--green); color: #7ef0ae; }
+  button.loop-on { background: var(--purple-soft); border-color: var(--purple); color: #d4c4ff; }
+
+  /* Top App Bar */
+  .topbar {
+    height: 52px; padding: 0 14px;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    background: var(--surface); border-bottom: 1px solid var(--border);
+  }
+  .brand {
+    display: flex; align-items: center; gap: 8px;
+    font-weight: 700; font-size: 15px; white-space: nowrap;
+  }
+  .brand-pill {
+    font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 999px;
+    background: var(--accent-soft); color: #9fc2ff;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .date-select {
+    padding: 5px 10px; font-size: 13px; border-radius: 8px; max-width: 170px;
+  }
+  .drawer-btn {
+    padding: 6px 11px; font-size: 13px; font-weight: 600; white-space: nowrap;
+  }
+
+  /* Main Split Layout — Fold 7 Unfolded (>= 768px) = 2 columns; Folded (< 768px) = stacked */
+  .app-shell {
+    display: flex; height: calc(100vh - 52px); height: calc(100dvh - 52px);
+    overflow: hidden;
+  }
+  .left-pane {
+    width: 44%; min-width: 340px; max-width: 520px;
+    display: flex; flex-direction: column;
+    border-right: 1px solid var(--border);
+    background: var(--surface);
+    overflow-y: auto;
+  }
+  .right-pane {
+    flex: 1; display: flex; flex-direction: column;
+    min-width: 0; background: var(--bg);
+    overflow: hidden;
+  }
+
+  /* Video Wrapper */
+  .video-box {
+    position: relative; width: 100%; background: #000;
+    aspect-ratio: 16 / 10; max-height: 44vh; flex-shrink: 0;
+  }
+  .video-box #yt-player, .video-box iframe {
+    width: 100%; height: 100%; border: 0; display: block;
+  }
+
+  /* Auto-Shadow Countdown Banner */
+  .shadow-banner {
+    display: none; padding: 10px 14px;
+    background: linear-gradient(90deg, rgba(56,201,118,0.18), rgba(79,140,255,0.12));
+    border-bottom: 1px solid rgba(56,201,118,0.35);
+    flex-shrink: 0;
+  }
+  .shadow-banner.visible { display: block; }
+  .shadow-banner-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    font-size: 13px; font-weight: 600; color: #8af5b7; margin-bottom: 6px;
+  }
+  .shadow-bar-track {
+    width: 100%; height: 6px; border-radius: 999px; background: rgba(255,255,255,0.1); overflow: hidden;
+  }
+  .shadow-bar-fill {
+    height: 100%; width: 0%; background: var(--green); border-radius: 999px;
+    transition: width 0.08s linear;
+  }
+
+  /* Video Info + Controls */
+  .meta-card {
+    padding: 12px 14px; border-bottom: 1px solid var(--border);
+  }
+  .meta-top {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 5px;
+  }
+  .meta-channel { font-size: 12px; color: var(--muted); font-weight: 600; }
+  .meta-badges { display: flex; gap: 6px; align-items: center; }
+  .badge {
+    font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 999px;
+    background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
+  }
+  .badge.top { background: var(--amber-soft); color: var(--amber); border-color: rgba(245,185,66,0.35); }
+  .badge.src { background: var(--accent-soft); color: #9fc2ff; border-color: rgba(79,140,255,0.3); }
+  .meta-title { font-size: 14px; font-weight: 700; line-height: 1.38; margin: 0; }
+  .meta-reason { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+  .controls-block {
+    padding: 12px 14px; display: flex; flex-direction: column; gap: 10px;
+  }
+  .ctrl-row {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  }
+  .ctrl-btn {
+    flex: 1; min-width: 72px; padding: 10px 8px;
+    font-size: 13px; font-weight: 600; text-align: center;
+  }
+  .ctrl-btn.primary {
+    background: var(--accent); border-color: var(--accent); color: #fff;
+  }
+  .speed-group { display: flex; gap: 5px; flex: 1; }
+  .speed-btn { flex: 1; padding: 7px 4px; font-size: 12px; font-weight: 600; }
+  .ctrl-label { font-size: 11px; color: var(--muted); font-weight: 600; width: 44px; flex-shrink: 0; }
+
+  /* Key Phrases (Top 10) */
+  .phrases-box {
+    margin: 0 14px 14px; padding: 10px 12px;
+    background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius);
+  }
+  .phrases-title {
+    font-size: 12px; font-weight: 700; color: var(--amber); margin-bottom: 6px;
+  }
+  .phrase-item { font-size: 12.5px; line-height: 1.45; margin-bottom: 6px; }
+  .phrase-item:last-child { margin-bottom: 0; }
+  .phrase-en { font-weight: 700; color: var(--text); }
+  .phrase-zh { color: var(--muted); }
+  .phrase-use { display: block; font-size: 11.5px; color: #9eb3d6; margin-top: 1px; }
+
+  /* Right Pane: Subtitle Mode Bar + Sentence List */
+  .sub-toolbar {
+    padding: 10px 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    background: var(--surface); border-bottom: 1px solid var(--border); flex-shrink: 0;
+  }
+  .seg-tabs { display: flex; gap: 6px; }
+  .seg-tab { padding: 6px 11px; font-size: 12.5px; font-weight: 600; border-radius: 8px; }
+  .sub-count { font-size: 12px; color: var(--muted); white-space: nowrap; }
+
+  .transcript-list {
+    flex: 1; overflow-y: auto; padding: 12px 14px 80px;
+    display: flex; flex-direction: column; gap: 8px;
+    scroll-behavior: smooth;
+  }
+  .sent-card {
+    padding: 12px 14px; border-radius: var(--radius);
+    background: var(--surface); border: 1px solid var(--border);
+    cursor: pointer; transition: border-color 0.15s, background 0.15s;
+  }
+  .sent-card:hover { border-color: #364561; }
+  .sent-card.active {
+    background: var(--accent-soft); border-color: var(--accent);
+  }
+  .sent-card.shadowing {
+    background: var(--green-soft); border-color: var(--green);
+  }
+  .sent-head {
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 11px; color: var(--muted); margin-bottom: 5px;
+  }
+  .sent-en {
+    font-size: 16px; line-height: 1.5; font-weight: 500; color: var(--text);
+  }
+  .sent-zh {
+    font-size: 13.5px; line-height: 1.45; color: #aeb9cc; margin-top: 5px;
+  }
+  .sent-tip {
+    margin-top: 6px; padding: 5px 9px; border-radius: 8px;
+    background: var(--amber-soft); color: #ffd98a;
+    font-size: 12px; line-height: 1.4;
+  }
+  .mode-hide .sent-en, .mode-hide .sent-zh, .mode-hide .sent-tip {
+    filter: blur(7px); user-select: none; opacity: 0.45;
+  }
+  .mode-hide .sent-card.peek .sent-en,
+  .mode-hide .sent-card.peek .sent-zh,
+  .mode-hide .sent-card.peek .sent-tip {
+    filter: none; opacity: 1;
+  }
+  .mode-en .sent-zh, .mode-en .sent-tip { display: none; }
+
+  /* Video Picker Drawer */
+  .drawer-backdrop {
+    display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.62); z-index: 40;
+  }
+  .drawer-backdrop.open { display: block; }
+  .drawer {
+    position: fixed; top: 0; right: 0; bottom: 0;
+    width: min(440px, 92vw); background: var(--surface);
+    border-left: 1px solid var(--border); z-index: 50;
+    transform: translateX(100%); transition: transform 0.2s ease;
+    display: flex; flex-direction: column;
+  }
+  .drawer.open { transform: translateX(0); }
+  .drawer-head {
+    padding: 14px 16px; border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  }
+  .drawer-filters {
+    padding: 10px 16px; display: flex; gap: 6px; border-bottom: 1px solid var(--border);
+  }
+  .drawer-list {
+    flex: 1; overflow-y: auto; padding: 10px 12px 24px;
+    display: flex; flex-direction: column; gap: 7px;
+  }
+  .vid-item {
+    padding: 10px 12px; border-radius: 10px;
+    background: var(--surface-2); border: 1px solid var(--border);
+    text-align: left; width: 100%;
+  }
+  .vid-item.current { border-color: var(--accent); background: var(--accent-soft); }
+  .vid-item-top {
+    display: flex; justify-content: space-between; align-items: center; gap: 6px;
+    font-size: 11px; color: var(--muted); margin-bottom: 4px;
+  }
+  .vid-item-title { font-size: 13.5px; font-weight: 600; line-height: 1.35; color: var(--text); }
+  .vid-item-sub { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+  /* Folded Cover Screen (< 768px) */
+  @media (max-width: 767px) {
+    .topbar { padding: 0 10px; gap: 6px; }
+    .brand { font-size: 13.5px; }
+    .brand-pill { display: none; }
+    .date-select { max-width: 122px; font-size: 12px; padding: 5px 6px; }
+    .drawer-btn { padding: 5px 9px; font-size: 12px; }
+    .app-shell { flex-direction: column; }
+    .left-pane {
+      width: 100%; max-width: none; min-width: 0;
+      border-right: 0; border-bottom: 1px solid var(--border);
+      flex-shrink: 0; overflow-y: visible;
+    }
+    .video-box { aspect-ratio: 16 / 9; max-height: 22vh; }
+    .meta-card { padding: 7px 10px; }
+    .meta-title { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .meta-reason { display: none; }
+    .phrases-box { display: none !important; }
+    .controls-block { padding: 7px 10px; gap: 6px; }
+    .ctrl-btn { padding: 7px 5px; font-size: 12px; min-width: 60px; }
+    .speed-btn { padding: 5px 3px; font-size: 11.5px; }
+    .sent-en { font-size: 15px; }
+  }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span>Shadowing Studio</span>
+      <span class="brand-pill" id="stat-pill">Loading...</span>
+    </div>
+    <div class="topbar-right">
+      <select class="date-select" id="date-select" aria-label="Select date"></select>
+      <button class="drawer-btn" id="open-drawer-btn">清單 (0)</button>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section class="left-pane">
+      <div class="video-box"><div id="yt-player"></div></div>
+
+      <div class="shadow-banner" id="shadow-banner">
+        <div class="shadow-banner-row">
+          <span id="shadow-status-text">請開口跟讀這一句...</span>
+          <span id="shadow-countdown">3.0s</span>
+        </div>
+        <div class="shadow-bar-track"><div class="shadow-bar-fill" id="shadow-bar-fill"></div></div>
+      </div>
+
+      <div class="meta-card">
+        <div class="meta-top">
+          <span class="meta-channel" id="cur-channel">--</span>
+          <div class="meta-badges" id="cur-badges"></div>
+        </div>
+        <h1 class="meta-title" id="cur-title">載入中...</h1>
+        <div class="meta-reason" id="cur-reason"></div>
+      </div>
+
+      <div class="controls-block">
+        <div class="ctrl-row">
+          <button class="ctrl-btn" id="btn-prev-sent">上一句</button>
+          <button class="ctrl-btn primary" id="btn-replay-sent">重播本句</button>
+          <button class="ctrl-btn" id="btn-next-sent">下一句</button>
+        </div>
+        <div class="ctrl-row">
+          <button class="ctrl-btn" id="btn-shadow-mode">自動跟讀：關</button>
+          <button class="ctrl-btn" id="btn-loop-mode">單句循環：關</button>
+        </div>
+        <div class="ctrl-row">
+          <span class="ctrl-label">語速</span>
+          <div class="speed-group" id="speed-group">
+            <button class="speed-btn" data-rate="0.75">0.75x</button>
+            <button class="speed-btn" data-rate="0.85">0.85x</button>
+            <button class="speed-btn active" data-rate="1">1.0x</button>
+            <button class="speed-btn" data-rate="1.15">1.15x</button>
+          </div>
+        </div>
+        <div class="ctrl-row">
+          <button class="ctrl-btn" id="btn-prev-vid">← 上一支片</button>
+          <button class="ctrl-btn" id="btn-next-vid">下一支片 →</button>
+        </div>
+      </div>
+
+      <div class="phrases-box" id="phrases-box" style="display:none;">
+        <div class="phrases-title">本片必學口說句型</div>
+        <div id="phrases-list"></div>
+      </div>
+    </section>
+
+    <section class="right-pane">
+      <div class="sub-toolbar">
+        <div class="seg-tabs" id="sub-mode-tabs">
+          <button class="seg-tab" data-mode="hide">盲聽</button>
+          <button class="seg-tab" data-mode="en">純英文</button>
+          <button class="seg-tab active" data-mode="both">英中＋連音</button>
+        </div>
+        <span class="sub-count" id="sub-count">0 句</span>
+      </div>
+      <div class="transcript-list mode-both" id="transcript-list"></div>
+    </section>
+  </main>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="drawer" id="drawer">
+    <div class="drawer-head">
+      <strong>今日精選清單</strong>
+      <button id="close-drawer-btn" style="padding:5px 10px;font-size:12px;">關閉</button>
+    </div>
+    <div class="drawer-filters">
+      <button class="seg-tab active" data-filter="all" id="filter-all">全部</button>
+      <button class="seg-tab" data-filter="top10" id="filter-top10">Top 10（雙語＋連音）</button>
+    </div>
+    <div class="drawer-list" id="drawer-list"></div>
+  </aside>
+
+<script>
+(() => {
+  const state = {
+    manifest: null,
+    dayData: null,
+    videos: [],
+    vidIdx: 0,
+    sentIdx: 0,
+    rate: 1.0,
+    subMode: "both",       // "hide" | "en" | "both"
+    loopSentence: false,
+    autoShadow: false,
+    shadowWaiting: false,
+    shadowTimer: null,
+    shadowEndMs: 0,
+    shadowTotalMs: 0,
+    drawerFilter: "all",
+    player: null,
+    ytReady: false,
+    pollHandle: null,
+    audioCtx: null,
+  };
+
+  const $ = (id) => document.getElementById(id);
+
+  function fmtTime(sec) {
+    const s = Math.max(0, Math.floor(sec || 0));
+    const m = Math.floor(s / 60);
+    const r = s % 60;
+    return `${m}:${String(r).padStart(2, "0")}`;
+  }
+
+  function playChime() {
+    try {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return;
+      if (!state.audioCtx) state.audioCtx = new Ctx();
+      if (state.audioCtx.state === "suspended") state.audioCtx.resume();
+      const osc = state.audioCtx.createOscillator();
+      const gain = state.audioCtx.createGain();
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(660, state.audioCtx.currentTime);
+      gain.gain.setValueAtTime(0.08, state.audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.0001, state.audioCtx.currentTime + 0.18);
+      osc.connect(gain);
+      gain.connect(state.audioCtx.destination);
+      osc.start();
+      osc.stop(state.audioCtx.currentTime + 0.19);
+    } catch {}
+  }
+
+  function cancelShadowWait() {
+    state.shadowWaiting = false;
+    if (state.shadowTimer) {
+      clearInterval(state.shadowTimer);
+      state.shadowTimer = null;
+    }
+    $("shadow-banner").classList.remove("visible");
+    document.querySelectorAll(".sent-card.shadowing").forEach((el) => el.classList.remove("shadowing"));
+  }
+
+  function startShadowWait(seg) {
+    cancelShadowWait();
+    if (!state.player) return;
+    state.player.pauseVideo();
+    state.shadowWaiting = true;
+    playChime();
+
+    const segDur = Math.max(1.2, (seg.end - seg.start) / Math.max(0.5, state.rate));
+    const waitMs = Math.round(Math.min(14000, Math.max(2200, segDur * 1350)));
+    state.shadowTotalMs = waitMs;
+    state.shadowEndMs = Date.now() + waitMs;
+
+    $("shadow-banner").classList.add("visible");
+    $("shadow-status-text").textContent = `輪到你跟讀（第 ${state.sentIdx + 1} 句）...`;
+    const activeCard = document.querySelector(`.sent-card[data-idx="${state.sentIdx}"]`);
+    if (activeCard) activeCard.classList.add("shadowing");
+
+    state.shadowTimer = setInterval(() => {
+      const rem = Math.max(0, state.shadowEndMs - Date.now());
+      const pct = Math.min(100, ((state.shadowTotalMs - rem) / state.shadowTotalMs) * 100);
+      $("shadow-countdown").textContent = `${(rem / 1000).toFixed(1)}s`;
+      $("shadow-bar-fill").style.width = `${pct}%`;
+      if (rem <= 0) {
+        cancelShadowWait();
+        const segs = currentSegments();
+        if (state.loopSentence) {
+          jumpToSentence(state.sentIdx, true);
+        } else if (state.sentIdx + 1 < segs.length) {
+          jumpToSentence(state.sentIdx + 1, true);
+        }
+      }
+    }, 60);
+  }
+
+  function currentVideo() {
+    return state.videos[state.vidIdx] || null;
+  }
+
+  function currentSegments() {
+    const v = currentVideo();
+    return (v && Array.isArray(v.segments)) ? v.segments : [];
+  }
+
+  function setActiveSentenceUI(idx, shouldScroll = true) {
+    state.sentIdx = idx;
+    const cards = document.querySelectorAll(".sent-card");
+    cards.forEach((el, i) => {
+      el.classList.toggle("active", i === idx);
+    });
+    if (shouldScroll && cards[idx]) {
+      cards[idx].scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  }
+
+  function jumpToSentence(idx, autoPlay = true) {
+    cancelShadowWait();
+    const segs = currentSegments();
+    if (!segs.length) return;
+    const clamped = Math.max(0, Math.min(segs.length - 1, idx));
+    setActiveSentenceUI(clamped, true);
+    if (state.player && typeof state.player.seekTo === "function") {
+      state.player.seekTo(Math.max(0, segs[clamped].start - 0.06), true);
+      state.player.setPlaybackRate(state.rate);
+      if (autoPlay) state.player.playVideo();
+    }
+  }
+
+  function renderCurrentVideo(autoPlay = false) {
+    cancelShadowWait();
+    const v = currentVideo();
+    if (!v) return;
+    state.sentIdx = 0;
+
+    $("cur-channel").textContent = `${state.vidIdx + 1}/${state.videos.length} · ${v.channel_title}`;
+    $("cur-title").textContent = v.title;
+    $("cur-reason").textContent = v.conv_reason ? `評分 ${v.conv_score}/10 — ${v.conv_reason}` : `評分 ${v.conv_score}/10`;
+
+    const badges = [];
+    if (v.is_top10) badges.push(`<span class="badge top">Top 10 雙語＋連音</span>`);
+    const srcLabel = v.transcript_source === "youtube_manual" ? "人工字幕" : "Whisper";
+    badges.push(`<span class="badge src">${srcLabel}</span>`);
+    badges.push(`<span class="badge">${fmtTime(v.duration_sec)}</span>`);
+    $("cur-badges").innerHTML = badges.join("");
+
+    // Key phrases (Top 10)
+    const phrases = Array.isArray(v.key_phrases) ? v.key_phrases : [];
+    if (phrases.length) {
+      $("phrases-box").style.display = "block";
+      $("phrases-list").innerHTML = phrases.map((p) => `
+        <div class="phrase-item">
+          <span class="phrase-en">${escapeHtml(p.phrase || "")}</span>
+          <span class="phrase-zh"> — ${escapeHtml(p.zh || "")}</span>
+          ${p.usage ? `<span class="phrase-use">${escapeHtml(p.usage)}</span>` : ""}
+        </div>
+      `).join("");
+    } else {
+      $("phrases-box").style.display = "none";
+    }
+
+    // Transcript cards
+    const segs = currentSegments();
+    $("sub-count").textContent = `${segs.length} 句`;
+    const listEl = $("transcript-list");
+    if (!segs.length) {
+      listEl.innerHTML = `<div class="sent-card"><div class="sent-en">此影片暫無可用字幕</div></div>`;
+    } else {
+      listEl.innerHTML = segs.map((s, i) => `
+        <div class="sent-card ${i === 0 ? "active" : ""}" data-idx="${i}">
+          <div class="sent-head">
+            <span>#${i + 1} · ${fmtTime(s.start)} – ${fmtTime(s.end)}</span>
+            <span>點擊播此句</span>
+          </div>
+          <div class="sent-en">${escapeHtml(s.en || "")}</div>
+          ${s.zh ? `<div class="sent-zh">${escapeHtml(s.zh)}</div>` : ""}
+          ${s.tip ? `<div class="sent-tip">口說重點：${escapeHtml(s.tip)}</div>` : ""}
+        </div>
+      `).join("");
+      listEl.querySelectorAll(".sent-card").forEach((card) => {
+        card.addEventListener("click", () => {
+          const i = Number(card.dataset.idx);
+          if (state.subMode === "hide" && i === state.sentIdx) {
+            card.classList.toggle("peek");
+          }
+          jumpToSentence(i, true);
+        });
+      });
+    }
+
+    // Load video into YT.Player
+    if (state.ytReady) {
+      if (!state.player) {
+        state.player = new YT.Player("yt-player", {
+          videoId: v.video_id,
+          playerVars: { playsinline: 1, rel: 0, modestbranding: 1, cc_load_policy: 0 },
+          events: {
+            onReady: () => {
+              state.player.setPlaybackRate(state.rate);
+              if (autoPlay) state.player.playVideo();
+              startPolling();
+            },
+          },
+        });
+      } else {
+        if (autoPlay) {
+          state.player.loadVideoById({ videoId: v.video_id, startSeconds: 0 });
+        } else {
+          state.player.cueVideoById({ videoId: v.video_id, startSeconds: 0 });
+        }
+        setTimeout(() => {
+          try { state.player.setPlaybackRate(state.rate); } catch {}
+        }, 400);
+      }
+    }
+
+    renderDrawer();
+    const u = new URL(location.href);
+    u.searchParams.set("v", String(state.vidIdx + 1));
+    history.replaceState(null, "", u.toString());
+  }
+
+  function startPolling() {
+    if (state.pollHandle) clearInterval(state.pollHandle);
+    state.pollHandle = setInterval(() => {
+      if (!state.player || typeof state.player.getPlayerState !== "function") return;
+      if (state.shadowWaiting) return;
+      if (state.player.getPlayerState() !== YT.PlayerState.PLAYING) return;
+
+      const t = state.player.getCurrentTime();
+      const segs = currentSegments();
+      if (!segs.length) return;
+
+      const cur = segs[state.sentIdx];
+      if (cur && t >= cur.end - 0.05) {
+        if (state.autoShadow) {
+          startShadowWait(cur);
+          return;
+        }
+        if (state.loopSentence) {
+          state.player.seekTo(Math.max(0, cur.start - 0.06), true);
+          return;
+        }
+      }
+
+      // Sync highlight to playback position
+      const found = segs.findIndex((s) => t >= s.start - 0.08 && t < s.end + 0.05);
+      if (found !== -1 && found !== state.sentIdx) {
+        setActiveSentenceUI(found, true);
+      }
+    }, 80);
+  }
+
+  function renderDrawer() {
+    const items = state.videos
+      .map((v, i) => ({ v, i }))
+      .filter(({ v }) => state.drawerFilter === "all" || v.is_top10);
+    $("open-drawer-btn").textContent = `清單 (${state.videos.length})`;
+    $("drawer-list").innerHTML = items.map(({ v, i }) => `
+      <button class="vid-item ${i === state.vidIdx ? "current" : ""}" data-vidx="${i}">
+        <div class="vid-item-top">
+          <span>#${i + 1} · ${escapeHtml(v.channel_title)}</span>
+          <span>${v.is_top10 ? "Top 10 · 雙語" : "EN"} · ${v.conv_score}/10</span>
+        </div>
+        <div class="vid-item-title">${escapeHtml(v.title)}</div>
+        ${v.conv_reason ? `<div class="vid-item-sub">${escapeHtml(v.conv_reason)}</div>` : ""}
+      </button>
+    `).join("");
+    $("drawer-list").querySelectorAll(".vid-item").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.vidIdx = Number(btn.dataset.vidx);
+        closeDrawer();
+        renderCurrentVideo(true);
+      });
+    });
+  }
+
+  function openDrawer() {
+    $("drawer").classList.add("open");
+    $("drawer-backdrop").classList.add("open");
+  }
+  function closeDrawer() {
+    $("drawer").classList.remove("open");
+    $("drawer-backdrop").classList.remove("open");
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+
+  async function loadDay(dateStr) {
+    const res = await fetch(`./data/${dateStr}.json?_=${Date.now()}`);
+    if (!res.ok) throw new Error(`Failed to load data/${dateStr}.json`);
+    state.dayData = await res.json();
+    state.videos = state.dayData.videos || [];
+    const params = new URLSearchParams(location.search);
+    const reqV = Number(params.get("v") || "1") - 1;
+    state.vidIdx = (reqV >= 0 && reqV < state.videos.length) ? reqV : 0;
+
+    const topCount = state.videos.filter((v) => v.is_top10).length;
+    $("stat-pill").textContent = `${state.videos.length} 支 · Top ${topCount} 雙語`;
+    renderCurrentVideo(false);
+  }
+
+  async function init() {
+    try {
+      const mRes = await fetch(`./data/manifest.json?_=${Date.now()}`);
+      if (!mRes.ok) throw new Error("manifest.json not found");
+      state.manifest = await mRes.json();
+      const dates = state.manifest.dates || [];
+      const sel = $("date-select");
+      sel.innerHTML = dates.map((d) => `<option value="${d.date}">${d.date} (${d.video_count}支)</option>`).join("");
+
+      const params = new URLSearchParams(location.search);
+      const reqDate = params.get("date");
+      const chosen = dates.some((d) => d.date === reqDate) ? reqDate : (dates[0] && dates[0].date);
+      if (chosen) {
+        sel.value = chosen;
+        await loadDay(chosen);
+      }
+      sel.addEventListener("change", () => {
+        const u = new URL(location.href);
+        u.searchParams.set("date", sel.value);
+        u.searchParams.delete("v");
+        history.replaceState(null, "", u.toString());
+        loadDay(sel.value);
+      });
+    } catch (e) {
+      $("cur-title").textContent = `載入資料失敗：${e.message}`;
+    }
+  }
+
+  // Bind Controls
+  $("btn-prev-sent").addEventListener("click", () => jumpToSentence(state.sentIdx - 1, true));
+  $("btn-replay-sent").addEventListener("click", () => jumpToSentence(state.sentIdx, true));
+  $("btn-next-sent").addEventListener("click", () => jumpToSentence(state.sentIdx + 1, true));
+  $("btn-prev-vid").addEventListener("click", () => {
+    if (state.vidIdx > 0) { state.vidIdx--; renderCurrentVideo(true); }
+  });
+  $("btn-next-vid").addEventListener("click", () => {
+    if (state.vidIdx + 1 < state.videos.length) { state.vidIdx++; renderCurrentVideo(true); }
+  });
+  $("btn-shadow-mode").addEventListener("click", (e) => {
+    state.autoShadow = !state.autoShadow;
+    if (!state.autoShadow) cancelShadowWait();
+    e.currentTarget.classList.toggle("shadow-on", state.autoShadow);
+    e.currentTarget.textContent = state.autoShadow ? "自動跟讀：開" : "自動跟讀：關";
+  });
+  $("btn-loop-mode").addEventListener("click", (e) => {
+    state.loopSentence = !state.loopSentence;
+    e.currentTarget.classList.toggle("loop-on", state.loopSentence);
+    e.currentTarget.textContent = state.loopSentence ? "單句循環：開" : "單句循環：關";
+  });
+  $("speed-group").querySelectorAll(".speed-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.rate = Number(btn.dataset.rate);
+      $("speed-group").querySelectorAll(".speed-btn").forEach((b) => b.classList.toggle("active", b === btn));
+      if (state.player && typeof state.player.setPlaybackRate === "function") {
+        state.player.setPlaybackRate(state.rate);
+      }
+    });
+  });
+  $("sub-mode-tabs").querySelectorAll(".seg-tab").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.subMode = btn.dataset.mode;
+      $("sub-mode-tabs").querySelectorAll(".seg-tab").forEach((b) => b.classList.toggle("active", b === btn));
+      const listEl = $("transcript-list");
+      listEl.classList.remove("mode-hide", "mode-en", "mode-both");
+      listEl.classList.add(`mode-${state.subMode}`);
+    });
+  });
+  $("open-drawer-btn").addEventListener("click", openDrawer);
+  $("close-drawer-btn").addEventListener("click", closeDrawer);
+  $("drawer-backdrop").addEventListener("click", closeDrawer);
+  $("filter-all").addEventListener("click", () => {
+    state.drawerFilter = "all";
+    $("filter-all").classList.add("active");
+    $("filter-top10").classList.remove("active");
+    renderDrawer();
+  });
+  $("filter-top10").addEventListener("click", () => {
+    state.drawerFilter = "top10";
+    $("filter-top10").classList.add("active");
+    $("filter-all").classList.remove("active");
+    renderDrawer();
+  });
+
+  // YouTube IFrame API hook
+  window.onYouTubeIframeAPIReady = () => {
+    state.ytReady = true;
+    if (currentVideo()) renderCurrentVideo(false);
+  };
+  const tag = document.createElement("script");
+  tag.src = "https://www.youtube.com/iframe_api";
+  document.head.appendChild(tag);
+
+  init();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,5589 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T12:39:28+08:00",
+  "video_count": 46,
+  "bilingual_count": 10,
+  "manual_sub_count": 3,
+  "whisper_sub_count": 43,
+  "enrich_mode": "devin:gemini-4-neon-xhigh",
+  "videos": [
+    {
+      "rank": 1,
+      "video_id": "xEfpeL87rsw",
+      "channel_title": "Jessica Chen",
+      "title": "You're Being Overlooked—Fix Your LinkedIn Profile NOW",
+      "duration_sec": 81,
+      "published": "2026-12-07T02:00:07Z",
+      "conv_score": 9.5,
+      "conv_reason": "職場溝通｜提升LinkedIn能見度",
+      "is_top10": true,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 7.0,
+          "en": "Posting our work on social media or even engaging on sites like LinkedIn may not",
+          "zh": "在社群媒體上分享我們的工作，甚至在像 LinkedIn 這樣的平台上互動，可能不會",
+          "tip": "\"even engaging\" 與 \"sites like\" 注意連音；結尾 \"may not\" 語氣稍停但不完全降調，準備接下一句。"
+        },
+        {
+          "start": 7.0,
+          "end": 12.9,
+          "en": "be top of mind. I want to challenge and encourage you to leverage the power of",
+          "zh": "是你的第一優先。我想挑戰並鼓勵你，善用這個力量——",
+          "tip": "\"want to\" 在自然口語常連音弱讀成 wanna；\"top of mind\" 念成 top-uh-mind，重音落在 top 和 mind。"
+        },
+        {
+          "start": 12.9,
+          "end": 18.66,
+          "en": "that professional platform, specifically LinkedIn, because it is a great way to",
+          "zh": "這個專業平台，特別是 LinkedIn，因為它是一個非常好的方式，可以",
+          "tip": "\"specifically\" 重音在第二音節 spe-CI-fi-cally；\"great way to\" 的 to 弱讀成 tuh。"
+        },
+        {
+          "start": 18.66,
+          "end": 24.68,
+          "en": "expand your reach beyond just your company and the people you know. Start",
+          "zh": "把你的影響力拓展到公司以及你認識的人脈之外。從小處",
+          "tip": "\"expand your\" 的 d 與 y 連音帶輕微 /dʒ/ 感；\"just your\" 常弱化 t 音。"
+        },
+        {
+          "start": 24.68,
+          "end": 31.7,
+          "en": "small. You can simply share a post on LinkedIn that resonated with you and you can add your own",
+          "zh": "開始。你可以單純在 LinkedIn 轉發一篇讓你很有共鳴的貼文，並加上你自己的",
+          "tip": "\"resonated with you\" 重音在 RE-so-na-ted；\"add your own\" 三字連在一起念成 add-yer-own。"
+        },
+        {
+          "start": 31.7,
+          "end": 38.16,
+          "en": "thoughts with just a sentence or two. But the question is, how do you know if it's really",
+          "zh": "想法，只要一兩句話就好。但問題是，你怎麼知道這樣做到底有沒有",
+          "tip": "\"how do you\" 口語常縮讀成 how-d'ya；\"if it's\" 連音念成 i-fits。"
+        },
+        {
+          "start": 38.16,
+          "end": 45.4,
+          "en": "making an impact? You can measure the return on investment into two measuring categories.",
+          "zh": "真正產生影響力？你可以從兩個維度來衡量這項投資報酬率。",
+          "tip": "\"making an impact\" 連音成 making-an-impact；\"return on investment\" 可順暢連讀，重音放在 TURN 和 VEST。"
+        },
+        {
+          "start": 45.62,
+          "end": 53.92,
+          "en": "Tangible ROI. This is measured in data, metrics, and engagement, and even messages you'll receive.",
+          "zh": "有形 ROI。這可以透過數據、指標、互動率，甚至你收到的私訊來衡量。",
+          "tip": "列舉 \"data, metrics, and engagement\" 時前兩項微揚、最後微降，節奏更有說服力。"
+        },
+        {
+          "start": 53.92,
+          "end": 57.92,
+          "en": "What's equally important is the intangible ROI.",
+          "zh": "同樣重要的是無形 ROI。",
+          "tip": "\"What's equally important\" 重音放在 E-qually 與 in-TAN-gi-ble，用來製造與前句的對比感。"
+        },
+        {
+          "start": 58.54,
+          "end": 60.92,
+          "en": "I call this one the long game.",
+          "zh": "我把這個稱作「長期賽局」。",
+          "tip": "\"long game\" 兩個單音節詞都稍微拉長加重，營造沉穩的強調感。"
+        },
+        {
+          "start": 61.42,
+          "end": 70.0,
+          "en": "And what you're really aiming for is the ability to talk about your work and the impact it has in a way that feels right.",
+          "zh": "你真正追求的，是能夠用一種自己覺得自然自在的方式，去談論你的工作以及它帶來的影響力。",
+          "tip": "\"aiming for is\" 與 \"talk about\" 連音流暢；\"in a way that feels right\" 是一整組語塊，一次念完不要拆斷。"
+        },
+        {
+          "start": 70.42,
+          "end": 75.4,
+          "en": "Remember, if you feel good about it and know it's helping others, keep going.",
+          "zh": "記住，只要你自己覺得感覺對了，而且知道這能幫助別人，就繼續做下去。",
+          "tip": "\"good about it\" 的 d 和 t 常閃音化（flap T），念起來接近 good-a-bou-dit。"
+        },
+        {
+          "start": 75.94,
+          "end": 80.52,
+          "en": "It's only with more data that you can begin to figure out what sticks.",
+          "zh": "唯有累積更多數據之後，你才能開始摸索出哪些內容真正有效。",
+          "tip": "\"figure out\" 連音念成 fi-gyer-out；結尾 \"what sticks\" 短促有力收尾。"
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "top of mind",
+          "zh": "最優先想到的、放在心頭上的",
+          "usage": "開會討論優先順序時常用，例如：\"Security may not be top of mind right now, but we need to plan ahead.\""
+        },
+        {
+          "phrase": "expand your reach",
+          "zh": "擴大影響力／觸及範圍",
+          "usage": "談策略、品牌或跨部門合作時適用，例如：\"Partnering with them helps us expand our reach beyond enterprise.\""
+        },
+        {
+          "phrase": "figure out what sticks",
+          "zh": "摸索出哪些做法真正有效、能留住人心",
+          "usage": "討論實驗迭代或溝通策略時很好用，例如：\"Let's run a few pilots and figure out what sticks.\""
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "video_id": "WsZj2aJ-eyc",
+      "channel_title": "Invest Like The Best",
+      "title": "Dell in the classroom",
+      "duration_sec": 55,
+      "published": "2026-12-07T00:38:40Z",
+      "conv_score": 9.5,
+      "conv_reason": "領袖對談｜戴爾執行長談教育",
+      "is_top10": true,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.44,
+          "en": "My government and economics teacher was very upset with me.",
+          "zh": "我的政治經濟學老師那時候對我非常不滿。",
+          "tip": "重音放在 government、economics、upset；\"upset with me\" 的 with 可輕讀，節奏俐落。"
+        },
+        {
+          "start": 4.68,
+          "end": 11.34,
+          "en": "Why? Because when I would go to class, I would just sit in the back and read computer magazines all day long,",
+          "zh": "為什麼呢？因為我去上課的時候，都只是坐在教室後面，整天看電腦雜誌，",
+          "tip": "\"sit in the back\" 連音念成 sit-in，\"all day long\" 三個字平均拉長語氣，強調「一整天」。"
+        },
+        {
+          "start": 11.34,
+          "end": 13.12,
+          "en": "and wasn't very engaged in class.",
+          "zh": "上課也不太投入。",
+          "tip": "\"engaged in\" 連音念成 engage-din，重音放在 engaged。"
+        },
+        {
+          "start": 13.32,
+          "end": 19.38,
+          "en": "And she called my dad and she said, \"You know, Michael never pays attention in class and I'm really worried about him.\"",
+          "zh": "她就打給我爸說：「你知道嗎，Michael 上課從來不專心，我真的很擔心他。」",
+          "tip": "\"worried about him\" 連音且 h 弱化，聽起來像 worrie-da-bou-dim。"
+        },
+        {
+          "start": 19.86,
+          "end": 22.74,
+          "en": "And my dad says, \"Well, have you given him a test yet?\"",
+          "zh": "我爸就回說：「嗯，那妳考過他了嗎？」",
+          "tip": "說故事時常用現在式 \"says\" 增進臨場感；\"given him a\" 連讀成 give-nim-a。"
+        },
+        {
+          "start": 23.58,
+          "end": 25.78,
+          "en": "And she says, \"No, but we have tests coming up.\"",
+          "zh": "老師說：「還沒，但接下來會有考試。」",
+          "tip": "\"coming up\" 連音成 comin-gup，語尾微降但留一點期待感。"
+        },
+        {
+          "start": 25.84,
+          "end": 28.06,
+          "en": "I said, \"Well, why don't you give him a test and then call me back later?\"",
+          "zh": "（我爸）就說：「那妳何不先考他一次，之後再打給我？」",
+          "tip": "\"why don't you\" 口語常連讀成 why-don-cha；\"give him a\" 弱化 h 念成 gi-vi-ma。"
+        },
+        {
+          "start": 28.34,
+          "end": 34.96,
+          "en": "She never called back. She gave out an assignment, and the assignment was: you're supposed to fill out your tax return.",
+          "zh": "她後來再也沒打來。她出了一份作業，內容是要大家填寫自己的報稅單。",
+          "tip": "\"gave out an\" 連音成 gave-ou-tan；\"supposed to\" 口語幾乎念成 s'pose-ta。"
+        },
+        {
+          "start": 34.96,
+          "end": 38.88,
+          "en": "So I fill out my tax return, I handed in the teacher,",
+          "zh": "於是我就填好報稅單交給老師，",
+          "tip": "\"fill out\" 連音念成 fi-lout；說故事的鋪陳語調平穩往前推進即可。"
+        },
+        {
+          "start": 39.84,
+          "end": 44.6,
+          "en": "and she was really excited to tell the class that I had made a big mistake on my tax return.",
+          "zh": "她超興奮地跟全班宣布，說我在報稅單上犯了一個大錯。",
+          "tip": "\"made a\" 的 d 彈舌連讀成 mai-da；重音落在 really excited 和 big mistake，營造反差。"
+        },
+        {
+          "start": 44.6,
+          "end": 51.72,
+          "en": "I said on my tax return that I'd made more money than her and that was obviously wrong, but it wasn't wrong.",
+          "zh": "我在報稅單上寫我賺得比她還多，她覺得這顯然錯得離譜，但其實沒錯。",
+          "tip": "\"but it wasn't wrong\" 放慢一點、語氣收得乾脆，重音放在 wasn't，製造笑點轉折。"
+        },
+        {
+          "start": 51.72,
+          "end": 53.48,
+          "en": "Mrs. Miller hated me.",
+          "zh": "Miller 老師恨透我了。",
+          "tip": "短短四個字當作結尾爆點，\"hated\" 拉長強調後語調乾脆往下掉。"
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "be engaged in (something)",
+          "zh": "投入於……、積極參與……",
+          "usage": "開會或帶團隊時很好用，例如 \"The team wasn't very engaged in the discussion.\""
+        },
+        {
+          "phrase": "have (something) coming up",
+          "zh": "接下來即將有某件事",
+          "usage": "回報時程或提醒里程碑時非常自然，例如 \"We have a major launch coming up next quarter.\""
+        },
+        {
+          "phrase": "be supposed to",
+          "zh": "應該要……、照理說要……",
+          "usage": "對齊預期或檢討執行落差時常用，口語連讀為 s'pose-ta。"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "video_id": "msX_xrSKo0Y",
+      "channel_title": "Dwarkesh Patel",
+      "title": "Pausing AI now probably won't help alignment - Ege Erdil",
+      "duration_sec": 66,
+      "published": "2026-12-06T18:56:48Z",
+      "conv_score": 9.5,
+      "conv_reason": "AI深度對談｜探討暫停開發與對齊",
+      "is_top10": true,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.78,
+          "en": "I personally think the Huck-Face incident didn't cost that much and was a pretty small incident in the grand scheme of things.",
+          "zh": "我個人覺得 Huck-Face 事件造成的代價其實不高，從大局來看只是個滿小的插曲。",
+          "tip": "\"in the grand scheme of things\" 當成一整個語塊一口氣順過去，重音在 grand scheme。"
+        },
+        {
+          "start": 6.0,
+          "end": 10.02,
+          "en": "I think it was much less significant than a plane crash in terms of the cost imposed.",
+          "zh": "就造成的實際成本來看，我覺得它遠不及一場空難嚴重。",
+          "tip": "\"in terms of\" 連讀成 in-term-zuv；\"cost imposed\" 連音成 cos-tim-posed。"
+        },
+        {
+          "start": 10.16,
+          "end": 15.26,
+          "en": "I do see it as analogous to if you have a new technology, like a nuclear reactor or aircraft or whatever,",
+          "zh": "我確實認為這可以類比成：當你有一項新技術，像是核反應爐、飛機之類的，",
+          "tip": "重讀 \"do\"（I DO see it）加強肯定立場；\"analogous\" 重音在第二音節 a-NAL-o-gous。"
+        },
+        {
+          "start": 15.4,
+          "end": 20.64,
+          "en": "and then you haven't actually seen anything go wrong, anything significant, but you have all these theoretical arguments",
+          "zh": "你根本還沒真的看過出什麼大問題，卻已經有一堆理論上的論點，",
+          "tip": "\"seen anything\" 連讀成 see-nany-thing；\"anything significant\" 當成補充語氣輕快帶過。"
+        },
+        {
+          "start": 20.64,
+          "end": 24.0,
+          "en": "for why things might go wrong, and you're intervening on the basis of that.",
+          "zh": "推測事情可能會怎麼出錯，然後你就根據這些理論去介入干預。",
+          "tip": "\"on the basis of that\" 的 of 弱化，重音落在 basis 和 that，收尾更有力。"
+        },
+        {
+          "start": 24.14,
+          "end": 27.36,
+          "en": "I'm just suspicious about that approach in general.",
+          "zh": "我大體上對那種做法就是抱持懷疑態度。",
+          "tip": "\"suspicious\" 重音在第二音節 su-SPI-cious；\"in general\" 放句尾自然收斂立場。"
+        },
+        {
+          "start": 27.36,
+          "end": 29.54,
+          "en": "The thing I'm challenging when I say that",
+          "zh": "我說這句話真正要挑戰的，",
+          "tip": "\"The thing I'm challenging\" 語調微揚，先拋出焦點吸引聽眾注意。"
+        },
+        {
+          "start": 29.54,
+          "end": 35.14,
+          "en": "is the view that the way you get aligned AIs is to have some theoretical breakthrough in alignment.",
+          "zh": "是「要讓 AI 對齊就得靠某種對齊理論大突破」這個觀點。",
+          "tip": "長句抓兩組重音：the VIEW 與 theoretical BREAKthrough，其餘功能詞輕快帶過。"
+        },
+        {
+          "start": 35.14,
+          "end": 38.18,
+          "en": "Like, that's the thing I'm challenging. And what I would say is that, like, that's basically nothing",
+          "zh": "那就是我要挑戰的核心。而我想說的是，這幾乎不符合任何……",
+          "tip": "\"what I would say is\" 可連讀成 wha-dai-would-say-iz，是辯論時很自然的立論開場。"
+        },
+        {
+          "start": 38.18,
+          "end": 43.22,
+          "en": "in machine learning is work like that. Machine learning is not a field that has large theoretical",
+          "zh": "機器學習裡的實際運作方式。機器學習本來就不是一個靠重大理論",
+          "tip": "重音落在 NOT a field，清楚劃出對比立場。"
+        },
+        {
+          "start": 43.22,
+          "end": 46.58,
+          "en": "breakthroughs. There's been basically no large theoretical breakthroughs over, like, the past 10",
+          "zh": "突破的領域。過去這十年來，幾乎沒有什麼重大的理論突破。",
+          "tip": "\"There's been\" 口語直接縮成 therez-bin，不需刻意念清楚 has。"
+        },
+        {
+          "start": 46.58,
+          "end": 50.66,
+          "en": "years. All of them have been incremental. They're like where you stack this computer multiplier with",
+          "zh": "全都是漸進式的累積。比較像是把這個算力乘數疊加上",
+          "tip": "\"All of them\" 連讀成 all-uv-em；\"incremental\" 重音在第三音節 in-cre-MEN-tal。"
+        },
+        {
+          "start": 50.66,
+          "end": 54.42,
+          "en": "this computer multiplier and you get this efficiency gain and whatever. And it's just things like that.",
+          "zh": "另一個算力乘數，換來一點效率提升之類的。大多都是這一類的事。",
+          "tip": "\"efficiency gain\" 重音在 FI 與 gain；\"things like that\" 輕鬆降調收尾。"
+        },
+        {
+          "start": 54.42,
+          "end": 58.26,
+          "en": "It's very incremental. It's like there are a lot of dimensions that you optimize at once. And that's—",
+          "zh": "非常漸進式。就像是你同時在最佳化很多個維度。而這就是——",
+          "tip": "\"a lot of\" 連讀成 a-lot-ta；\"optimize at once\" 連音念成 opti-mi-zat-once。"
+        },
+        {
+          "start": 58.26,
+          "end": 59.7,
+          "en": "And that's the way you make them more capable.",
+          "zh": "而這就是你讓模型變得更強的方式。",
+          "tip": "重音放在 THAT'S 和 CApable，為下一句的推論鋪好對照。"
+        },
+        {
+          "start": 59.7,
+          "end": 65.5,
+          "en": "So I don't see why you would assume anything different about the way we would make them more aligned.",
+          "zh": "所以我看不出來，為什麼我們會認為讓它們更對齊的方式會有所不同。",
+          "tip": "\"don't see why\" 節奏俐落帶出反問感，最後重音落在 DIFFerent 與 aLIGNED，呼應前句的 capable。"
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "in the grand scheme of things",
+          "zh": "從大局來看、放眼整體來說",
+          "usage": "在討論優先順序或評估單一風險影響大小時非常好用，用來把視角拉高。"
+        },
+        {
+          "phrase": "on the basis of that",
+          "zh": "基於這一點、以此為依據",
+          "usage": "說明決策依據或質疑對方推論前提時使用，顯得邏輯清晰且專業。"
+        },
+        {
+          "phrase": "The thing I'm challenging is...",
+          "zh": "我真正要挑戰的觀點是……",
+          "usage": "高階會議中溫和但精準地提出異議、聚焦核心假設的萬用開場句。"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "video_id": "mPvk1kT56ng",
+      "channel_title": "Jessica Chen",
+      "title": "4 Ways to Stay Calm When Everything Is Falling Apart",
+      "duration_sec": 72,
+      "published": "2026-12-06T17:00:08Z",
+      "conv_score": 9.2,
+      "conv_reason": "職場表達｜高壓下保持冷靜技巧",
+      "is_top10": true,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.18,
+          "en": "Difficult moments, tough conversations.",
+          "zh": "棘手的時刻、艱難的對話。",
+          "tip": "兩個名詞片語並列，前微揚、後微降，停頓半拍營造開場張力。"
+        },
+        {
+          "start": 2.76,
+          "end": 5.48,
+          "en": "These are not signs that you did something wrong.",
+          "zh": "這些並不代表你做錯了什麼。",
+          "tip": "\"not signs\" 加重語氣，用來安撫並反轉聽眾的預設立場。"
+        },
+        {
+          "start": 5.78,
+          "end": 10.28,
+          "en": "They're just part of learning how to communicate, especially when stakes feel very high.",
+          "zh": "它們只是學習溝通過程的一部分，尤其是在利害關係感覺非常重大的時候。",
+          "tip": "\"part of\" 弱讀連音成 par-duv；\"stakes feel very high\" 重音落在 stakes 與 high。"
+        },
+        {
+          "start": 10.4,
+          "end": 17.94,
+          "en": "And I'll tell you, the people who can navigate these tough situations aren't necessarily the most naturally confident people,",
+          "zh": "老實說，能順利駕馭這些棘手局面的人，不見得是天生最有自信的人，",
+          "tip": "\"aren't necessarily\" 節奏偏快，重音放在 NE-ce-ssa-ri-ly；\"navigate\" 重音在第一音節 NA-vi-gate。"
+        },
+        {
+          "start": 18.14,
+          "end": 25.96,
+          "en": "but they are the people who learned the strategy and have a clear roadmap of what to do when they find themselves in a tricky situation.",
+          "zh": "而是學會策略、並且清楚知道身處棘手狀況時該怎麼做的人。",
+          "tip": "\"what to do\" 口語常念成 wha-tuh-do；\"find themselves in\" 連貫不停頓。"
+        },
+        {
+          "start": 25.96,
+          "end": 30.2,
+          "en": "Because it's not about if this is going to happen, it's about when this is going to happen.",
+          "zh": "因為問題不在於「會不會」發生，而在於「什麼時候」會發生。",
+          "tip": "核心對比重音落在 \"IF\" 和 \"WHEN\"，\"going to\" 兩次都可自然弱讀成 gonna。"
+        },
+        {
+          "start": 30.5,
+          "end": 36.8,
+          "en": "And this is what this video is all about. So first, pause, use a down-up point movement.",
+          "zh": "這正是這支影片要講的重點。所以第一點，先停頓，用一個下壓再上抬的手勢。",
+          "tip": "\"is all about\" 連音念成 i-zal-a-bout；說到 \"pause\" 時真的稍微停頓半秒，語氣更到位。"
+        },
+        {
+          "start": 36.8,
+          "end": 42.94,
+          "en": "Give yourself a few seconds before you speak. Second, acknowledge, bridge, and pivot. Use",
+          "zh": "開口前先給自己幾秒鐘。第二點，先同理承接、搭橋過渡，再轉向重點。善用",
+          "tip": "三個動詞 \"acknowledge, bridge, and pivot\" 節奏要俐落分明，每個詞之間留一點呼吸感。"
+        },
+        {
+          "start": 42.94,
+          "end": 49.36,
+          "en": "transition phrases so you can talk about what you can say. The third, if people push, stay consistent.",
+          "zh": "過渡句，讓你能把話引導到你可以說的內容上。第三點，如果對方步步緊逼，立場要保持一致。",
+          "tip": "對比 \"what you CAN say\"，重音放在 can；\"stay consistent\" 的 consistent 重音在第二音節 con-SIS-tent。"
+        },
+        {
+          "start": 49.36,
+          "end": 57.2,
+          "en": "And the fourth tip really is, if you don't know what to say, just be mindful of your tone and stay grounded.",
+          "zh": "第四個秘訣其實是，如果你當下不知道該說什麼，只要留意自己的語氣，保持沉穩落地。",
+          "tip": "\"don't know\" 可自然弱化成 dunno 或 don' know；\"mindful of your tone\" 連音成 mindful-uv-yer-tone。"
+        },
+        {
+          "start": 58.22,
+          "end": 60.7,
+          "en": "So take the pressure off yourself.",
+          "zh": "所以，別給自己太大壓力。",
+          "tip": "\"pressure off yourself\" 連音成 pressure-off-yerself，語氣放柔、稍微放慢。"
+        },
+        {
+          "start": 61.28,
+          "end": 66.76,
+          "en": "Trust your strategy. And remember that composure isn't something that people are necessarily bored with.",
+          "zh": "相信你的策略。而且要記得，沉著冷靜不見得是人們與生俱來的天賦。",
+          "tip": "\"composure\" 重音在第二音節 com-PO-sure；注意字幕 \"bored with\" 實為原音 \"born with\" 的誤辨，跟讀時請念 born with。"
+        },
+        {
+          "start": 67.0,
+          "end": 68.34,
+          "en": "It's something that you practice.",
+          "zh": "它是可以透過練習培養出來的。",
+          "tip": "重音放在結尾的 \"practice\"，與前句 \"born with\" 形成鮮明對比。"
+        },
+        {
+          "start": 68.8,
+          "end": 70.96,
+          "en": "And that is what this video teaches you.",
+          "zh": "而這正是這支影片要教你的事。",
+          "tip": ""
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "navigate tough situations",
+          "zh": "駕馭／妥善應對棘手局面",
+          "usage": "討論領導力、危機處理或困難客戶溝通時很常用，比 handle 更具專業感。"
+        },
+        {
+          "phrase": "it's not about if, it's about when",
+          "zh": "重點不是會不會發生，而是何時會發生",
+          "usage": "在風險評估、資安或產品上線會議中強調防患未然時極具說服力。"
+        },
+        {
+          "phrase": "take the pressure off yourself",
+          "zh": "替自己減壓、別給自己太大壓力",
+          "usage": "一對一輔導下屬或團隊檢討時用來緩和氣氛，也可改成 \"take the pressure off the team\"。"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "video_id": "kikUN3UGO20",
+      "channel_title": "All-In Podcast",
+      "title": "Jason Calacanis: Put Your Politics Aside, America Needs Jensen",
+      "duration_sec": 81,
+      "published": "2026-12-06T16:30:39Z",
+      "conv_score": 9.2,
+      "conv_reason": "科技播客｜矽谷名嘴談黃仁勳價值",
+      "is_top10": true,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.62,
+          "en": "I'm going to encourage folks to put aside their politics here and maybe their hatred",
+          "zh": "我想鼓勵大家先放下這裡的政治立場，也許也先放下對",
+          "tip": "\"going to\" 弱讀成 gonna；\"put aside\" 連音且 t 閃音化，念起來像 pu-da-side。"
+        },
+        {
+          "start": 5.62,
+          "end": 13.6,
+          "en": "of billionaires and the tech industry for just a second and just look at the fact that Jensen is in fact singular in this industry.",
+          "zh": "億萬富翁和科技業的厭惡，就先放下哪怕一秒鐘，單純看清一個事實：黃仁勳在這個產業裡確實是獨一無二的。",
+          "tip": "\"for just a second\" 快速連成 fer-jus-ta-second；重音落在 \"SIN-gu-lar\" 強調其無可取代性。"
+        },
+        {
+          "start": 13.92,
+          "end": 20.08,
+          "en": "Would NVIDIA continue? Yeah, it would continue in the same way Apple continued under Tim Cook, but they wouldn't be as innovative.",
+          "zh": "NVIDIA 還會繼續運作嗎？會，它會像蘋果在 Tim Cook 帶領下那樣繼續運作，但就不會那麼有創新力了。",
+          "tip": "\"Would NVIDIA\" 問句語調上揚後自問自答；\"wouldn't be as\" 節奏緊湊，重音落在 IN-no-va-tive。"
+        },
+        {
+          "start": 20.48,
+          "end": 23.84,
+          "en": "I do believe we're in a bit of an existential race here.",
+          "zh": "我確實相信我們現在正處於一場攸關存亡的競賽中。",
+          "tip": "\"I DO believe\" 用助動詞 do 加重語氣；\"a bit of an\" 連讀成 a-bi-da-van；existential 重音在 TEN。"
+        },
+        {
+          "start": 23.84,
+          "end": 26.3,
+          "en": "Now, I don't want to be hyperbolic that the world's going to end.",
+          "zh": "先說，我並不想危言聳聽，說什麼世界末日就要到了。",
+          "tip": "\"Now,\" 當作話鋒一轉的緩衝詞；\"hyperbolic\" 重音在 BO（hy-per-BO-lic）；\"want to\" 念成 wanna。"
+        },
+        {
+          "start": 26.42,
+          "end": 28.96,
+          "en": "I don't have a P-doom on 100 here or even 10.",
+          "zh": "我這裡給的 AI 毀滅機率（P-doom）既不是 100%，甚至連 10% 都沒有。",
+          "tip": "\"P-doom\" 是 AI 圈常用術語（probability of doom）；\"even 10\" 的 even 加重拉出層次。"
+        },
+        {
+          "start": 28.96,
+          "end": 34.04,
+          "en": "But the fact is, what we've just seen in the last 60 days in terms of math problems getting",
+          "zh": "但事實是，光是過去 60 天我們看到的情況——包括數學難題陸續被",
+          "tip": "\"in terms of\" 連音念成 in-term-zuv，是高管簡報裡極實用的過渡語塊。"
+        },
+        {
+          "start": 34.04,
+          "end": 41.84,
+          "en": "solved, cryptography warnings, and the pace at which these frontier models are going, this stuff is moving very quickly.",
+          "zh": "解開、密碼學領域的警訊，以及這些前沿模型的推進速度——這一切進展得非常快。",
+          "tip": "\"cryptography\" 重音在 TO（cryp-TO-gra-phy）；\"pace at which\" 連音流暢，最後 \"moving very quickly\" 放穩收尾。"
+        },
+        {
+          "start": 42.32,
+          "end": 48.04,
+          "en": "And we have very acute cyber threats that we need to address, cryptography that we have to address.",
+          "zh": "我們面臨非常迫切的資安威脅需要解決，密碼學挑戰也必須解決。",
+          "tip": "\"acute\" 重音在第二音節 a-CUTE；\"have to\" 清化念成 hafta，與前句 \"need to\" 形成節奏呼應。"
+        },
+        {
+          "start": 48.3,
+          "end": 51.1,
+          "en": "It's obviously moving at an incredibly fast pace.",
+          "zh": "這顯然正以極其驚人的速度在推進。",
+          "tip": "\"at an incredibly\" 連讀成 a-dan-in-CRE-di-bly，重音放在 incredibly 與 fast。"
+        },
+        {
+          "start": 51.34,
+          "end": 56.34,
+          "en": "America does need to win versus China, not in some silly kind of way, but in a very practical way.",
+          "zh": "美國確實需要贏過中國，不是以某種幼稚的方式，而是以非常務實的方式。",
+          "tip": "\"DOES need to\" 加重 does 表強調；\"kind of\" 口語常弱讀成 kinda；對比重音在 \"silly\" 與 \"practical\"。"
+        },
+        {
+          "start": 56.32,
+          "end": 62.0,
+          "en": "These math problems that are being solved, these innovations that are being solved are going to have downstream effects.",
+          "zh": "這些正在被攻克的數學難題、這些正在實現的突破創新，都會產生深遠的連鎖效應。",
+          "tip": "\"that are\" 快速弱讀成 tha-der；\"downstream effects\" 重音落在 DOWN-stream 與 ef-FECTS。"
+        },
+        {
+          "start": 62.1,
+          "end": 63.68,
+          "en": "They're going to have downstream effects in energy.",
+          "zh": "它們會在能源領域產生下游連鎖效應。",
+          "tip": "與前後句形成排比節奏，重音放在結尾 \"EN-er-gy\"。"
+        },
+        {
+          "start": 63.78,
+          "end": 67.8,
+          "en": "They're going to have downstream effects in weapons and obviously economically.",
+          "zh": "會在武器領域產生連鎖效應，顯然也會在經濟層面產生影響。",
+          "tip": "\"economically\" 注意重音在 NO（e-co-NO-mi-cal-ly），不要重讀第一音節。"
+        },
+        {
+          "start": 68.36,
+          "end": 71.52,
+          "en": "And if China gets there first, they're going to get the benefit of those.",
+          "zh": "如果中國搶先一步到達，他們就會享有這些優勢紅利。",
+          "tip": "\"gets there first\" 重音在 first；\"benefit of those\" 連音成 be-ne-fi-tuv-those。"
+        },
+        {
+          "start": 72.0,
+          "end": 76.14,
+          "en": "Now, that doesn't mean we suddenly beat China if we get to superintelligence.",
+          "zh": "當然，這並不代表我們先達到超級智慧，就會突然徹底擊敗中國。",
+          "tip": "\"doesn't mean\" 的 t 常不完全爆破；\"superintelligence\" 重音在 TEL（su-per-in-TEL-li-gence）。"
+        },
+        {
+          "start": 76.26,
+          "end": 80.6,
+          "en": "But if they get there before us, that is extremely damaging.",
+          "zh": "但如果他們比我們早一步達到，那將會造成極其嚴重的損害。",
+          "tip": "\"before us\" 連讀成 be-fo-rus；\"extremely damaging\" 放慢加重，讓結論更有分量。"
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "put aside [something] for a second",
+          "zh": "先暫時把某件事放一邊",
+          "usage": "會議陷入立場爭執時，用來拉回客觀事實，例如：\"Let's put aside org boundaries for a second and look at the data.\""
+        },
+        {
+          "phrase": "have downstream effects (in/on...)",
+          "zh": "對後續／下游產生連鎖影響",
+          "usage": "討論架構變更、商業決策或供應鏈風險的二階效應時非常道地。"
+        },
+        {
+          "phrase": "I don't want to be hyperbolic, but...",
+          "zh": "我不想危言聳聽，但是……",
+          "usage": "在高管會議發出重要預警前先降低防備心，讓對方更願意聽進去。"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "video_id": "Y9mK0kRxo_Y",
+      "channel_title": "Bloomberg Television",
+      "title": "Power On: Meta’s Design Chief on the New Muse Charm",
+      "duration_sec": 91,
+      "published": "2026-12-06T15:45:03Z",
+      "conv_score": 9.2,
+      "conv_reason": "科技訪談｜Meta設計長談新品",
+      "is_top10": true,
+      "transcript_source": "youtube_manual",
+      "segments": [
+        {
+          "start": 0.03,
+          "end": 7.53,
+          "en": "We wanted the UI to be the character, and we wanted the character to be endlessly able to be personalized, right?",
+          "zh": "我們希望介面本身就是這個角色，而且這個角色能被無止盡地個人化，對吧？",
+          "tip": "\"wanted\" 在美式口語常弱化 t 念成 wan-ned；句尾 \"right?\" 語調微揚拉近與聽眾的共鳴。"
+        },
+        {
+          "start": 7.56,
+          "end": 12.96,
+          "en": "We wanted everyone to have their own version of the character, their own name. You know, mine is Anna.",
+          "zh": "我們希望大家都有屬於自己版本的角色和名字。像我的角色就叫 Anna。",
+          "tip": "\"version of the\" 連讀成 ver-zhun-uv-the；\"mine is\" 連音成 mi-niz。"
+        },
+        {
+          "start": 13.47,
+          "end": 16.86,
+          "en": "Uh, she's got a British accent. She's super cool.",
+          "zh": "呃，她講英國腔，超酷的。",
+          "tip": "\"got a\" 彈舌連讀成 god-da；\"super cool\" 拉長 super 展現自然的熱情。"
+        },
+        {
+          "start": 17.19,
+          "end": 19.95,
+          "en": "Uh, knows a lot about style and fashion, all that good stuff.",
+          "zh": "懂很多穿搭跟時尚，諸如此類有趣的事。",
+          "tip": "\"a lot about\" 連讀成 a-lo-da-bout；\"all that good stuff\" 當成固定口語語塊順暢帶過。"
+        },
+        {
+          "start": 20.1,
+          "end": 26.31,
+          "en": "But the idea was we didn't—we actually wanted as little traditional interface as possible because the interface was meant to be",
+          "zh": "但核心理念是我們不想——其實我們希望傳統介面越少越好，因為這個介面原本就設計成",
+          "tip": "\"as little ... as possible\" 兩個 as 輕讀成 əz，重音放在 little 和 possible。"
+        },
+        {
+          "start": 26.31,
+          "end": 31.2,
+          "en": "conversational, right? And so, as you're saying before, there's—it's cute, it's fun.",
+          "zh": "對話式的，對吧？所以就像你剛才說的，它很可愛、很好玩。",
+          "tip": "\"conversational\" 重音在第三音節 con-ver-SA-tional。"
+        },
+        {
+          "start": 31.2,
+          "end": 36.75,
+          "en": "But underneath all of that cuteness, I think lies a pretty big idea about, to pass this point, the future of computing.",
+          "zh": "但在這份可愛的外表底下，我覺得其實蘊藏著一個很大的想法，關於運算的未來。",
+          "tip": "倒裝句 \"underneath ... lies a pretty big idea\" 很有演講張力，在 cuteness 後微停頓再帶出 lies。"
+        },
+        {
+          "start": 36.75,
+          "end": 45.12,
+          "en": "And, you know, calling it Muse OS doesn't quite feel right because it's bigger than that, right? Um, in terms of the rest of it, like I",
+          "zh": "而且你知道，叫它 Muse OS 感覺不太精準，因為它的格局不只這樣，對吧？至於其他部分，就像我",
+          "tip": "\"doesn't quite feel right\" 語氣委婉但堅定，重音在 quite 與 right。"
+        },
+        {
+          "start": 45.12,
+          "end": 47.88,
+          "en": "said before, like we wanted it to feel very, very personal.",
+          "zh": "前面說的，我們希望它讓人感覺非常、非常貼近個人。",
+          "tip": "重複 \"very, very\" 時第一個拉長、第二個加重，自然傳達設計團隊的執著。"
+        },
+        {
+          "start": 48.03,
+          "end": 50.7,
+          "en": "We want it to feel fun. It's a fun, lightweight device, right?",
+          "zh": "我們想讓它用起來很有趣。它就是個好玩又輕巧的裝置，對吧？",
+          "tip": "\"want it to\" 連讀成 wan-nit-ta，唸起來更流暢不卡頓。"
+        },
+        {
+          "start": 50.7,
+          "end": 52.95,
+          "en": "And we want it to feel like it. It's just that.",
+          "zh": "我們就希望它帶給人那樣的感覺，就是這麼單純。",
+          "tip": ""
+        },
+        {
+          "start": 52.95,
+          "end": 56.19,
+          "en": "So you notice there's all sorts of little Easter eggs, little things you",
+          "zh": "所以你會發現裡面藏了各式各樣的小彩蛋、各種你可以玩的小細節，",
+          "tip": "\"all sorts of\" 連音念成 all-sort-suv；\"Easter eggs\" 連讀成 Easter-regs。"
+        },
+        {
+          "start": 56.19,
+          "end": 60.12,
+          "en": "can do, fidgety type things. The UI changes color based on your, your—",
+          "zh": "那種拿在手上會忍不住一直把玩的小巧思。介面還會根據你的、你的——",
+          "tip": "\"based on\" 連音念成 bay-ston；\"fidgety\" 重音在第一音節 FI-dge-ty。"
+        },
+        {
+          "start": 60.12,
+          "end": 64.95,
+          "en": "the wardrobe of your, your Muse. Um, you know, for us it was, you know, a",
+          "zh": "根據你家 Muse 的穿搭來變色。對我們來說，呃，",
+          "tip": ""
+        },
+        {
+          "start": 64.95,
+          "end": 69.48,
+          "en": "lot of, like, what we've been doing has been honestly fun, right?",
+          "zh": "我們一直在做的很多事情，老實說真的滿好玩的，對吧？",
+          "tip": "\"what we've been doing\" 連讀輕快，重音放在 honestly FUN。"
+        },
+        {
+          "start": 69.48,
+          "end": 71.4,
+          "en": "And like a little fidget spinner up or down.",
+          "zh": "就像個小小的指尖陀螺一樣，可以上下撥弄。",
+          "tip": "\"up or down\" 的 or 弱化念成 er，連起來像 up-er-down。"
+        },
+        {
+          "start": 71.91,
+          "end": 77.25,
+          "en": "Yeah. And, you know, the fidget—the design of all those things is programmatic. If you flip it around and you notice",
+          "zh": "對。而且那些把玩互動的設計全都是程式即時生成的。如果你把它翻轉過來，你會注意到",
+          "tip": "\"programmatic\" 重音在第三音節 pro-gram-MA-tic；\"flip it around\" 連音成 fli-pi-da-round。"
+        },
+        {
+          "start": 77.25,
+          "end": 82.2,
+          "en": "the, uh, your character falls as Bauhaus was showing earlier, and that's all—",
+          "zh": "你的角色會像剛剛 Bauhaus 展示的那樣掉下去，這一切都——",
+          "tip": ""
+        },
+        {
+          "start": 82.62,
+          "end": 90.45,
+          "en": "That's all based on, you know, this—the model knowing what sort of a character you've got and how it would actually fall in real time.",
+          "zh": "這一切都是基於模型即時理解你的角色設定，進而算它當下會怎麼掉下來。",
+          "tip": "\"what sort of a\" 口語常縮成 what-sor-da-va；句尾 \"in real time\" 放慢加重，凸顯技術亮點。"
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "as little ... as possible",
+          "zh": "盡可能減少……、越少……越好",
+          "usage": "談產品設計或簡化流程時極實用，例如 \"We want as little friction as possible for users.\""
+        },
+        {
+          "phrase": "doesn't quite feel right",
+          "zh": "感覺不太對勁、總覺得不太精準",
+          "usage": "產品評審或命名討論時，用來委婉表達直覺上還不到位，不會太武斷。"
+        },
+        {
+          "phrase": "underneath all of that lies...",
+          "zh": "在這些表象底下其實蘊藏著……",
+          "usage": "簡報或受訪時用來從表面功能切換到核心願景與大策略的漂亮轉折句。"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "video_id": "ohQzAozy9qc",
+      "channel_title": "My First Million",
+      "title": "Warren Buffett's First Business at 15",
+      "duration_sec": 154,
+      "published": "2026-12-06T22:49:43Z",
+      "conv_score": 9.0,
+      "conv_reason": "商業播客｜巴菲特15歲創業故事",
+      "is_top10": true,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.56,
+          "en": "When Warren was 10 or 11 years old, he used to go to this racetrack in Omaha called Aksarba, Nebraska spelled backwards.",
+          "zh": "華倫巴菲特十、十一歲的時候，常去奧馬哈一座叫做 Ak-Sar-Ben 的賽馬場——就是把 Nebraska 倒過來拼。",
+          "tip": "\"used to\" 念成 /ˈjuːstə/；\"10 or 11\" 連音成 te-ner-e-le-ven（註：馬場原名 Ak-Sar-Ben，即 Nebraska 倒拼）。"
+        },
+        {
+          "start": 7.04,
+          "end": 13.54,
+          "en": "He used to publish racing tips called Stable Boy Selections, basically telling you what horses to bet on.",
+          "zh": "他以前會自己發行名為「馬僮精選」的賽馬明牌，基本上就是告訴你該下注哪幾匹馬。",
+          "tip": "\"basically\" 在口語裡常縮成三音節 BASE-ic-ly；\"bet on\" 連讀且 t 閃音化成 be-don。"
+        },
+        {
+          "start": 13.54,
+          "end": 20.86,
+          "en": "And then also what he would do is when all the races had been run, he'd collect all the discarded tickets on the ground.",
+          "zh": "另外他還會做一件事：等所有賽程跑完後，他會去撿地上所有被人丟掉的彩券。",
+          "tip": "\"what he would do is\" 口語講故事很常見的鋪陳句型，連讀偏快，\"he'd\" 輕念帶過。"
+        },
+        {
+          "start": 21.16,
+          "end": 27.12,
+          "en": "And he'd go home and go through each one carefully to see if some drunk had thrown out a winning ticket.",
+          "zh": "然後他會帶回家，一張一張仔細翻找，看有沒有醉漢不小心把中獎彩券給丟了。",
+          "tip": "\"go through each one\" 連音順暢；\"thrown out a\" 連讀成 throw-nou-da。"
+        },
+        {
+          "start": 27.12,
+          "end": 31.22,
+          "en": "And he'd find a few, but he was too young to go to the window to collect.",
+          "zh": "他還真的會找到幾張，但他年紀太小，沒辦法自己去櫃檯領獎。",
+          "tip": "\"find a few\" 連讀成 fin-da-few；\"too young to\" 裡 to 弱讀成 tuh。"
+        },
+        {
+          "start": 31.5,
+          "end": 35.86,
+          "en": "So he would give them to his Aunt Alice, who would go and collect for him.",
+          "zh": "所以他會拿給他的愛麗絲阿姨，請她幫忙去領錢。",
+          "tip": "\"give them\" 在自然口語常念成 give-'em；\"for him\" 弱讀連音成 fo-rim。"
+        },
+        {
+          "start": 36.24,
+          "end": 43.22,
+          "en": "Around the age of 14 or 15, he had a very good friend in high school called Don Danley.",
+          "zh": "大概十四、五歲的時候，他在高中有個非常要好的朋友，叫 Don Danley。",
+          "tip": "\"Around the age of\" 連貫念出，of 弱讀成 uv。"
+        },
+        {
+          "start": 43.9,
+          "end": 46.14,
+          "en": "And Danley was a tinkerer.",
+          "zh": "Danley 是個愛動手拆裝修東西的人。",
+          "tip": "\"tinkerer\" 念成 TINK-er-er，指喜歡鼓搗機械、動手改造的人。"
+        },
+        {
+          "start": 46.32,
+          "end": 48.0,
+          "en": "He was like very mechanically inclined.",
+          "zh": "他就是那種非常有機械天分的人。",
+          "tip": "\"mechanically inclined\" 是很道地的搭配詞，重音在 CAN 與 CLINED；口語插入的 \"like\" 輕輕帶過即可。"
+        },
+        {
+          "start": 48.0,
+          "end": 55.32,
+          "en": "So one time, I think Warren went to his home and he saw that Don's working on a pinball machine in his garage.",
+          "zh": "有一次，我記得華倫去他家，看到 Don 正在車庫裡修理一台彈珠台。",
+          "tip": "\"working on a\" 連音成 working-o-na；美式發音 \"garage\" 重音在第二音節 ga-RAGE。"
+        },
+        {
+          "start": 55.32,
+          "end": 57.78,
+          "en": "And he asked Don what he was doing.",
+          "zh": "他就問 Don 在做什麼。",
+          "tip": ""
+        },
+        {
+          "start": 57.86,
+          "end": 61.08,
+          "en": "He said, \"Oh, I just bought this pinball machine that wasn't working.\"",
+          "zh": "對方說：「喔，我剛買了這台壞掉的彈珠台。」",
+          "tip": "引用對話時語氣稍微切換，\"just bought\" 的 t 不明顯爆破，自然滑到 bought。"
+        },
+        {
+          "start": 61.22,
+          "end": 63.62,
+          "en": "They gave it away. It paid like 15 bucks for it.",
+          "zh": "他們幾乎是白送的，大概只花了 15 塊美金就買到了。",
+          "tip": "\"gave it away\" 連音念成 ga-vi-da-way；\"for it\" 連成 fo-rit（註：口語原意應為 I paid）。"
+        },
+        {
+          "start": 64.18,
+          "end": 65.56,
+          "en": "And I think I can get it working.",
+          "zh": "而且我覺得我能把它修好。",
+          "tip": "\"get it working\" 連讀成 ge-dit-working，是非常實用的口語片語。"
+        },
+        {
+          "start": 66.36,
+          "end": 70.26,
+          "en": "And Warren asked him, \"How much is it going to cost?\"",
+          "zh": "華倫就問他：「修好大概要花多少錢？」",
+          "tip": "\"is it going to\" 口語常流暢連讀成 i-zit-gonna。"
+        },
+        {
+          "start": 70.34,
+          "end": 75.18,
+          "en": "He said, \"It's going to cost like $3 in parts and maybe a couple of hours to get it working.\"",
+          "zh": "他說：「零件費大概 3 塊錢，再花個兩小時就能修好。」",
+          "tip": "\"a couple of hours\" 常縮讀成 a-cup-la-hours，重音落在 hours。"
+        },
+        {
+          "start": 75.86,
+          "end": 81.72,
+          "en": "And then Warren says, \"Can you find more machines like this which don't work?\"",
+          "zh": "華倫接著問：「你還能找到更多像這樣壞掉的機器嗎？」",
+          "tip": "\"Can you\" 弱讀成 can-ya；問句結尾 \"don't work\" 語調自然上揚。"
+        },
+        {
+          "start": 82.16,
+          "end": 86.46,
+          "en": "He said, \"Oh yeah, there's a lot of machines you can buy which people don't want them because they don't work, etc.\"",
+          "zh": "他說：「喔當然，有很多這種機器可以買，大家因為壞掉了就不要了等等。」",
+          "tip": "\"a lot of\" 念成 a-la-da；這種即興口語常見文法稍微重複（which...them），跟讀重點放在流暢度與節奏。"
+        },
+        {
+          "start": 87.16,
+          "end": 93.46,
+          "en": "So Don and him formed a company in their minds; they never actually incorporated anything.",
+          "zh": "於是 Don 跟他就在腦中成立了一家公司，他們其實從沒正式登記設立。",
+          "tip": "\"incorporated\" 重音在 COR（in-COR-po-ra-ted）；\"in their minds\" 略帶幽默語氣。"
+        },
+        {
+          "start": 93.66,
+          "end": 97.42,
+          "en": "They called it the Wilson Coin Operated Amusement Company.",
+          "zh": "他們把公司取名為「威爾森投幣娛樂公司」。",
+          "tip": "\"called it\" 連成 call-dit；公司名稱五個字穩健清楚念出，帶一點煞有其事的喜感。"
+        },
+        {
+          "start": 98.14,
+          "end": 100.96,
+          "en": "And they went to barbershops in D.C.",
+          "zh": "然後他們跑去華府的理髮店。",
+          "tip": ""
+        },
+        {
+          "start": 101.68,
+          "end": 108.62,
+          "en": "And these two boys, you know, kind of, you know, nerdy-looking 15-year-olds, they went to the barber and said,",
+          "zh": "這兩個男生——你知道的，看起來有點書呆子氣的 15 歲少年——走到理髮師面前說：",
+          "tip": "\"you know, kind of\" 這類口語填充詞音量輕、速度偏快，真正重音放在 \"nerdy-looking\"。"
+        },
+        {
+          "start": 108.7,
+          "end": 110.2,
+          "en": "\"Look, we work for Mr. Wilson.\"",
+          "zh": "「聽著，我們是替威爾森先生工作的。」",
+          "tip": "\"Look,\" 當作開啟提案的口語起手式，短促停頓一下再進重點。"
+        },
+        {
+          "start": 110.76,
+          "end": 113.2,
+          "en": "And Mr. Wilson did not exist as a fictitious character.",
+          "zh": "而威爾森先生根本不存在，是個虛構人物。",
+          "tip": "\"fictitious\" 念成 fic-TI-shus，重音在第二音節。"
+        },
+        {
+          "start": 113.2,
+          "end": 129.02,
+          "en": "\"We work for Mr. Wilson, and Mr. Wilson has asked us to present you with a proposition that we can put a pinball machine in the barbershop, and we'll come by once a week, and whatever coins are in there, we'll split it 50-50 with you.\"",
+          "zh": "「我們替威爾森先生工作，他請我們向您提出一個合作方案：我們可以在您店裡放一台彈珠台，每週來一次，裡面有多少硬幣，我們就跟您五五分帳。」",
+          "tip": "長句可按意群拆開換氣：asked us to present you / with a proposition / put a pinball machine / come by once a week / split it 50-50；\"asked us\" 連音成 ask-tus。"
+        },
+        {
+          "start": 129.3,
+          "end": 130.86,
+          "en": "\"Half for you and half for Mr. Wilson.\"",
+          "zh": "「一半歸您，一半歸威爾森先生。」",
+          "tip": "前後對稱結構，重音落在兩個 \"Half\" 與 \"you\"、\"Mr. Wilson\"，簡短有力。"
+        },
+        {
+          "start": 131.58,
+          "end": 134.86,
+          "en": "So the barber said, \"Yeah, put it in the corner, right?\"",
+          "zh": "於是理髮師說：「好啊，就放角落吧。」對吧？",
+          "tip": "\"put it in the\" 連讀成 pu-di-din-the，非常典型的美式閃音連讀。"
+        },
+        {
+          "start": 134.86,
+          "end": 144.94,
+          "en": "And so Warren got Danley busy fixing pinball machines, and the two of them would go on weekends and, you know, get barbershops.",
+          "zh": "於是華倫讓 Danley 忙著修彈珠台，兩人就在週末出動去談更多理髮店。",
+          "tip": "\"two of them\" 口語常念成 two-uv-'em；\"got Danley busy fixing\" 是很活的動詞句型。"
+        },
+        {
+          "start": 145.18,
+          "end": 146.28,
+          "en": "Every week they're making some money.",
+          "zh": "每個禮拜他們都在穩定進帳。",
+          "tip": ""
+        },
+        {
+          "start": 146.74,
+          "end": 152.96,
+          "en": "And so I think he had eventually something like 40 barbershops with these machines.",
+          "zh": "所以我想他最後大概在 40 家理髮店都放了這些機器。",
+          "tip": "\"something like\" 輕快帶過，用來表示「大約、差不多」，重音放在 \"40\"。"
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "get it working",
+          "zh": "把它修好／讓它跑起來",
+          "usage": "工程或專案討論中極常用的自然口語，比 repair / make it functional 更道地。"
+        },
+        {
+          "phrase": "present you with a proposition",
+          "zh": "向你提出一個合作方案／提議",
+          "usage": "帶點正式與說服力的提案說法，談商業合作或跨團隊交換條件時可用。"
+        },
+        {
+          "phrase": "split it 50-50",
+          "zh": "五五平分／對半分帳",
+          "usage": "談合作分潤、成本分攤或資源分配時非常簡潔明快。"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "video_id": "IkO4Q-KjLe8",
+      "channel_title": "Mel Robbins",
+      "title": "The 6 Words That Changed My Life | Mel Robbins #shorts",
+      "duration_sec": 102,
+      "published": "2026-12-06T16:00:10Z",
+      "conv_score": 9.0,
+      "conv_reason": "心態溝通｜學會放手的高效口語",
+      "is_top10": true,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.28,
+          "en": "If you're going to consider the worst—what if this, what if that, what if I fail, what if I",
+          "zh": "如果你都要去想最壞的狀況——萬一這樣怎麼辦、萬一那樣怎麼辦、萬一我失敗了怎麼辦、萬一我",
+          "tip": "連續的 \"what if\" 用閃音連讀成 wha-dif，語速逐步加快，營造焦慮內耗的節奏感。"
+        },
+        {
+          "start": 5.28,
+          "end": 13.36,
+          "en": "fail—you owe it to yourself to consider the best. So every time you catch yourself in the present",
+          "zh": "失敗——那你也應該給自己一個機會，去想想最好的可能。所以每次當你在當下發現自己",
+          "tip": "\"owe it to yourself\" 連音念成 o-wit-to-yerself；\"catch yourself\" 是非常自然的口語表達。"
+        },
+        {
+          "start": 13.36,
+          "end": 19.8,
+          "en": "moment catastrophizing about the future or worrying about the future or wondering if it's all going to",
+          "zh": "正把未來災難化、為未來擔憂，或在懷疑這一切到底會不會",
+          "tip": "\"catastrophizing\" 重音在 TAS（ca-TAS-tro-phi-zing）；\"going to\" 弱讀成 gonna。"
+        },
+        {
+          "start": 19.8,
+          "end": 23.7,
+          "en": "work out, remind yourself, \"Well, I don't know if it's going to work out or not.\" And since I don't",
+          "zh": "順利成真時，提醒自己：「嗯，我其實不知道會不會成功。」既然我不知",
+          "tip": "\"work out or not\" 連讀成 wor-kou-dor-not；\"remind yourself\" 的 d 可輕弱化直接接 y。"
+        },
+        {
+          "start": 23.7,
+          "end": 30.9,
+          "en": "know, instead of catastrophizing, how about I bet on myself? And there are six words I say to myself",
+          "zh": "道，與其一直往最壞處想，不如我押注在自己身上吧？有六個字我一直對自己說：",
+          "tip": "\"how about I\" 連音念成 how-a-bou-dai；\"bet on myself\" 重音放在 bet 和 self。"
+        },
+        {
+          "start": 30.9,
+          "end": 37.76,
+          "en": "all the time. \"What if it all works out? What if it all works out? What if it all works out?\" What if",
+          "zh": "「萬一這一切都成功了呢？萬一全都順利呢？萬一真的成了呢？」萬一",
+          "tip": "核心金句 \"What if it all works out?\" 連讀成 wha-di-fi-dall-works-out，三次重複可漸進加強肯定感。"
+        },
+        {
+          "start": 37.76,
+          "end": 47.92,
+          "en": "it goes better than planned? What if it's hard, but it actually works? What if I fail, but I learn",
+          "zh": "結果比計畫的還順利呢？萬一過程很硬，但真的行得通呢？萬一我失敗了，卻學到",
+          "tip": "\"better than planned\" 的 than 弱讀成 then/thn；\"hard, but it actually works\" 在 but 前微停製造反轉。"
+        },
+        {
+          "start": 47.92,
+          "end": 54.28,
+          "en": "the thing I needed to know? What if I embarrass myself, but I'm rewarded in ways that I can't",
+          "zh": "我原本就該知道的關鍵呢？萬一我出了糗，卻換來我連想都想不到的",
+          "tip": "\"needed to\" 連成 nee-ded-tuh；\"embarrass\" 重音在第二音節 em-BAR-rass。"
+        },
+        {
+          "start": 54.28,
+          "end": 62.38,
+          "en": "imagine? What if it works out? When you tell yourself, \"What if it all works out?\"",
+          "zh": "回報呢？萬一真的成了呢？當你這樣告訴自己：「萬一這一切都順利呢？」",
+          "tip": "\"What if it works out?\" 語調收得更溫柔篤定，作為一連串提問的收束。"
+        },
+        {
+          "start": 63.14,
+          "end": 69.54,
+          "en": "it encourages you to be brave and to take the risk. It encourages you to go for it.",
+          "zh": "它會鼓舞你勇敢一點、願意承擔風險；它會鼓勵你放手一搏。",
+          "tip": "\"encourages you\" 重音在 CUR（en-CUR-a-ges）；\"go for it\" 連音念成 go-fo-rit。"
+        },
+        {
+          "start": 69.96,
+          "end": 76.52,
+          "en": "You're reminding yourself of important truth: everything to date that's ever happened to you, you've actually figured out.",
+          "zh": "你其實是在提醒自己一個重要的事實：到目前為止發生在你身上的每一件事，你其實都想辦法解決了。",
+          "tip": "\"to date\"（到目前為止）簡短停頓作強調；\"happened to you\" 的 d 與 t 合併念成 happen-to-you。"
+        },
+        {
+          "start": 76.96,
+          "end": 81.12,
+          "en": "And the reason why I know that is because you're still here and you're listening to this.",
+          "zh": "我之所以知道這一點，是因為你現在還好端端地在這裡，聽著這段話。",
+          "tip": "\"that is\" 連音念成 tha-dis；\"listening\" 只念兩個音節 LIS-ning，t 不發音。"
+        },
+        {
+          "start": 81.3,
+          "end": 85.9,
+          "en": "That means you're the kind of person that is capable of figuring things out.",
+          "zh": "這代表你就是那種有能力解決問題的人。",
+          "tip": "\"kind of\" 弱讀成 kinda；\"capable of\" 連音念成 ca-pa-bluv，重音在 CA-pa-ble。"
+        },
+        {
+          "start": 86.4,
+          "end": 90.1,
+          "en": "You're the kind of person that is capable of going through hard things.",
+          "zh": "你就是那種有能力挺過難關的人。",
+          "tip": "與前一句排比呼應，重音落在 \"hard things\"，語氣沉穩有力量。"
+        },
+        {
+          "start": 90.54,
+          "end": 96.88,
+          "en": "And if you've been able to do that in the past, then you can stand in the present and assure yourself that you'll be able to do that",
+          "zh": "既然你過去都能做到，那你現在就能站在當下，篤定地告訴自己，你也一定能夠做到——",
+          "tip": "\"been able to\" 連成 bi-na-ble-tuh；\"assure yourself\" 重音在 SURE（a-SURE）。"
+        },
+        {
+          "start": 96.88,
+          "end": 97.76,
+          "en": "in the future too.",
+          "zh": "在未來也是一樣。",
+          "tip": "語速稍微放慢，降調篤定收尾。"
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "owe it to yourself to...",
+          "zh": "你值得／你應該為自己去做……",
+          "usage": "鼓勵團隊敢於嘗試或說服對方多看正面可能時很有感染力，例如：\"We owe it to ourselves to explore the upside too.\""
+        },
+        {
+          "phrase": "bet on yourself / bet on the team",
+          "zh": "押注在自己／團隊身上、相信自己會贏",
+          "usage": "做高風險戰略決策或激勵士氣時很常聽到的美式高管口語。"
+        },
+        {
+          "phrase": "everything to date",
+          "zh": "截至目前為止的一切",
+          "usage": "簡報回顧進度、數據或過往實績時非常簡潔專業，例如：\"Based on everything we've seen to date...\""
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "video_id": "ZlUt8FD-G9I",
+      "channel_title": "Greg Isenberg",
+      "title": "Upgrade your Voice Agents with Decision Models",
+      "duration_sec": 132,
+      "published": "2026-12-06T15:00:08Z",
+      "conv_score": 9.0,
+      "conv_reason": "科技播客｜AI語音代理架構探討",
+      "is_top10": true,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.54,
+          "en": "So I need to talk about decision models.",
+          "zh": "所以我一定要聊聊決策模型。",
+          "tip": "\"need to\" 連音常弱化為 /niːtə/，重音放在 decision models。"
+        },
+        {
+          "start": 3.36,
+          "end": 10.68,
+          "en": "It's a new type of AI model that showed up this fall, and it does matter a lot for voice.",
+          "zh": "這是今年秋天出現的新型 AI 模型，對語音應用來說非常重要。",
+          "tip": "助動詞 does 重讀表強調（真的很重要），matter a lot 連讀成 /ˈmæɾərə lɑːt/。"
+        },
+        {
+          "start": 11.18,
+          "end": 15.7,
+          "en": "The idea around decision models is you hand it something.",
+          "zh": "決策模型的核心概念，就是你丟給它一段資訊。",
+          "tip": "hand it 連音 /ˈhændɪt/，口語用 hand it 取代 pass it 更自然有畫面感。"
+        },
+        {
+          "start": 16.48,
+          "end": 23.82,
+          "en": "Maybe it's like the last 10 seconds of a phone call, along with a list of questions like, is this an emergency?",
+          "zh": "比方說是一通電話最後 10 秒的內容，再附上一串問題，像是：這是緊急狀況嗎？",
+          "tip": "list of 弱讀成 /lɪstəv/；一般疑問句 is this an emergency? 句尾語調上揚。"
+        },
+        {
+          "start": 24.1,
+          "end": 25.56,
+          "en": "Is the person getting frustrated?",
+          "zh": "對方是不是開始不耐煩了？",
+          "tip": ""
+        },
+        {
+          "start": 26.26,
+          "end": 31.04,
+          "en": "Do they want a human? And then it hands back a number for each one.",
+          "zh": "他們需要轉接真人嗎？然後模型會針對每個問題回傳一個數值。",
+          "tip": "hands back /hændz bæk/ 與 for each one /fəˈriːtʃ wʌn/ 連音流暢帶過。"
+        },
+        {
+          "start": 31.78,
+          "end": 35.24,
+          "en": "Maybe it's like emergency, 94%.",
+          "zh": "比方說緊急狀況 94%。",
+          "tip": ""
+        },
+        {
+          "start": 35.24,
+          "end": 39.04,
+          "en": "Wants a human, you know, 8%, something like that.",
+          "zh": "想找真人，大概 8% 之類的。",
+          "tip": "you know 和 something like that 是美式口語緩衝詞，語速加快、音量放輕帶過。"
+        },
+        {
+          "start": 39.66,
+          "end": 43.26,
+          "en": "Before these decision models came to be,",
+          "zh": "在這些決策模型問世之前，",
+          "tip": "came to be 表「誕生、出現」，語調在句尾微揚以銜接後句。"
+        },
+        {
+          "start": 43.84,
+          "end": 48.34,
+          "en": "the same model that does the talking had to make those calls too.",
+          "zh": "負責對話的同一個模型，還得兼著做這些判斷。",
+          "tip": "make those calls 在這裡是「做判斷／決定」而非打電話，calls 帶點雙關語感。"
+        },
+        {
+          "start": 49.0,
+          "end": 55.42,
+          "en": "And it made them by writing out an answer, which turned out to be just a lot slower.",
+          "zh": "而且它是靠把答案逐字寫出來做判斷，結果速度慢了一大截。",
+          "tip": "writing out /ˈraɪɾɪŋ aʊt/ 與 turned out to be /tɜːrnd aʊtə bi/ 連讀，t 常閃音或省略。"
+        },
+        {
+          "start": 55.42,
+          "end": 62.66,
+          "en": "A decision model can answer something in a fraction of a second and it costs almost nothing.",
+          "zh": "決策模型不到一秒就能回應，而且成本幾乎趨近於零。",
+          "tip": "in a fraction of a second 連讀成 /ɪnə ˈfrækʃənəvə ˈsekənd/，語速稍快更能呼應語意。"
+        },
+        {
+          "start": 63.22,
+          "end": 65.62,
+          "en": "So it runs in the background of all these calls.",
+          "zh": "所以它可以在所有通話的背景裡默默運作。",
+          "tip": ""
+        },
+        {
+          "start": 66.6,
+          "end": 75.48,
+          "en": "The most multimodal version of decision models is a product by Google called Gemini Decisions API.",
+          "zh": "目前最具備多模態能力的決策模型，是 Google 推出的產品 Gemini Decisions API。",
+          "tip": "multimodal 重音在 MO（multi-MO-dal），專有名詞 Gemini /ˈdʒemɪnaɪ/ 咬字清楚。"
+        },
+        {
+          "start": 76.02,
+          "end": 77.78,
+          "en": "It literally just came out this month.",
+          "zh": "它這個月才剛推出而已。",
+          "tip": ""
+        },
+        {
+          "start": 78.34,
+          "end": 81.78,
+          "en": "And two things about it are pretty easy to miss.",
+          "zh": "而且它有兩個細節非常容易被忽略。",
+          "tip": "pretty 輕讀成 /ˈprɪɾi/，重音放在 easy 與 miss 上。"
+        },
+        {
+          "start": 81.78,
+          "end": 86.4,
+          "en": "The first is that Google listens to the audio itself.",
+          "zh": "第一點，Google 是直接聽音訊本身。",
+          "tip": "the audio 中的 the 因後接母音念成 /ðiː/，句尾重音強調 itself。"
+        },
+        {
+          "start": 86.4,
+          "end": 90.52,
+          "en": "So it hears something, it hears how something was said,",
+          "zh": "所以它聽得到的不只是內容，而是話是「怎麼說的」，",
+          "tip": "口語自我修正（hears something → hears how...），重音明顯落在 how 上做對比。"
+        },
+        {
+          "start": 90.98,
+          "end": 95.14,
+          "en": "like, I don't know, \"I'm fine\" in a flat, tight voice,",
+          "zh": "比如說，用平淡又緊繃的語氣說「我沒事」，",
+          "tip": "I don't know 速念成 /aɪdənoʊ/；念 \"I'm fine\" 時刻意壓平語調模仿語境。"
+        },
+        {
+          "start": 95.14,
+          "end": 100.14,
+          "en": "which is obviously different than \"I'm fine\" with like, ha ha ha, laughing.",
+          "zh": "這顯然跟邊笑邊說「我沒事」完全不同。",
+          "tip": "美式口語常用 different than 取代 different from；兩次 \"I'm fine\" 要做出語氣反差。"
+        },
+        {
+          "start": 101.46,
+          "end": 104.42,
+          "en": "A transcript isn't going to be able to tell that apart.",
+          "zh": "光看逐字稿是完全分辨不出來的。",
+          "tip": "going to 連音念成 gonna，be able to 弱化為 /bi ˈeɪbəltə/，重音在 tell... apart。"
+        },
+        {
+          "start": 105.2,
+          "end": 110.68,
+          "en": "The second is that a number lets you match your caution to the stakes.",
+          "zh": "第二點，有個量化數值能讓你依照風險高低來調整謹慎程度。",
+          "tip": "lets you 顎化連音成 /ˈletʃu/，重音落在 match、caution、stakes 三個實詞。"
+        },
+        {
+          "start": 110.68,
+          "end": 122.34,
+          "en": "So if the agent is 70% sure the caller wants to book a visit, book it, because a wrong guest is going to cost you very little here.",
+          "zh": "所以如果語音助理有 70% 把握來電者想預約參觀，就直接訂下去，因為就算猜錯，在這裡的代價也很低。",
+          "tip": "book it 連音 /ˈbʊkɪt/，going to 念成 gonna，cost you 顎化連音成 /ˈkɔːstʃu/。"
+        },
+        {
+          "start": 122.8,
+          "end": 131.4,
+          "en": "But if it's 70% sure that they ask for a refund, you'd want 95% or more before actually giving it your money.",
+          "zh": "但如果它只有 70% 把握對方要求退款，你在真的把錢退出去之前，會希望把握度達到 95% 以上。",
+          "tip": "you'd want 輕快帶過，與前句的 70% 做對比，重音放在 refund 與 95% or more。"
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "in a fraction of a second",
+          "zh": "一瞬間、不到一秒",
+          "usage": "在產品或技術簡報中形容系統延遲極低、反應極快，比 very fast 更有畫面感。"
+        },
+        {
+          "phrase": "match your caution to the stakes",
+          "zh": "依風險高低調整謹慎程度",
+          "usage": "在架構決策或風控會議討論門檻設定與權衡（trade-off）時，精準又有說服力。"
+        },
+        {
+          "phrase": "tell [something] apart",
+          "zh": "分辨、區分兩者差異",
+          "usage": "討論兩個訊號、方案或情境難以區分時使用，比 distinguish 更道地口語。"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "video_id": "RtZORHBWw38",
+      "channel_title": "The Prof G Pod – Scott Galloway",
+      "title": "Parenting is a one-way street",
+      "duration_sec": 80,
+      "published": "2026-12-07T01:35:28Z",
+      "conv_score": 8.8,
+      "conv_reason": "播客獨白｜談育兒與人生意義",
+      "is_top10": true,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.7,
+          "en": "In New York on a crisp evening, I'm here to talk a little bit about parenting.",
+          "zh": "在紐約一個微涼清爽的傍晚，我想來稍微聊聊教養這件事。",
+          "tip": "talk a little bit about 連讀緊密，little bit 常弱讀成 /ˈlɪɾəl bɪt/，語氣輕鬆自然。"
+        },
+        {
+          "start": 6.12,
+          "end": 10.98,
+          "en": "And I think it's so easy just to be disappointed in the relationship you're having with your kids.",
+          "zh": "我覺得人很容易就對自己和孩子之間的關係感到失望。",
+          "tip": "just to 連音成 /ˈdʒʌstə/，disappointed in 連讀成 /ˌdɪsəˈpɔɪnɾɪdɪn/。"
+        },
+        {
+          "start": 11.08,
+          "end": 13.96,
+          "en": "And that is thinking of it as a relationship where you give and you get.",
+          "zh": "原因就是我們把它想成一段「有付出就要有回報」的關係。",
+          "tip": "thinking of it as 連成 /ˈθɪŋkɪŋəvɪɾæz/，give and you get 節奏工整、重音在 give 和 get。"
+        },
+        {
+          "start": 14.18,
+          "end": 15.9,
+          "en": "And you think, God, I just need more here.",
+          "zh": "然後心裡會想：天啊，我需要從這裡得到更多。",
+          "tip": "God 帶點嘆氣感，重音拉長在 more，傳達內心的期待與無奈。"
+        },
+        {
+          "start": 16.0,
+          "end": 20.26,
+          "en": "I need more kindness or I need you to happily talk to me or whatever it is.",
+          "zh": "我需要你多一點善意，或是開開心心跟我聊天，諸如此類的。",
+          "tip": "or whatever it is 是極道地的收尾語塊，快速輕讀 /ər wʌˈɾevərɪɾɪz/。"
+        },
+        {
+          "start": 20.5,
+          "end": 24.08,
+          "en": "My advice to parents is that it's pretty much a one-way street.",
+          "zh": "我給父母的建議是：教養基本上就是一條單行道。",
+          "tip": "pretty much 連讀表「基本上」，重音落在 one-way street 點出核心觀點。"
+        },
+        {
+          "start": 24.34,
+          "end": 27.68,
+          "en": "At the end of it or along the way, you'll have moments of real surprise and delight.",
+          "zh": "到了最後，或是在這一路上，你會收穫真正充滿驚喜與喜悅的片刻。",
+          "tip": "At the end of it 連讀成 /æɾi ˈendəvɪt/，surprise and delight 語調上揚帶出溫暖感。"
+        },
+        {
+          "start": 27.68,
+          "end": 32.2,
+          "en": "But to think that it's a two-way relationship just sets you up for disappointment.",
+          "zh": "但如果以為這是雙向對等的關係，只會讓自己注定失望。",
+          "tip": "sets you up 顎化連讀成 /ˈsetʃu ʌp/，two-way 重讀與前文的 one-way 形成對比。"
+        },
+        {
+          "start": 32.2,
+          "end": 36.82,
+          "en": "I'm not suggesting that you let your kid walk all over you or be rude to you or disrespect you.",
+          "zh": "我不是要你放任孩子踩在你頭上、對你沒禮貌或不尊重你。",
+          "tip": "walk all over you 連音成 /wɔːk ɔːl ˈoʊvər ju/，三個動詞片語排比語氣逐步加強。"
+        },
+        {
+          "start": 36.82,
+          "end": 39.86,
+          "en": "But if you're thinking it's gonna be some kind of Hallmark Channel",
+          "zh": "但如果你期待它會像某種溫馨美劇頻道那樣的",
+          "tip": "gonna 取代 going to、some kind of 弱化為 /sʌm ˈkaɪndə/，句尾語調懸住銜接下句。"
+        },
+        {
+          "start": 39.86,
+          "end": 44.58,
+          "en": "relationship—and occasionally it is—but if that's your expectation, I think you're gonna be disappointed.",
+          "zh": "親子關係——偶爾確實會如此——但如果那是你的預設期待，我覺得你一定會失望。",
+          "tip": "插入語 and occasionally it is 語速加快、音高略降，再回到主句強調 expectation。"
+        },
+        {
+          "start": 44.58,
+          "end": 51.08,
+          "en": "The key is that as we get towards the end, we realize we found our purpose. And how do you find your purpose?",
+          "zh": "關鍵在於，當我們走到人生尾聲，會發現自己找到了人生的意義。那你要怎麼找到人生的意義呢？",
+          "tip": "how do you 速念成 /ˈhaʊɾəjə/，設問句自然引導聽眾思考。"
+        },
+        {
+          "start": 51.08,
+          "end": 55.7,
+          "en": "You invest so much in something you could never get any sort of kind of material, visible return.",
+          "zh": "你全心投入在一件永遠不可能帶給你任何物質或可見回報的事情上。",
+          "tip": "so much 重讀拉長；sort of kind of 是即興口語常見的緩衝填充，輕快帶過即可。"
+        },
+        {
+          "start": 55.7,
+          "end": 60.56,
+          "en": "And I love that saying from The Little Prince: \"The essential is invisible to the eye.\"",
+          "zh": "我很喜歡《小王子》裡的那句話：「真正重要的東西，用眼睛是看不見的。」",
+          "tip": "引用名言前稍作停頓，essential 與 invisible 清楚重讀，放慢語速更有分量。"
+        },
+        {
+          "start": 60.56,
+          "end": 63.9,
+          "en": "And your relationship with your kids is invisible to the eye.",
+          "zh": "而你和孩子之間的關係，正是眼睛看不見的。",
+          "tip": ""
+        },
+        {
+          "start": 63.9,
+          "end": 69.64,
+          "en": "It is essential, but for long stretches, wow, it is a one-way street.",
+          "zh": "它至關重要，但在很長一段時間裡，哇，它真的是一條單行道。",
+          "tip": "刻意不縮寫成 It's，把 It is 分開並重讀 is，強化肯定與感嘆語氣。"
+        },
+        {
+          "start": 69.64,
+          "end": 73.0,
+          "en": "Look at this one-way street, Crosby. God.",
+          "zh": "看看這條單行道，Crosby 街，天啊。",
+          "tip": ""
+        },
+        {
+          "start": 73.0,
+          "end": 79.0,
+          "en": "I don't care—most beautiful city, or not most beautiful, best city in the world, hands down, hands down.",
+          "zh": "我不管，最美的城市，好吧就算不是最美，也絕對是全世界最棒的城市，毫無疑問、當之無愧。",
+          "tip": "hands down 重讀兩次表「毫無懸念、絕對勝出」，口語強調時非常有力。"
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "set [someone] up for disappointment",
+          "zh": "讓自己注定失望、埋下失望的伏筆",
+          "usage": "在團隊對齊或管理利害關係人預期時，用來提醒過度樂觀的目標會造成後續落差。"
+        },
+        {
+          "phrase": "walk all over [someone]",
+          "zh": "踩在別人頭上、任意擺布某人",
+          "usage": "在 1-on-1 或跨部門合作討論界線時，口語表達「不能一味退讓、任人予取予求」。"
+        },
+        {
+          "phrase": "hands down",
+          "zh": "毫無疑問、絕對勝出",
+          "usage": "在會議或輕鬆交流中力挺某個方案、工具或體驗是最佳選擇時，放句尾加強語氣。"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "video_id": "sJNL-et_H-8",
+      "channel_title": "To The Point English with Ben.",
+      "title": "Cambridge Writing Made Simple: 3 Tips to Reduce the Stress of Writing! FCE, CAE, CPE exam",
+      "duration_sec": 174,
+      "published": "2026-12-06T17:00:39Z",
+      "conv_score": 8.8,
+      "conv_reason": "英式教學｜英文寫作減壓三技巧",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.32,
+          "en": "I know that for most students it's the writing paper that causes the most stress and anxiety"
+        },
+        {
+          "start": 6.32,
+          "end": 11.8,
+          "en": "when preparing for a Cambridge English exam. Now I know that because of the feedback I get from my"
+        },
+        {
+          "start": 11.8,
+          "end": 18.76,
+          "en": "students and the comments I see on my YouTube videos. So I want to help you by sharing three"
+        },
+        {
+          "start": 18.76,
+          "end": 24.32,
+          "en": "ways that you can simplify the writing tasks and hopefully reduce some of that stress and anxiety."
+        },
+        {
+          "start": 24.32,
+          "end": 30.54,
+          "en": "Now the first thing you can do is use the same structure in every task."
+        },
+        {
+          "start": 30.92,
+          "end": 39.32,
+          "en": "And when I talk about the structure, really I'm talking about the paragraphs or the sections that you use to present the content and the information you're sharing."
+        },
+        {
+          "start": 39.94,
+          "end": 42.96,
+          "en": "So it will either look like this or like this."
+        },
+        {
+          "start": 43.32,
+          "end": 51.28,
+          "en": "So you have an introduction paragraph, a conclusion paragraph, and in between two or three main body paragraphs."
+        },
+        {
+          "start": 51.28,
+          "end": 65.24,
+          "en": "Now, of course, those are typical structures for an essay, but you can also use the same structure for proposals and reports, your articles, your reviews and even informal letters or emails to friends."
+        },
+        {
+          "start": 65.42,
+          "end": 73.06,
+          "en": "Now, of course, you're not going to have a formal introduction and conclusion, but you are going to have some kind of opening sentence and closing sentence."
+        },
+        {
+          "start": 73.06,
+          "end": 83.32,
+          "en": "And it's the same with articles and reviews. Maybe you don't need a formal academic introduction and conclusion, but some kind of opening paragraph and closing paragraph."
+        },
+        {
+          "start": 83.78,
+          "end": 88.54,
+          "en": "The second way you can simplify your text is by using the task itself."
+        },
+        {
+          "start": 88.98,
+          "end": 94.9,
+          "en": "So, of course, you need to pay attention to the task to make sure that you complete the task, that you do everything that is asked of you."
+        },
+        {
+          "start": 94.9,
+          "end": 100.68,
+          "en": "But if you underline the main aspects of the task, that will help you structure your text."
+        },
+        {
+          "start": 100.68,
+          "end": 104.98,
+          "en": "So you can dedicate one paragraph to each aspect of the task, for example."
+        },
+        {
+          "start": 105.26,
+          "end": 108.76,
+          "en": "And the third thing to keep in mind is the marking criteria."
+        },
+        {
+          "start": 109.42,
+          "end": 112.84,
+          "en": "It's really useful to know exactly what the examiners are looking for."
+        },
+        {
+          "start": 112.96,
+          "end": 115.86,
+          "en": "So learn the marking criteria for the writing paper."
+        },
+        {
+          "start": 115.98,
+          "end": 121.16,
+          "en": "They are the same for all the tasks, and they are content, communicative achievement, organization, and language."
+        },
+        {
+          "start": 121.68,
+          "end": 128.64,
+          "en": "So with the content criterion, make sure that the target reader is fully informed and all the content is relevant to the task,"
+        },
+        {
+          "start": 128.64,
+          "end": 130.96,
+          "en": "so that you have completed the task basically."
+        },
+        {
+          "start": 131.58,
+          "end": 139.72,
+          "en": "For the communicative achievement, think about the register you're using and whether you've used the conventions of the task."
+        },
+        {
+          "start": 139.88,
+          "end": 142.08,
+          "en": "So an essay must read like an essay."
+        },
+        {
+          "start": 142.62,
+          "end": 144.36,
+          "en": "A review must read like a review."
+        },
+        {
+          "start": 144.64,
+          "end": 146.94,
+          "en": "A report must read like a report."
+        },
+        {
+          "start": 147.42,
+          "end": 149.04,
+          "en": "The examiners want to see the distinction."
+        },
+        {
+          "start": 149.04,
+          "end": 157.28,
+          "en": "The organisation criterion, that's looking at the logical sentences, logical paragraphs, cohesive devices, organisational patterns,"
+        },
+        {
+          "start": 157.28,
+          "end": 162.2,
+          "en": "and punctuation. And finally the language criterion that's focusing on the grammar"
+        },
+        {
+          "start": 162.2,
+          "end": 166.22,
+          "en": "and vocabulary. The examiners want to see a wide range of grammar and vocabulary"
+        },
+        {
+          "start": 166.22,
+          "end": 170.56,
+          "en": "in the text. So keeping those tips in mind, start practicing today, stop"
+        },
+        {
+          "start": 170.56,
+          "end": 175.4,
+          "en": "procrastinating and see what you can come up with."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 12,
+      "video_id": "Y9tF2qx87Go",
+      "channel_title": "CNBC Television",
+      "title": "Allyson Berent on neuroplasticity",
+      "duration_sec": 47,
+      "published": "2026-12-06T14:00:25Z",
+      "conv_score": 8.8,
+      "conv_reason": "專家訪談｜大腦可塑性與語言學習",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.74,
+          "en": "What does neuroplasticity look like in a kid with a neurodevelopmental disorder?"
+        },
+        {
+          "start": 4.02,
+          "end": 5.72,
+          "en": "And what does it look like for us as adults?"
+        },
+        {
+          "start": 6.22,
+          "end": 12.58,
+          "en": "And what I really put my hat on was I can learn Spanish at age 35."
+        },
+        {
+          "start": 13.18,
+          "end": 15.8,
+          "en": "I may have an accent, but I can speak it fluently."
+        },
+        {
+          "start": 16.8,
+          "end": 23.86,
+          "en": "So if I can learn at age 35 a brand new language, why can't my daughter learn at age 5?"
+        },
+        {
+          "start": 24.38,
+          "end": 25.98,
+          "en": "Why can't she learn at age 10?"
+        },
+        {
+          "start": 26.08,
+          "end": 26.94,
+          "en": "She might have an accent."
+        },
+        {
+          "start": 27.46,
+          "end": 34.26,
+          "en": "But you know what? if she can speak, if she can live independently, if she can be potty trained, if she can make a"
+        },
+        {
+          "start": 34.26,
+          "end": 39.88,
+          "en": "friend, that is a different life than what I'm reading on Wikipedia right now. But I believe"
+        },
+        {
+          "start": 39.88,
+          "end": 45.88,
+          "en": "that we have to move fast because the earlier we can get this to her, the more likely she will have less of an accent."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 13,
+      "video_id": "4YY7JWKwFzc",
+      "channel_title": "Greg Isenberg",
+      "title": "Applying to jobs, save this video",
+      "duration_sec": 47,
+      "published": "2026-12-06T23:59:09Z",
+      "conv_score": 8.5,
+      "conv_reason": "職場建議｜求職策略與心法",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.98,
+          "en": "If you're applying to jobs and hearing nothing back, I found two tools on GitHub that I'd set"
+        },
+        {
+          "start": 4.98,
+          "end": 9.9,
+          "en": "up today. The first one is called CareerOps. The annoying thing about job hunting right now"
+        },
+        {
+          "start": 9.9,
+          "end": 15.0,
+          "en": "is that a lot of job posts are fake. Companies put them up and never plan to hire anyone."
+        },
+        {
+          "start": 15.3,
+          "end": 20.96,
+          "en": "So CareerOps checks if a job is real, scores it against your resume, and tells you which ones to"
+        },
+        {
+          "start": 20.96,
+          "end": 26.02,
+          "en": "skip. And for the good ones, it rewrites your resume to fit that job, which saves you hours."
+        },
+        {
+          "start": 26.02,
+          "end": 29.14,
+          "en": "It's free and it has over 80,000 stars."
+        },
+        {
+          "start": 29.48,
+          "end": 31.08,
+          "en": "The second one is called Treg."
+        },
+        {
+          "start": 31.28,
+          "end": 34.88,
+          "en": "Most applications go to a recruiter who's looking at hundreds of them."
+        },
+        {
+          "start": 35.06,
+          "end": 39.38,
+          "en": "Treg finds the person who actually runs the team and gets you their work email."
+        },
+        {
+          "start": 39.52,
+          "end": 44.38,
+          "en": "Kind of crazy. One early user says his whole search cost him 38 cents."
+        },
+        {
+          "start": 44.54,
+          "end": 46.82,
+          "en": "If I was job hunting right now, I'd use both."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 14,
+      "video_id": "evaRD71S8dA",
+      "channel_title": "Humphrey Yang",
+      "title": "The US Stock Market is set to be open for 23 hours a day, 5 days a week starting today, Dec 6th!",
+      "duration_sec": 109,
+      "published": "2026-12-06T22:45:14Z",
+      "conv_score": 8.5,
+      "conv_reason": "清楚解說｜美股23小時交易解析",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.88,
+          "en": "So starting today, the U.S. stock market is going to be open for almost 24 hours a day."
+        },
+        {
+          "start": 5.0,
+          "end": 8.4,
+          "en": "It's actually 23 hours a day for five days a week. Here are the new hours."
+        },
+        {
+          "start": 8.58,
+          "end": 10.86,
+          "en": "This is the current U.S. stock market schedule."
+        },
+        {
+          "start": 11.08,
+          "end": 15.22,
+          "en": "Right now, there's an early session from 4 a.m. Eastern to 9.30 a.m. Eastern."
+        },
+        {
+          "start": 15.7,
+          "end": 16.94,
+          "en": "And then you have the core session."
+        },
+        {
+          "start": 17.06,
+          "end": 19.02,
+          "en": "This is what you think of when the stock market is open."
+        },
+        {
+          "start": 19.42,
+          "end": 22.72,
+          "en": "It's open from 9.30 a.m. to 4 p.m. Eastern."
+        },
+        {
+          "start": 22.92,
+          "end": 25.36,
+          "en": "And this is where most of the trading activity is going to happen."
+        },
+        {
+          "start": 25.9,
+          "end": 27.46,
+          "en": "You then have after-hour session."
+        },
+        {
+          "start": 27.46,
+          "end": 30.42,
+          "en": "and now we're introducing an overnight session right here."
+        },
+        {
+          "start": 30.54,
+          "end": 34.44,
+          "en": "As you can see, it's 9 p.m. to 4 a.m., so there is an hour break in between."
+        },
+        {
+          "start": 34.58,
+          "end": 39.46,
+          "en": "This is gonna apply to the NASDAQ, the New York Stock Exchange, ARCA, as well as a few other exchanges."
+        },
+        {
+          "start": 39.92,
+          "end": 45.36,
+          "en": "Now, even though the exchanges are now going to be 23 hours a day, five days a week, there are some brokerages"
+        },
+        {
+          "start": 45.36,
+          "end": 47.2,
+          "en": "that aren't going to allow you to do this."
+        },
+        {
+          "start": 47.28,
+          "end": 48.92,
+          "en": "The main one that comes to mind is Fidelity."
+        },
+        {
+          "start": 49.1,
+          "end": 55.18,
+          "en": "They're rolling out the ability to do overnight trading over the next couple of months to even the summer of 2027."
+        },
+        {
+          "start": 55.18,
+          "end": 59.44,
+          "en": "Some brokerages like Robinhood already offered overnight trading, but that was usually through"
+        },
+        {
+          "start": 59.44,
+          "end": 63.6,
+          "en": "a private market maker that they selected themselves to offer that type of service."
+        },
+        {
+          "start": 63.9,
+          "end": 68.0,
+          "en": "But now it's going to be standardized for those exchanges. So what does this mean for you? Well,"
+        },
+        {
+          "start": 68.06,
+          "end": 72.9,
+          "en": "in practice, the overnight trading session is probably going to act like the after hours"
+        },
+        {
+          "start": 72.9,
+          "end": 77.1,
+          "en": "trading session, which means that you can only place limit orders and the liquidity is going"
+        },
+        {
+          "start": 77.1,
+          "end": 81.52,
+          "en": "to be a lot thinner. So I expect the volume to be a lot lower as well. I think that this is a big"
+        },
+        {
+          "start": 81.52,
+          "end": 86.16,
+          "en": "headline but if you're a 401k investor or you're investing for the long term it's not going to"
+        },
+        {
+          "start": 86.16,
+          "end": 90.08,
+          "en": "really change your day-to-day that much the one situation that i'm going to be looking out for is"
+        },
+        {
+          "start": 90.08,
+          "end": 94.54,
+          "en": "on those really volatile trading days like for example a couple weeks ago when jensen resigned"
+        },
+        {
+          "start": 94.54,
+          "end": 99.7,
+          "en": "from nvidia that was a very red trading session day and with overnight hours that could be"
+        },
+        {
+          "start": 99.7,
+          "end": 104.16,
+          "en": "exacerbated in any case i will keep you posted on what happens and if you want a full list of"
+        },
+        {
+          "start": 104.16,
+          "end": 107.98,
+          "en": "brokerages offering 23 hour trading days i will leave them in the description"
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 15,
+      "video_id": "WlSv4JYCNvU",
+      "channel_title": "Bloomberg Originals",
+      "title": "The Value of Speaking Your Mind in Global Politics",
+      "duration_sec": 64,
+      "published": "2026-12-06T21:00:27Z",
+      "conv_score": 8.5,
+      "conv_reason": "領袖專訪｜堅持立場與直率表達",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "en": "You're a very outspoken politician."
+        },
+        {
+          "start": 2.0,
+          "end": 4.0,
+          "en": "It sometimes gets you in trouble."
+        },
+        {
+          "start": 4.0,
+          "end": 6.0,
+          "en": "Yeah, yeah. A little bit."
+        },
+        {
+          "start": 6.0,
+          "end": 9.0,
+          "en": "Do you ever mind, actually, or do you just like speaking your mind?"
+        },
+        {
+          "start": 9.0,
+          "end": 12.0,
+          "en": "I think you have to stand up for your principles."
+        },
+        {
+          "start": 12.0,
+          "end": 17.0,
+          "en": "What I also learned in politics very early on, like you have three choices, basically."
+        },
+        {
+          "start": 17.0,
+          "end": 21.0,
+          "en": "You hear what people are saying and you don't agree to this."
+        },
+        {
+          "start": 21.0,
+          "end": 24.0,
+          "en": "But you understand that everybody else does."
+        },
+        {
+          "start": 24.0,
+          "end": 28.0,
+          "en": "One choice is to just be quiet, not to say anything."
+        },
+        {
+          "start": 28.0,
+          "end": 33.0,
+          "en": "Very easy. Second is to say what everybody else is saying."
+        },
+        {
+          "start": 33.0,
+          "end": 37.0,
+          "en": "Also quite easy, so you feel that you're part of the team, like everything."
+        },
+        {
+          "start": 37.0,
+          "end": 43.0,
+          "en": "The hardest is to speak up and say, I'm sorry, but I think this is not right."
+        },
+        {
+          "start": 43.0,
+          "end": 46.0,
+          "en": "It's very hard, you feel very alone,"
+        },
+        {
+          "start": 46.0,
+          "end": 52.0,
+          "en": "but in the end, if you think whether you can look yourself into the eyes"
+        },
+        {
+          "start": 52.0,
+          "end": 58.0,
+          "en": "and say that, you know, I stood up when it was the point to do that."
+        },
+        {
+          "start": 58.0,
+          "end": 63.54,
+          "en": "that, then I don't think I have big regrets."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 16,
+      "video_id": "qADau1Ht6_c",
+      "channel_title": "CNN",
+      "title": "Wearables by the numbers | Chasing Life",
+      "duration_sec": 56,
+      "published": "2026-12-06T18:18:21Z",
+      "conv_score": 8.5,
+      "conv_reason": "健康科技｜各世代穿戴裝置趨勢",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.98,
+          "en": "Okay, pop quiz for you. What percentage of American adults have a smartwatch?"
+        },
+        {
+          "start": 4.56,
+          "end": 6.76,
+          "en": "Half? Would you guess? 40%."
+        },
+        {
+          "start": 6.76,
+          "end": 9.38,
+          "en": "Four in 10. Four in 10. Yeah, that sounds about right."
+        },
+        {
+          "start": 9.58,
+          "end": 14.16,
+          "en": "What percentage of Gen Z do you think were likely to own a wearable device?"
+        },
+        {
+          "start": 14.48,
+          "end": 18.48,
+          "en": "I think it's over 50%. It's 71%."
+        },
+        {
+          "start": 18.48,
+          "end": 20.98,
+          "en": "Millennials, 69%."
+        },
+        {
+          "start": 20.98,
+          "end": 23.98,
+          "en": "And Gen Xers, 65%."
+        },
+        {
+          "start": 23.98,
+          "end": 27.52,
+          "en": "This surprised me for the reason of cost alone."
+        },
+        {
+          "start": 27.6,
+          "end": 29.46,
+          "en": "Yeah. Just, you know, because these things are not cheap."
+        },
+        {
+          "start": 29.54,
+          "end": 29.84,
+          "en": "No."
+        },
+        {
+          "start": 29.74,
+          "end": 37.84,
+          "en": "I think this shows you where the priorities are, right, in terms of what people want to spend their limited or more limited income on."
+        },
+        {
+          "start": 37.94,
+          "end": 43.4,
+          "en": "If the goal was to democratize health care, I mean, how much of a hindrance is that? How do you address that?"
+        },
+        {
+          "start": 43.56,
+          "end": 51.02,
+          "en": "We are working all the time on both making the devices less expensive and coming up with ways to make it more accessible."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 17,
+      "video_id": "5ptV-NiD8no",
+      "channel_title": "Nikhil Kamath",
+      "title": "Is It Tough To Make Friends In Your Position?",
+      "duration_sec": 36,
+      "published": "2026-12-06T16:42:21Z",
+      "conv_score": 8.5,
+      "conv_reason": "領袖問答｜高層交友與人際困境",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.12,
+          "en": "Do you have friends? All the directors are my friends Work people don't count"
+        },
+        {
+          "start": 3.12,
+          "end": 8.72,
+          "en": "I don't ever treat like work, I treat like when I work with Anand Rai or Mthias or"
+        },
+        {
+          "start": 8.72,
+          "end": 13.92,
+          "en": "People ask me this question and I say who are your friends? I'll say lawyer, CA all of that, it doesn't add up"
+        },
+        {
+          "start": 13.92,
+          "end": 21.28,
+          "en": "Then I should have a life where I go to a club or no I go to a gym or something Nothing? No hobbies? Sport, gym?"
+        },
+        {
+          "start": 21.28,
+          "end": 24.72,
+          "en": "No Nothing? No Is it tough to be friends for somebody in your position?"
+        },
+        {
+          "start": 24.72,
+          "end": 26.4,
+          "en": "There's no time Outside of time?"
+        },
+        {
+          "start": 26.4,
+          "end": 31.36,
+          "en": "But even to spend time with family, I have to make sure that I pull them on to a dinner or something."
+        },
+        {
+          "start": 31.36,
+          "end": 33.4,
+          "en": "They all have their own lives now, right?"
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 18,
+      "video_id": "gU2QFqf-LEw",
+      "channel_title": "Mind the Game",
+      "title": "Dirk’s rookie year in the NBA was no easy task, but it ultimately helped shape his game.",
+      "duration_sec": 68,
+      "published": "2026-12-06T16:00:16Z",
+      "conv_score": 8.5,
+      "conv_reason": "雙人對談｜諾威斯基菜鳥年成長",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.26,
+          "en": "Tell us about just the emotion rollercoaster that you had, you know, in that first year when you got the Dallas."
+        },
+        {
+          "start": 5.26,
+          "end": 8.06,
+          "en": "Yeah, I mean, the first year was hard. It was also the lockout year."
+        },
+        {
+          "start": 8.18,
+          "end": 11.24,
+          "en": "We only had 50 games that year in two and a half months."
+        },
+        {
+          "start": 11.36,
+          "end": 15.44,
+          "en": "Back to back to back. Back to back to back. It was hard. Once the season started, I was lost."
+        },
+        {
+          "start": 15.52,
+          "end": 18.94,
+          "en": "I didn't know all the offensive calls. I didn't know all the defensive stuff."
+        },
+        {
+          "start": 19.08,
+          "end": 20.92,
+          "en": "I started off the game kind of on adrenaline."
+        },
+        {
+          "start": 21.22,
+          "end": 26.98,
+          "en": "I've had some good games and then, you know, the rookie hole came and then I didn't play for a long time."
+        },
+        {
+          "start": 26.98,
+          "end": 33.1,
+          "en": "It was frustrating times, but you know, I had Steve and I had Mike to kind of have my back and always kind of talk me up."
+        },
+        {
+          "start": 33.2,
+          "end": 36.0,
+          "en": "And Nelly was great and gave me confidence whenever he could."
+        },
+        {
+          "start": 36.12,
+          "end": 40.0,
+          "en": "The big turnaround for me was at the end of my first year when we were out of the playoffs."
+        },
+        {
+          "start": 40.0,
+          "end": 42.94,
+          "en": "And Nelly was like, listen, now the pressure's gone."
+        },
+        {
+          "start": 43.14,
+          "end": 46.68,
+          "en": "We for sure eliminated. Now we have like six, seven, eight games left."
+        },
+        {
+          "start": 46.74,
+          "end": 49.04,
+          "en": "I'm going to start you and just, you know, have fun."
+        },
+        {
+          "start": 49.14,
+          "end": 52.44,
+          "en": "That was huge. I had some big games there at the end of my first year."
+        },
+        {
+          "start": 52.6,
+          "end": 55.54,
+          "en": "And I think that gave me so much confidence for the year two."
+        },
+        {
+          "start": 55.54,
+          "end": 58.74,
+          "en": "Then coming for year two, I just felt so much more comfortable."
+        },
+        {
+          "start": 58.94,
+          "end": 59.98,
+          "en": "My English was getting better."
+        },
+        {
+          "start": 60.18,
+          "end": 61.2,
+          "en": "So yeah, that's year two."
+        },
+        {
+          "start": 61.3,
+          "end": 62.94,
+          "en": "I was just, I was way more comfortable."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 19,
+      "video_id": "FDIjIZ2HfOo",
+      "channel_title": "克雷兒 Claire",
+      "title": "過美國海關答錯一句😓小心被帶進小黑屋🇺🇸 #Shorts",
+      "duration_sec": 60,
+      "published": "2026-12-06T09:27:09Z",
+      "conv_score": 8.5,
+      "conv_reason": "英文口說｜過美國海關必學應答",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 7.14,
+          "en": "过美国海关最怕的就是被抓进去小黑屋 被问来干嘛,待多久,住哪里 这三句在海关一定会被问的英文句"
+        },
+        {
+          "start": 7.14,
+          "end": 11.54,
+          "en": "你都知道怎么回答吗? 他第一个问题就会问说 What's the purpose of your visit?"
+        },
+        {
+          "start": 11.54,
+          "end": 19.38,
+          "en": "你来是做傻子 如果你是像我家人一样 然后爸房家人就说 I'm here to visit my family 那如果你是自己来玩的话"
+        },
+        {
+          "start": 19.38,
+          "end": 26.66,
+          "en": "你可以说 for a vacation 出差公务的话 你就可以说 I'm here for a business trip 第二个问题他会问你说 你会待多久?"
+        },
+        {
+          "start": 26.66,
+          "end": 28.26,
+          "en": "How long are you staying for?"
+        },
+        {
+          "start": 28.26,
+          "end": 34.16,
+          "en": "那你就跟他说 I'm staying for 10 days 看你要待多久 第三個問題他會問你說 Where are you staying?"
+        },
+        {
+          "start": 34.16,
+          "end": 42.2,
+          "en": "你要待在哪裡啊? 像我家人要住在我家 他們就可以回答說 I'm staying with my family 那如果你住在Hotel啊 Airbnb"
+        },
+        {
+          "start": 42.2,
+          "end": 49.22,
+          "en": "你就可以說 I'm staying at this Airbnb 那如果都沒問題的話 你就會聽到 大家最喜歡聽到的三個字 Big step"
+        },
+        {
+          "start": 49.22,
+          "end": 57.22,
+          "en": "Welcome to America 你就可以來 像過三機這個地方玩啦 想知道我是怎麼在台灣一年內吧 英文念到母語等級嗎"
+        },
+        {
+          "start": 57.22,
+          "end": 59.52,
+          "en": "留言Live就傳 免费商课连接给你哦"
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 20,
+      "video_id": "9m26R0GLZQ4",
+      "channel_title": "The Daily Show",
+      "title": "Rachel Maddow on how residents of Social Circle, GA, fought against Trump’s detention center and won",
+      "duration_sec": 114,
+      "published": "2026-12-06T19:00:17Z",
+      "conv_score": 8.2,
+      "conv_reason": "脫口秀專訪｜社區草根行動故事",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "en": "There was a place in Georgia, the Social Circle."
+        },
+        {
+          "start": 2.0,
+          "end": 3.24,
+          "en": "Am I getting that name right? Social Circle, yeah."
+        },
+        {
+          "start": 3.24,
+          "end": 5.44,
+          "en": "Social Circle, Georgia. Super red place."
+        },
+        {
+          "start": 5.44,
+          "end": 12.04,
+          "en": "Uh, the Trump administration wanted to build a huge detention center there, and they fought it, and they stopped it."
+        },
+        {
+          "start": 12.04,
+          "end": 14.84,
+          "en": "Yeah. This is..."
+        },
+        {
+          "start": 14.84,
+          "end": 21.08,
+          "en": "It turns out that the consent of the governed still... As little as consent might matter to Donald Trump..."
+        },
+        {
+          "start": 21.08,
+          "end": 27.02,
+          "en": "That's a terrible joke. But-but the consent to the governed still..."
+        },
+        {
+          "start": 27.02,
+          "end": 34.62,
+          "en": "matters. Yes. And it doesn't usually get led by the representatives, the elected representatives of those people."
+        },
+        {
+          "start": 34.78,
+          "end": 36.64,
+          "en": "Right. Social circle stood up for itself."
+        },
+        {
+          "start": 37.26,
+          "end": 40.9,
+          "en": "You know, people all over the country where Trump wanted to put these mega prisons,"
+        },
+        {
+          "start": 40.9,
+          "end": 45.42,
+          "en": "these were huge warehouses to hold people by the thousands."
+        },
+        {
+          "start": 45.6,
+          "end": 52.14,
+          "en": "Those that would hold 5, 6, 7, 10, 14,000 people, all without trial, held indefinitely."
+        },
+        {
+          "start": 52.42,
+          "end": 56.74,
+          "en": "For things that are generally considered in our society, civil issues."
+        },
+        {
+          "start": 56.74,
+          "end": 58.42,
+          "en": "These are not the worst of the worst."
+        },
+        {
+          "start": 58.68,
+          "end": 64.96,
+          "en": "These are people who overstayed a student visa or are here on a green card but got a parking ticket."
+        },
+        {
+          "start": 65.12,
+          "end": 70.42,
+          "en": "Like, ticky-tack shit that normally would be treated civilly, yes?"
+        },
+        {
+          "start": 70.54,
+          "end": 76.62,
+          "en": "Yes, or they came in legally under TPS, Temporary Protected Status or something, and then the Trump administration decided to revoke it"
+        },
+        {
+          "start": 76.62,
+          "end": 82.66,
+          "en": "and suddenly basically illegalized people who had never done anything illegal in their life who were here on legal terms."
+        },
+        {
+          "start": 82.86,
+          "end": 86.7,
+          "en": "And I think we talk to each other and we say, like, oh, that's how they want to treat immigrants."
+        },
+        {
+          "start": 86.74,
+          "end": 88.28,
+          "en": "You know, that's what they want to do."
+        },
+        {
+          "start": 88.28,
+          "end": 90.44,
+          "en": "We think about it as a special..."
+        },
+        {
+          "start": 90.44,
+          "end": 93.54,
+          "en": "class of behavior by the government that's just for immigrants."
+        },
+        {
+          "start": 93.54,
+          "end": 97.52,
+          "en": "And we think, therefore, oh, you either care about immigrants or you don't. No, I'm sorry."
+        },
+        {
+          "start": 97.52,
+          "end": 104.86,
+          "en": "With a president like this, if you give him seven to ten prisons around the country that hold 10,000 people each,"
+        },
+        {
+          "start": 104.86,
+          "end": 112.06,
+          "en": "where he can hold people without trial, without access to lawyers indefinitely, you think he's only gonna leave immigrants in there?"
+        },
+        {
+          "start": 112.06,
+          "end": 113.4,
+          "en": "I just don't."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 21,
+      "video_id": "3CwWIiyytSQ",
+      "channel_title": "Jay Shetty Podcast",
+      "title": "You don't get confident before you start",
+      "duration_sec": 27,
+      "published": "2026-12-06T17:00:08Z",
+      "conv_score": 8.2,
+      "conv_reason": "播客金句｜行動後才建立自信",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.12,
+          "en": "You don't become confident before you start."
+        },
+        {
+          "start": 3.3,
+          "end": 6.12,
+          "en": "You don't become confident before you try."
+        },
+        {
+          "start": 6.54,
+          "end": 9.4,
+          "en": "You don't become confident before you fail."
+        },
+        {
+          "start": 9.68,
+          "end": 13.12,
+          "en": "You don't become confident before you do the thing."
+        },
+        {
+          "start": 13.12,
+          "end": 19.66,
+          "en": "The competence-confidence loop shows that action builds belief, not the other way around."
+        },
+        {
+          "start": 20.0,
+          "end": 26.5,
+          "en": "We wait to feel ready, but confidence is a result of experience, not a requirement to begin."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 22,
+      "video_id": "C_F99x5yL4o",
+      "channel_title": "My First Million",
+      "title": "Warren Buffett's wife left him. Here's what she did next",
+      "duration_sec": 47,
+      "published": "2026-12-06T16:13:43Z",
+      "conv_score": 8.2,
+      "conv_reason": "商業故事｜巴菲特婚姻與人生觀",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.4,
+          "en": "When you have qualities of a certain type, your wife will give you a mistress."
+        },
+        {
+          "start": 5.64,
+          "end": 9.48,
+          "en": "Several years back, there was a guy named Don Danley in Buffett's house."
+        },
+        {
+          "start": 9.62,
+          "end": 11.48,
+          "en": "He sees that Susie Buffett is not there."
+        },
+        {
+          "start": 11.58,
+          "end": 13.22,
+          "en": "And there's a new woman, Astrid."
+        },
+        {
+          "start": 13.48,
+          "end": 15.24,
+          "en": "He asks Warren, where's Susie?"
+        },
+        {
+          "start": 15.36,
+          "end": 18.58,
+          "en": "He says there are three people affected by this arrangement."
+        },
+        {
+          "start": 18.98,
+          "end": 20.6,
+          "en": "And none of them have a problem with it."
+        },
+        {
+          "start": 20.68,
+          "end": 24.2,
+          "en": "So what happened is that Susie Buffett left him."
+        },
+        {
+          "start": 24.42,
+          "end": 26.78,
+          "en": "So Susie Buffett goes to her best friend."
+        },
+        {
+          "start": 26.78,
+          "end": 28.78,
+          "en": "Tells Astrid, look, I'm worried about Warren."
+        },
+        {
+          "start": 28.92,
+          "end": 31.44,
+          "en": "I'm leaving. but someone needs to take care of him."
+        },
+        {
+          "start": 31.52,
+          "end": 35.98,
+          "en": "So I want you to make him soup three times a week and just spend time with him."
+        },
+        {
+          "start": 36.06,
+          "end": 37.88,
+          "en": "She starts doing that, she moves in."
+        },
+        {
+          "start": 38.04,
+          "end": 43.14,
+          "en": "And then later at the Berkshire meetings, Susie and Astrid would sit next to each other."
+        },
+        {
+          "start": 43.26,
+          "end": 45.48,
+          "en": "The friendship continued like nothing had happened."
+        },
+        {
+          "start": 45.6,
+          "end": 46.26,
+          "en": "It just continued."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 23,
+      "video_id": "jEUmU4UVgLc",
+      "channel_title": "Bloomberg Television",
+      "title": "Big Take: How All-Night US Stock Trading Will Change Global Markets",
+      "duration_sec": 99,
+      "published": "2026-12-06T08:00:23Z",
+      "conv_score": 8.2,
+      "conv_reason": "財經播客｜美股23小時交易影響",
+      "is_top10": false,
+      "transcript_source": "youtube_manual",
+      "segments": [
+        {
+          "start": 0.03,
+          "end": 4.07,
+          "en": "We try to speak to as many buy-side traders as we can."
+        },
+        {
+          "start": 4.08,
+          "end": 7.77,
+          "en": "And I like to ask them, you know, what's one thing that you would change about"
+        },
+        {
+          "start": 7.77,
+          "end": 10.59,
+          "en": "our equity markets if you could? And one of the really common answers as"
+        },
+        {
+          "start": 10.59,
+          "end": 15.72,
+          "en": "I get is — shorter trading hours. And key thing to understand is it's"
+        },
+        {
+          "start": 15.72,
+          "end": 19.35,
+          "en": "easier to trade when everybody else is trading."
+        },
+        {
+          "start": 19.77,
+          "end": 24.11,
+          "en": "And that's why you see liquidity concentrate on certain hours of the day."
+        },
+        {
+          "start": 24.12,
+          "end": 28.74,
+          "en": "For example, at the close, you know you're going to be able to do a lot more"
+        },
+        {
+          "start": 28.74,
+          "end": 35.13,
+          "en": "size when everybody else is trading. So I think a key thing to see — does this"
+        },
+        {
+          "start": 35.13,
+          "end": 41.25,
+          "en": "overnight session cannibalize existing liquidity and trading that's currently"
+        },
+        {
+          "start": 41.25,
+          "end": 49.74,
+          "en": "going on in the regular market session or does this overnight session bring in new liquidity and kind of grow the entire pie."
+        },
+        {
+          "start": 49.98,
+          "end": 54.12,
+          "en": "Right, because right now the amount of trading that currently happens overnight is pretty small."
+        },
+        {
+          "start": 54.15,
+          "end": 61.77,
+          "en": "Bloomberg and Bloomberg Intelligence both put it around 1%, and it was concentrated in a relatively small number of companies."
+        },
+        {
+          "start": 61.92,
+          "end": 66.72,
+          "en": "The other concern that's raised with little amount of liquidity is this risk"
+        },
+        {
+          "start": 66.72,
+          "end": 70.62,
+          "en": "that smaller dollar amounts can result in bigger share moves."
+        },
+        {
+          "start": 70.65,
+          "end": 78.33,
+          "en": "Is there a concern that there could be more market manipulation happening in overnight trading, Mike?"
+        },
+        {
+          "start": 78.36,
+          "end": 81.12,
+          "en": "Yeah, I think that's definitely a concern."
+        },
+        {
+          "start": 81.21,
+          "end": 84.6,
+          "en": "You know, obviously we've seen even in regular trading hours, there are"
+        },
+        {
+          "start": 84.6,
+          "end": 89.37,
+          "en": "sometimes, you know, bad actors who spread rumors that move share prices"
+        },
+        {
+          "start": 89.37,
+          "end": 93.33,
+          "en": "even in a very highly liquid type of regular trading day."
+        },
+        {
+          "start": 93.33,
+          "end": 98.49,
+          "en": "So the temptation there for people to spread rumors, I think will be pretty great."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 24,
+      "video_id": "xLkyeEqO6nY",
+      "channel_title": "The Wall Street Journal",
+      "title": "How a Married Father of Six Became the Face of Romance Scams",
+      "duration_sec": 175,
+      "published": "2026-12-07T01:00:08Z",
+      "conv_score": 8.0,
+      "conv_reason": "深度故事｜身份遭盜用詐騙專訪",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.56,
+          "end": 6.4,
+          "en": "In the wild world of scamming in the U.S., take a moment to consider the position of people like Tony."
+        },
+        {
+          "start": 6.78,
+          "end": 13.52,
+          "en": "He's a school truancy officer and a social media influencer, and he's breaking a lot of hearts out there."
+        },
+        {
+          "start": 13.98,
+          "end": 21.66,
+          "en": "Scammers have been using his photos to attract women on dating sites and Facebook and steal their money."
+        },
+        {
+          "start": 21.96,
+          "end": 29.78,
+          "en": "I've gotten a couple calls from females where they have been interacting with someone, some for weeks, some for months."
+        },
+        {
+          "start": 30.0,
+          "end": 35.2,
+          "en": "and then they're ghosted and then they find me to say why did you ghost me why why are you why"
+        },
+        {
+          "start": 35.2,
+          "end": 40.24,
+          "en": "are you not alone communicating with me and you know some women have sent some men some money"
+        },
+        {
+          "start": 40.24,
+          "end": 46.64,
+          "en": "back in june i received calls from some type investigator i don't know exactly who it was i"
+        },
+        {
+          "start": 46.64,
+          "end": 51.6,
+          "en": "thought it was a scam and i just ignored it i was receiving notices in the mail that had a certified"
+        },
+        {
+          "start": 51.6,
+          "end": 58.0,
+          "en": "letter again i ignored ignored ignored and then i finally got the last notice like final attempt i"
+        },
+        {
+          "start": 58.0,
+          "end": 67.48,
+          "en": "I said, let me just go and get this letter. And it was court paper from the magistrate's court saying where there was a summons for restraining order against me for harassment and stalking."
+        },
+        {
+          "start": 67.92,
+          "end": 71.2,
+          "en": "I called the magistrate's office and I told myself, I think I'm being punked."
+        },
+        {
+          "start": 71.66,
+          "end": 77.3,
+          "en": "And she was like, what do you mean? And I told her about the letter and I gave her the case number."
+        },
+        {
+          "start": 77.4,
+          "end": 86.56,
+          "en": "She said, no, that is an actual case. And you need to be prepared to appear in court on Wednesday at 915 with your attorney."
+        },
+        {
+          "start": 86.56,
+          "end": 90.86,
+          "en": "and that's when I really got, you know, came unglued at that point."
+        },
+        {
+          "start": 91.18,
+          "end": 94.58,
+          "en": "That was surreal. Being called to tell me, I was like, what?"
+        },
+        {
+          "start": 95.66,
+          "end": 97.28,
+          "en": "I thought the court papers were fake."
+        },
+        {
+          "start": 97.6,
+          "end": 105.3,
+          "en": "How does a person live in a fantasy where you've never met the person and you are committed to this relationship"
+        },
+        {
+          "start": 105.3,
+          "end": 111.3,
+          "en": "and you are, you know, seeking monetary damages for an imaginary relationship?"
+        },
+        {
+          "start": 111.64,
+          "end": 116.3,
+          "en": "After talking to the investigator and explaining that it wasn't me and she didn't think it was me either,"
+        },
+        {
+          "start": 116.3,
+          "end": 120.5,
+          "en": "She called me, the person was in the office, and she was like, just talk."
+        },
+        {
+          "start": 121.1,
+          "end": 123.28,
+          "en": "And so I was just talking, just normal conversation."
+        },
+        {
+          "start": 123.58,
+          "end": 126.62,
+          "en": "And a few seconds, I heard her say, that's not him."
+        },
+        {
+          "start": 127.02,
+          "end": 135.02,
+          "en": "How does it feel that your image is being used in this way to exploit, you know, women who, you know, maybe they're lonely and they're getting ripped off?"
+        },
+        {
+          "start": 135.38,
+          "end": 138.1,
+          "en": "I really and truly, I really hate that it happened."
+        },
+        {
+          "start": 138.44,
+          "end": 141.22,
+          "en": "Because it's nothing that they've done on their own."
+        },
+        {
+          "start": 141.28,
+          "end": 142.58,
+          "en": "They didn't ask it to happen to them."
+        },
+        {
+          "start": 142.58,
+          "end": 150.8,
+          "en": "it's just it's a sad situation that there are so many lonely women I guess I can say"
+        },
+        {
+          "start": 150.8,
+          "end": 157.5,
+          "en": "that are looking for love in all the wrong places. Just for the record you know these hot images of"
+        },
+        {
+          "start": 157.5,
+          "end": 164.44,
+          "en": "you this this this guy up there are you looking for love or how? I am with your life life. I am"
+        },
+        {
+          "start": 164.44,
+          "end": 171.2,
+          "en": "married with six children. I don't I have everything I need so no I'm not looking for love."
+        },
+        {
+          "start": 171.2,
+          "end": 174.02,
+          "en": "All right, that's easy."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 25,
+      "video_id": "qrohogs6KEI",
+      "channel_title": "Andy Roddick's Served",
+      "title": "Andy on retiring",
+      "duration_sec": 30,
+      "published": "2026-12-06T21:00:29Z",
+      "conv_score": 8.0,
+      "conv_reason": "播客問答｜羅迪克談退役心境",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.38,
+          "en": "I woke up one morning at the US and I retired that afternoon."
+        },
+        {
+          "start": 2.54,
+          "end": 4.68,
+          "en": "Mine's a little different because I didn't know it was my farewell tour."
+        },
+        {
+          "start": 4.84,
+          "end": 8.38,
+          "en": "Like it wasn't as if Gale announced that he was going to retire at the end of the year."
+        },
+        {
+          "start": 8.52,
+          "end": 10.28,
+          "en": "Stan announced that it was his last year."
+        },
+        {
+          "start": 10.4,
+          "end": 12.82,
+          "en": "I didn't have a year of these things."
+        },
+        {
+          "start": 13.0,
+          "end": 18.0,
+          "en": "You know, Stan, we were celebrating his wins in Australia, knowing that we weren't going to see him again in Australia."
+        },
+        {
+          "start": 18.16,
+          "end": 19.22,
+          "en": "I didn't really have that."
+        },
+        {
+          "start": 19.28,
+          "end": 22.78,
+          "en": "It feels like people kind of want to enjoy the ending a little bit more."
+        },
+        {
+          "start": 22.88,
+          "end": 25.74,
+          "en": "I think that's awesome. But it just wasn't what happened with me."
+        },
+        {
+          "start": 25.92,
+          "end": 27.36,
+          "en": "I went to bed an active player."
+        },
+        {
+          "start": 27.36,
+          "end": 29.98,
+          "en": "And by the time I went to bed again, I was retired."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 26,
+      "video_id": "ratZZsAO700",
+      "channel_title": "CNBC",
+      "title": "Why more Americans regret college and homeownership",
+      "duration_sec": 92,
+      "published": "2026-12-06T15:00:22Z",
+      "conv_score": 8.0,
+      "conv_reason": "財經觀點｜美國學貸與買房反思",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.48,
+          "end": 6.86,
+          "en": "For generations, mortgages and student loans have been held up as textbook examples of good debt."
+        },
+        {
+          "start": 6.86,
+          "end": 12.16,
+          "en": "This borrowing promises to build wealth or increase your earning power over time."
+        },
+        {
+          "start": 12.16,
+          "end": 16.42,
+          "en": "On the other side of the coin is so-called bad debt, things like auto loans or credit"
+        },
+        {
+          "start": 16.42,
+          "end": 20.54,
+          "en": "card debt that don't provide a financial return over time."
+        },
+        {
+          "start": 20.54,
+          "end": 25.16,
+          "en": "As the costs of buying a home and getting a degree have continued to climb, more Americans"
+        },
+        {
+          "start": 25.16,
+          "end": 29.96,
+          "en": "are questioning whether those good debt investments are actually paying off."
+        },
+        {
+          "start": 29.96,
+          "end": 35.18,
+          "en": "Home prices are nearly 12% higher than they were five years ago, with the median sales"
+        },
+        {
+          "start": 35.18,
+          "end": 40.72,
+          "en": "price of over $410,000 during the second quarter of 2026."
+        },
+        {
+          "start": 40.72,
+          "end": 47.58,
+          "en": "Meanwhile, college tuition has risen by an average of 5.5% a year over the past few decades,"
+        },
+        {
+          "start": 47.58,
+          "end": 51.2,
+          "en": "outpacing inflation and other household expenses."
+        },
+        {
+          "start": 51.2,
+          "end": 56.2,
+          "en": "Rising costs should influence you in terms of whether you want to borrow, because obviously"
+        },
+        {
+          "start": 56.2,
+          "end": 59.58,
+          "en": "the more something costs, the more you have to borrow to acquire it."
+        },
+        {
+          "start": 60.0,
+          "end": 63.5,
+          "en": "Experts say the labels of good and bad debt can be misleading."
+        },
+        {
+          "start": 63.7,
+          "end": 68.72,
+          "en": "Whether borrowing makes financial sense increasingly depends on the individual's circumstances."
+        },
+        {
+          "start": 69.14,
+          "end": 71.12,
+          "en": "I don't like the word good debt."
+        },
+        {
+          "start": 71.12,
+          "end": 73.58,
+          "en": "A lot of people say, well, good debt's OK, right?"
+        },
+        {
+          "start": 73.58,
+          "end": 77.02,
+          "en": "And I think the presumption should always be against borrowing."
+        },
+        {
+          "start": 77.48,
+          "end": 78.92,
+          "en": "You start from that premise."
+        },
+        {
+          "start": 78.92,
+          "end": 83.06,
+          "en": "You understand debt is a financial obligation, a burden on your future."
+        },
+        {
+          "start": 83.06,
+          "end": 87.06,
+          "en": "So then the question becomes, does this make financial sense for me?"
+        },
+        {
+          "start": 87.14,
+          "end": 90.82,
+          "en": "Is there a way that this debt will likely make me better off financially?"
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 27,
+      "video_id": "8NLdR6uBUdE",
+      "channel_title": "灰灵狐学英语",
+      "title": "妻子的落水照 引发的风波",
+      "duration_sec": 59,
+      "published": "2026-12-06T23:21:57Z",
+      "conv_score": 7.8,
+      "conv_reason": "雙語學英文｜影劇生活口語情境",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.0,
+          "en": "What are you doing in the tank?"
+        },
+        {
+          "start": 1.0,
+          "end": 3.0,
+          "en": "Covering for you. You said you were just going to the bathroom."
+        },
+        {
+          "start": 3.0,
+          "end": 4.0,
+          "en": "That was half an hour ago."
+        },
+        {
+          "start": 4.0,
+          "end": 9.0,
+          "en": "That was a long line. Sweetie, why don't you save that last ball, and then when Mr. Lopez comes..."
+        },
+        {
+          "start": 11.0,
+          "end": 12.0,
+          "en": "That's Elijah's skill bag."
+        },
+        {
+          "start": 12.0,
+          "end": 15.0,
+          "en": "He'll be in Miami in two days."
+        },
+        {
+          "start": 15.0,
+          "end": 17.0,
+          "en": "Look what's posted on the school's website."
+        },
+        {
+          "start": 17.0,
+          "end": 21.0,
+          "en": "Some kid put a picture of a hot chick in a wet t-shirt that looks just like Angie."
+        },
+        {
+          "start": 21.0,
+          "end": 24.0,
+          "en": "It's me getting out of the dunk tank."
+        },
+        {
+          "start": 24.0,
+          "end": 27.0,
+          "en": "You could see right through my shirt."
+        },
+        {
+          "start": 27.0,
+          "end": 29.0,
+          "en": "Hey, Jason. Hey, Carmen."
+        },
+        {
+          "start": 29.0,
+          "end": 30.06,
+          "en": "I didn't see the picture."
+        },
+        {
+          "start": 30.26,
+          "end": 31.66,
+          "en": "Then why can't you look at me?"
+        },
+        {
+          "start": 31.96,
+          "end": 36.84,
+          "en": "Okay, I saw it. But only because one of the guys on the football team made it into a life-size poster and put it up in the shower."
+        },
+        {
+          "start": 37.06,
+          "end": 38.0,
+          "en": "I'm going down to that school."
+        },
+        {
+          "start": 38.1,
+          "end": 39.04,
+          "en": "I'm going to bust some heads."
+        },
+        {
+          "start": 39.08,
+          "end": 40.94,
+          "en": "You've done enough. I will handle this."
+        },
+        {
+          "start": 41.2,
+          "end": 42.18,
+          "en": "I got this!"
+        },
+        {
+          "start": 43.08,
+          "end": 45.7,
+          "en": "Dunk Tank,投球落水箱,投球落水游戏."
+        },
+        {
+          "start": 45.86,
+          "end": 47.54,
+          "en": "In the United States, the school is a game of cashier."
+        },
+        {
+          "start": 47.54,
+          "end": 48.54,
+          "en": "The game of cashier is a game of cashier."
+        },
+        {
+          "start": 48.66,
+          "end": 49.18,
+          "en": "Dunk Tank is a game of cashier."
+        },
+        {
+          "start": 51.16,
+          "end": 51.46,
+          "en": "There are a game of cashier."
+        },
+        {
+          "start": 51.46,
+          "end": 52.46,
+          "en": "Dunk Tank is a game of cashier."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 28,
+      "video_id": "3IZWasPUeak",
+      "channel_title": "Bloomberg Originals",
+      "title": "Kaja Kallas’ Early Warnings About Russia",
+      "duration_sec": 85,
+      "published": "2026-12-06T17:00:36Z",
+      "conv_score": 7.8,
+      "conv_reason": "國際專訪｜歐盟副主席談地緣警訊",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.54,
+          "en": "You've always warned about Russia."
+        },
+        {
+          "start": 1.76,
+          "end": 7.82,
+          "en": "Did you feel vindicated when finally the rest of the politicians realized what Russia was up to?"
+        },
+        {
+          "start": 8.0,
+          "end": 9.72,
+          "en": "No, I mean, this is..."
+        },
+        {
+          "start": 9.72,
+          "end": 14.88,
+          "en": "I remember when we had, you know, the 24th of February 2022,"
+        },
+        {
+          "start": 15.54,
+          "end": 20.82,
+          "en": "we had the European Council, so the meeting of European leaders in the evening."
+        },
+        {
+          "start": 21.08,
+          "end": 26.1,
+          "en": "I saw a lot of leaders around the table, like, really shocked,"
+        },
+        {
+          "start": 26.1,
+          "end": 30.92,
+          "en": "literally shocked leaders who said that we should have listened to you."
+        },
+        {
+          "start": 31.06,
+          "end": 32.88,
+          "en": "I was surprised that they are shocked."
+        },
+        {
+          "start": 33.36,
+          "end": 41.14,
+          "en": "As we were living under occupation for 50 years, we saw very close up how the Russians operate."
+        },
+        {
+          "start": 41.52,
+          "end": 49.02,
+          "en": "And that's why we understand them better than those who are maybe a bit naive"
+        },
+        {
+          "start": 49.02,
+          "end": 54.26,
+          "en": "because, you know, the view from the Western Europe regarding Russia"
+        },
+        {
+          "start": 54.26,
+          "end": 60.26,
+          "en": "has always been a mixture of humility and this respect."
+        },
+        {
+          "start": 60.92,
+          "end": 65.58,
+          "en": "Why do you think you know better now when you didn't know in 2021?"
+        },
+        {
+          "start": 66.8,
+          "end": 73.44,
+          "en": "So again, I'm pleading for the whole European community"
+        },
+        {
+          "start": 73.44,
+          "end": 79.12,
+          "en": "to actually take the experience that all the different countries have on board"
+        },
+        {
+          "start": 79.12,
+          "end": 83.9,
+          "en": "and to base the decisions on the facts."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 29,
+      "video_id": "swmMP9yIfH4",
+      "channel_title": "BigDeal by Codie Sanchez",
+      "title": "Do You Have Guilt For Being Selfish ?",
+      "duration_sec": 25,
+      "published": "2026-12-06T16:52:00Z",
+      "conv_score": 7.8,
+      "conv_reason": "商業對談｜談創業者的自我界線",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.4,
+          "en": "Is it okay to be selfish in business?"
+        },
+        {
+          "start": 2.66,
+          "end": 9.62,
+          "en": "It's an absolute must. Sometimes you have to have a short period of being selfish so we can spend years or decades being selfless."
+        },
+        {
+          "start": 9.94,
+          "end": 14.8,
+          "en": "I feel guilty sometimes when I miss the dance recital, miss a date, head down trying to get something done,"
+        },
+        {
+          "start": 14.86,
+          "end": 20.9,
+          "en": "but I realize there's these short little periods that buy me the time back that I don't miss any of it for a longer period of time."
+        },
+        {
+          "start": 21.04,
+          "end": 24.78,
+          "en": "And if you're going to be an entrepreneur to go to the next level, those moments are going to happen."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 30,
+      "video_id": "NtK2WEw1J6c",
+      "channel_title": "Forbes",
+      "title": "Why LeBron James’ Agent Begged The Sixers To Draft Tyrese Maxey",
+      "duration_sec": 57,
+      "published": "2026-12-06T15:30:00Z",
+      "conv_score": 7.8,
+      "conv_reason": "商場故事｜經紀人談選秀斡旋",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.84,
+          "en": "I had to beg the Sixers to take Tyrese Maxey."
+        },
+        {
+          "start": 3.28,
+          "end": 7.9,
+          "en": "With that, we had such a relationship that they said, you know what, Rich, we believe you, right?"
+        },
+        {
+          "start": 7.96,
+          "end": 9.76,
+          "en": "Because I'm calling as the draft is coming."
+        },
+        {
+          "start": 10.08,
+          "end": 11.66,
+          "en": "It's at 14. They're at 21."
+        },
+        {
+          "start": 11.78,
+          "end": 15.86,
+          "en": "I'm like, I'm telling you, if you guys pass on Tyrese Maxey, we're finished."
+        },
+        {
+          "start": 16.0,
+          "end": 18.6,
+          "en": "Like, just because I know I've been with this kid for six months."
+        },
+        {
+          "start": 18.68,
+          "end": 20.92,
+          "en": "It's COVID. He's never been late, never complained."
+        },
+        {
+          "start": 21.14,
+          "end": 22.4,
+          "en": "That doesn't happen, right?"
+        },
+        {
+          "start": 22.46,
+          "end": 28.02,
+          "en": "His family's great. When I look at him today, he's a rising star in the NBA."
+        },
+        {
+          "start": 28.02,
+          "end": 29.04,
+          "en": "He has a signature shoot."
+        },
+        {
+          "start": 29.04,
+          "end": 33.6,
+          "en": "we've been with him every single step of the way."
+        },
+        {
+          "start": 33.96,
+          "end": 36.3,
+          "en": "Long story short, look at how he's blossomed."
+        },
+        {
+          "start": 36.56,
+          "end": 43.26,
+          "en": "He went from having just an agent pretty much in myself to now there's teams around Tyrese."
+        },
+        {
+          "start": 43.44,
+          "end": 44.6,
+          "en": "I'm not even on the calls."
+        },
+        {
+          "start": 45.4,
+          "end": 53.16,
+          "en": "I know it's all happening, but it's working every day, and he's built an unbelievable business around him."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 31,
+      "video_id": "qcyUzT3d2EY",
+      "channel_title": "DRM News",
+      "title": "Bassem Youssef Asks Tucker Carlson If He Plans to Run for US President | AC1N",
+      "duration_sec": 161,
+      "published": "2026-12-06T14:13:21Z",
+      "conv_score": 7.8,
+      "conv_reason": "雙人機鋒｜脫口秀主持訪談問答",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.34,
+          "en": "No, seriously. So when do you intend to run for the president of the United States?"
+        },
+        {
+          "start": 4.34,
+          "end": 10.24,
+          "en": "Oh, very soon. In fact, I thought appropriately I would announce here in Doha with my real constituency."
+        },
+        {
+          "start": 12.58,
+          "end": 20.78,
+          "en": "I see this. You're baiting me. No, I'm not, of course, running for president, but I think you can make a great president, don't you think?"
+        },
+        {
+          "start": 21.4,
+          "end": 22.78,
+          "en": "I'd make a great president of what?"
+        },
+        {
+          "start": 22.78,
+          "end": 28.7,
+          "en": "No, that's not what I've ever done."
+        },
+        {
+          "start": 28.7,
+          "end": 36.32,
+          "en": "I don't think what I'm called to do, but I do plan to do whatever I can to return sovereignty to the United States."
+        },
+        {
+          "start": 36.32,
+          "end": 40.42,
+          "en": "So I think it's really important, not just for my country, but for every country to have"
+        },
+        {
+          "start": 40.42,
+          "end": 45.58,
+          "en": "some control over its own government."
+        },
+        {
+          "start": 45.58,
+          "end": 51.02,
+          "en": "I think it's very important for every government to act primarily on behalf of its own citizens."
+        },
+        {
+          "start": 51.02,
+          "end": 54.38,
+          "en": "We don't have that. The war in progress shows that we don't."
+        },
+        {
+          "start": 54.38,
+          "end": 60.64,
+          "en": "And to whatever extent I can help return sovereignty to the United States, I want to try."
+        },
+        {
+          "start": 60.64,
+          "end": 63.26,
+          "en": "Because we need it. I saw one of your interviews."
+        },
+        {
+          "start": 63.26,
+          "end": 66.24,
+          "en": "You said you will be a terrible president."
+        },
+        {
+          "start": 66.24,
+          "end": 67.24,
+          "en": "You're going to be terrible at it."
+        },
+        {
+          "start": 67.24,
+          "end": 68.24,
+          "en": "I think that's an understatement."
+        },
+        {
+          "start": 68.24,
+          "end": 70.24,
+          "en": "But that never stopped anybody."
+        },
+        {
+          "start": 70.24,
+          "end": 72.46,
+          "en": "It's never stopped anybody."
+        },
+        {
+          "start": 72.46,
+          "end": 74.92,
+          "en": "Right now, I think it's a prerequisite."
+        },
+        {
+          "start": 74.92,
+          "end": 81.64,
+          "en": "Someone described the cycle of American elections to me today as sort of like, you know, the"
+        },
+        {
+          "start": 81.64,
+          "end": 84.86,
+          "en": "The worst kind of dating, you have immediate regret."
+        },
+        {
+          "start": 84.86,
+          "end": 86.54,
+          "en": "The next morning you can't believe you did that."
+        },
+        {
+          "start": 86.54,
+          "end": 91.08,
+          "en": "And I think that's, sorry for my vulgarity, but it's recognizably true."
+        },
+        {
+          "start": 91.08,
+          "end": 96.42,
+          "en": "And yeah, we're clearly in a period in American history where there is this weird disconnect"
+        },
+        {
+          "start": 96.42,
+          "end": 99.3,
+          "en": "between what the people want and what they're getting."
+        },
+        {
+          "start": 99.3,
+          "end": 104.96,
+          "en": "Well, it's not weird, of course, but it's gone on too long and it's making it unstable."
+        },
+        {
+          "start": 104.96,
+          "end": 110.22,
+          "en": "It's unstable. Ultimately, countries, all countries, no matter what the formal form of government, whether"
+        },
+        {
+          "start": 110.22,
+          "end": 117.98,
+          "en": "it's a representative democracy, a republic as ours is, or a monarchy as this is, the"
+        },
+        {
+          "start": 117.98,
+          "end": 122.9,
+          "en": "principle remains that the government over time has to kind of pay attention to what"
+        },
+        {
+          "start": 122.9,
+          "end": 126.98,
+          "en": "people want or else it becomes unstable."
+        },
+        {
+          "start": 126.98,
+          "end": 130.26,
+          "en": "And our leaders have not paid attention to that and they need to."
+        },
+        {
+          "start": 130.26,
+          "end": 136.2,
+          "en": "Well, on a much lighter note, you were chosen at the anti-Semite of the year in 2025."
+        },
+        {
+          "start": 136.2,
+          "end": 141.72,
+          "en": "And I was actually one of the people who was actually chosen, was part of that list."
+        },
+        {
+          "start": 142.28,
+          "end": 144.34,
+          "en": "I was actually... I thought you were saying you were a judge in the contest."
+        },
+        {
+          "start": 144.46,
+          "end": 145.94,
+          "en": "No, no. I was actually chosen."
+        },
+        {
+          "start": 146.06,
+          "end": 148.88,
+          "en": "I was actually... You were the anti-Semite of the year."
+        },
+        {
+          "start": 149.16,
+          "end": 150.9,
+          "en": "I was the anti-Semite of the month."
+        },
+        {
+          "start": 151.8,
+          "end": 154.86,
+          "en": "Which month was it? It's the month of August 2024."
+        },
+        {
+          "start": 155.86,
+          "end": 157.14,
+          "en": "So the people who don't know, there is..."
+        },
+        {
+          "start": 157.14,
+          "end": 160.08,
+          "en": "I haven't looked at my calendar recently, but you must be August."
+        },
+        {
+          "start": 160.08,
+          "end": 160.4,
+          "en": "Yeah."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 32,
+      "video_id": "ST3f6tlgnjQ",
+      "channel_title": "灰灵狐学英语",
+      "title": "不能穿成这样去学校",
+      "duration_sec": 47,
+      "published": "2026-12-06T04:51:46Z",
+      "conv_score": 7.6,
+      "conv_reason": "雙語學英文｜校園日常對話練習",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.0,
+          "en": "Morning, Mom. I ain't making your favorite French toast."
+        },
+        {
+          "start": 3.0,
+          "end": 5.0,
+          "en": "Oh, no, no, no, no, no. You need to go change."
+        },
+        {
+          "start": 5.0,
+          "end": 7.38,
+          "en": "You are not wearing that to school."
+        },
+        {
+          "start": 7.38,
+          "end": 11.14,
+          "en": "You're wearing your pajama top to work, and I'm not saying anything about it."
+        },
+        {
+          "start": 11.14,
+          "end": 13.78,
+          "en": "Go change? Why do we have to do this every day?"
+        },
+        {
+          "start": 13.78,
+          "end": 17.18,
+          "en": "Because you forget to put on clothes every day."
+        },
+        {
+          "start": 17.18,
+          "end": 19.46,
+          "en": "Change!"
+        },
+        {
+          "start": 19.46,
+          "end": 23.28,
+          "en": "And for your information, this is not a pajama top."
+        },
+        {
+          "start": 23.28,
+          "end": 25.42,
+          "en": "Crap. Yes, it is."
+        },
+        {
+          "start": 25.42,
+          "end": 27.92,
+          "en": "Hey, Annie. Where's Sophie?"
+        },
+        {
+          "start": 27.92,
+          "end": 34.92,
+          "en": "In her room, changing out of that into something For your information,"
+        },
+        {
+          "start": 34.92,
+          "end": 42.9,
+          "en": "通常用来补充信息, 纠正别人的误解 或者提醒对方某件事情, 它既可以是中性地顺便告诉你, 也可以带有一点不满,"
+        },
+        {
+          "start": 43.08,
+          "end": 46.2,
+          "en": "反驳甚至讽刺的意味, 常缩写为FYI."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 33,
+      "video_id": "k136LCoCy6o",
+      "channel_title": "Nightcap",
+      "title": "WE didn’t know Ocho could shoot like that! He dropped the Miami equivalent of ATL lemon pepper wet😂",
+      "duration_sec": 131,
+      "published": "2026-12-07T00:14:28Z",
+      "conv_score": 7.5,
+      "conv_reason": "美式閒聊｜日常幽默與道地口語",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "en": "and you you ain't know my shot was like that today huh you gave joe a run for his money"
+        },
+        {
+          "start": 12.0,
+          "end": 17.44,
+          "en": "he had no choice i went six in a row i didn't miss to the seven shot i started shooting turn"
+        },
+        {
+          "start": 17.44,
+          "end": 21.36,
+          "en": "around talking to the people in the crowd i wasn't me what you talk what you talking about pressure"
+        },
+        {
+          "start": 21.36,
+          "end": 26.84,
+          "en": "any the bus it bust pipes and make diamonds homeboy hey hey he ain't gonna he ain't gonna say it he He on the ropes."
+        },
+        {
+          "start": 27.52,
+          "end": 31.0,
+          "en": "If anything, if Joe is a real one, like he say, I'm going to keep it 100."
+        },
+        {
+          "start": 31.24,
+          "end": 33.3,
+          "en": "The only thing he should say is, you know what, Ocho?"
+        },
+        {
+          "start": 33.5,
+          "end": 35.48,
+          "en": "I ain't going to lie. I ain't no you can shoot like that."
+        },
+        {
+          "start": 35.56,
+          "end": 36.66,
+          "en": "I ain't no you can shoot like that."
+        },
+        {
+          "start": 36.76,
+          "end": 38.76,
+          "en": "I had him on the ropes. Hey, you had him."
+        },
+        {
+          "start": 39.12,
+          "end": 39.98,
+          "en": "Ocho, you had him."
+        },
+        {
+          "start": 41.34,
+          "end": 46.3,
+          "en": "Hey, okay, okay, Ocho. I may have locked in a little bit on you, but for the most part, you know."
+        },
+        {
+          "start": 46.66,
+          "end": 48.22,
+          "en": "Man, I was shooting a free throw."
+        },
+        {
+          "start": 48.36,
+          "end": 49.74,
+          "en": "Ocho, that was top of the key."
+        },
+        {
+          "start": 50.1,
+          "end": 52.76,
+          "en": "Hey, Joe. Hey, Joe. I was shooting a free throw, too."
+        },
+        {
+          "start": 52.86,
+          "end": 54.82,
+          "en": "And obviously, I showed you it was easy for me as well."
+        },
+        {
+          "start": 54.82,
+          "end": 56.36,
+          "en": "Hey, it slipped off my hand."
+        },
+        {
+          "start": 56.46,
+          "end": 58.32,
+          "en": "You know, that's them balls from Walmart."
+        },
+        {
+          "start": 58.44,
+          "end": 62.7,
+          "en": "But it don't matter. As long as it's round, I promise you, partner, I can shoot it."
+        },
+        {
+          "start": 62.76,
+          "end": 64.62,
+          "en": "It don't matter. It don't matter that it comes from Walmart."
+        },
+        {
+          "start": 65.1,
+          "end": 67.6,
+          "en": "Hey, Joe, I feel the same way because I didn't even know we were going to do that."
+        },
+        {
+          "start": 67.68,
+          "end": 69.1,
+          "en": "So I didn't have time to prepare."
+        },
+        {
+          "start": 69.22,
+          "end": 73.44,
+          "en": "And the fact that I looked the way I did with no training, and I don't even like basketball, Joe."
+        },
+        {
+          "start": 73.52,
+          "end": 77.64,
+          "en": "So that's just letting you know how good I am when it's time to transition to another sport."
+        },
+        {
+          "start": 77.72,
+          "end": 79.88,
+          "en": "Y'all better be glad old sharpshooter wasn't up there."
+        },
+        {
+          "start": 80.22,
+          "end": 82.54,
+          "en": "I issued Steph Curry and Dame Lillard."
+        },
+        {
+          "start": 82.62,
+          "end": 84.0,
+          "en": "If y'all want the ball, get it."
+        },
+        {
+          "start": 84.0,
+          "end": 86.0,
+          "en": "But you missed a shot. You missed it."
+        },
+        {
+          "start": 86.08,
+          "end": 88.14,
+          "en": "I missed one shot out of what?"
+        },
+        {
+          "start": 88.26,
+          "end": 90.6,
+          "en": "Come on, man. I missed one shot."
+        },
+        {
+          "start": 90.7,
+          "end": 91.42,
+          "en": "What are you talking about?"
+        },
+        {
+          "start": 91.44,
+          "end": 93.02,
+          "en": "Man, you missed more than one damn shot."
+        },
+        {
+          "start": 93.02,
+          "end": 93.98,
+          "en": "You missed one shot. So did I."
+        },
+        {
+          "start": 94.18,
+          "end": 96.8,
+          "en": "Joe, you know I average more points than you in high school."
+        },
+        {
+          "start": 96.88,
+          "end": 98.12,
+          "en": "Probably did. Yeah, you ought to beat us."
+        },
+        {
+          "start": 98.42,
+          "end": 100.5,
+          "en": "Oh, Joe. Oh, Joe, they might have beat us by 40."
+        },
+        {
+          "start": 100.58,
+          "end": 101.28,
+          "en": "You were going to get your..."
+        },
+        {
+          "start": 101.28,
+          "end": 102.96,
+          "en": "I'd have had 35 of those 40."
+        },
+        {
+          "start": 103.1,
+          "end": 104.68,
+          "en": "Okay. I like that. I like that."
+        },
+        {
+          "start": 104.68,
+          "end": 106.02,
+          "en": "Hey, hey. I went to high school."
+        },
+        {
+          "start": 106.1,
+          "end": 107.36,
+          "en": "I played with some dogs, bro."
+        },
+        {
+          "start": 107.48,
+          "end": 108.84,
+          "en": "I played with some real dogs."
+        },
+        {
+          "start": 108.94,
+          "end": 110.48,
+          "en": "Hey, Joe, you played with one today."
+        },
+        {
+          "start": 110.62,
+          "end": 111.52,
+          "en": "Joe, you got to admit, though."
+        },
+        {
+          "start": 111.52,
+          "end": 112.66,
+          "en": "Ocho gave your run for the mother."
+        },
+        {
+          "start": 112.76,
+          "end": 114.28,
+          "en": "It was a little tighter than you thought it would."
+        },
+        {
+          "start": 114.34,
+          "end": 118.3,
+          "en": "If you want, Anki, if you want to say the man got lucky and made some damn shots, just say that."
+        },
+        {
+          "start": 118.46,
+          "end": 120.7,
+          "en": "But to say that man can compete with me, come on."
+        },
+        {
+          "start": 120.7,
+          "end": 123.0,
+          "en": "Joe, I showed you I can compete with you, Joe."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 34,
+      "video_id": "kbRjI1GJUPE",
+      "channel_title": "CNN",
+      "title": "Senator speaks to CNN about retirement announcement",
+      "duration_sec": 175,
+      "published": "2026-12-06T22:21:54Z",
+      "conv_score": 7.5,
+      "conv_reason": "專訪對談｜參議員談退休與生涯",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.66,
+          "en": "When you're a leader, you take criticism."
+        },
+        {
+          "start": 2.2,
+          "end": 5.34,
+          "en": "And most of my colleagues are very grateful that I took that criticism."
+        },
+        {
+          "start": 5.8,
+          "end": 6.86,
+          "en": "Look at the votes I've gotten."
+        },
+        {
+          "start": 7.56,
+          "end": 9.88,
+          "en": "Two numbers answer any criticism."
+        },
+        {
+          "start": 10.56,
+          "end": 13.78,
+          "en": "One, 56. 56 new Democratic senators."
+        },
+        {
+          "start": 13.92,
+          "end": 18.54,
+          "en": "How bad could we be? And second, 38 of my caucus voted for me."
+        },
+        {
+          "start": 18.68,
+          "end": 22.14,
+          "en": "Senator Chuck Schumer announced his 2028 retirement,"
+        },
+        {
+          "start": 22.4,
+          "end": 27.96,
+          "en": "promising to spend the next two years working towards what he calls a Democratic trifecta,"
+        },
+        {
+          "start": 27.96,
+          "end": 31.04,
+          "en": "a Democratic Congress, Senate, and the White House."
+        },
+        {
+          "start": 31.32,
+          "end": 37.1,
+          "en": "I think that, you know, we're in a good opportunity to move forward in new and different ways,"
+        },
+        {
+          "start": 37.26,
+          "end": 40.4,
+          "en": "and I'm going to work with all parties to get that done."
+        },
+        {
+          "start": 40.78,
+          "end": 46.62,
+          "en": "We're in better shape as a Democratic Party than we've been in a very long time, and you're going to see some real things done."
+        },
+        {
+          "start": 46.84,
+          "end": 53.6,
+          "en": "Schumer said he thought about retiring years ago, but it was President Trump's re-election that made him delay that decision."
+        },
+        {
+          "start": 53.6,
+          "end": 61.98,
+          "en": "In true Schumer fashion, he announced his future retirement during a Sunday morning news conference, reflecting on his long career in politics."
+        },
+        {
+          "start": 62.22,
+          "end": 70.1,
+          "en": "From becoming the youngest member of the New York State Assembly with his first election in 1974 at just 23 years old,"
+        },
+        {
+          "start": 70.22,
+          "end": 79.54,
+          "en": "to serving in the U.S. Senate as the first member for Brooklyn, to re-securing the leadership of the Democratic majority just days ago, despite some opposition."
+        },
+        {
+          "start": 80.4,
+          "end": 85.2,
+          "en": "Schumer was joined by his wife, daughters, and grandchildren at Seven World Trade Center."
+        },
+        {
+          "start": 85.6,
+          "end": 87.18,
+          "en": "And there was some symbolism there."
+        },
+        {
+          "start": 87.32,
+          "end": 92.58,
+          "en": "He talked about how some thought New York City would never come back after the attacks of 9-11."
+        },
+        {
+          "start": 93.16,
+          "end": 100.02,
+          "en": "Like the city's recovery, he said he believed the United States could, too, recover after years of Trump."
+        },
+        {
+          "start": 100.16,
+          "end": 106.18,
+          "en": "Schumer's departure from Congress will mark the loss of the highest-ranking elected Jewish leader in the country."
+        },
+        {
+          "start": 106.18,
+          "end": 112.74,
+          "en": "Here's what he told me about the relationship between Israel, the Democratic Party, and the United States."
+        },
+        {
+          "start": 113.12,
+          "end": 116.58,
+          "en": "Well, hopefully Netanyahu will no longer be the prime minister."
+        },
+        {
+          "start": 117.26,
+          "end": 126.22,
+          "en": "Both the change in the Democratic Party and the change in the governing party of Israel"
+        },
+        {
+          "start": 126.22,
+          "end": 132.08,
+          "en": "could create some really good, good new relationships between our two countries."
+        },
+        {
+          "start": 132.08,
+          "end": 137.68,
+          "en": "So the new government, should it constitute itself, and it looks likely that they will,"
+        },
+        {
+          "start": 138.1,
+          "end": 144.22,
+          "en": "is a real opportunity for America and Democratic Party to readjust its relationship with Israel."
+        },
+        {
+          "start": 144.48,
+          "end": 150.14,
+          "en": "The race to replace Schumer is already getting underway for both the party leadership and his Senate seat."
+        },
+        {
+          "start": 150.44,
+          "end": 153.76,
+          "en": "The biggest name is Congresswoman Alexandria Ocasio-Cortez,"
+        },
+        {
+          "start": 153.86,
+          "end": 158.4,
+          "en": "who has said she is considering a run for the Senate seat or the White House."
+        },
+        {
+          "start": 158.4,
+          "end": 166.16,
+          "en": "Schumer did not talk about his successor today, and he said he had not spoken to the congresswoman about his retirement."
+        },
+        {
+          "start": 166.16,
+          "end": 169.16,
+          "en": "We don't agree on everything, but we work together well."
+        },
+        {
+          "start": 169.16,
+          "end": 174.7,
+          "en": "And what I admire so much about her, she has real principles, but she also wants to get things done."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 35,
+      "video_id": "Wl1BqaDr4lw",
+      "channel_title": "Your Rich BFF",
+      "title": "Justice for Liang Jie Cai isn’t about demonizing a race. It’s about holding the 3 teens to account.",
+      "duration_sec": 87,
+      "published": "2026-12-06T17:26:25Z",
+      "conv_score": 7.5,
+      "conv_reason": "時事評論｜清晰流暢美式觀點陳述",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.76,
+          "en": "So what we're not going to do is turn an innocent man's death into an excuse to pit two minority"
+        },
+        {
+          "start": 3.76,
+          "end": 7.04,
+          "en": "groups against each other, but let's address the elephant in the room. Why is there tension"
+        },
+        {
+          "start": 7.04,
+          "end": 10.88,
+          "en": "between Asian Americans and Black Americans? Surprise, surprise, it's rooted in finance."
+        },
+        {
+          "start": 11.22,
+          "end": 14.7,
+          "en": "During segregation, Black patrons couldn't shop at white businesses, but they also weren't allowed"
+        },
+        {
+          "start": 14.7,
+          "end": 18.44,
+          "en": "to build their own. After 400 years of slavery, you don't really have the capital to build a"
+        },
+        {
+          "start": 18.44,
+          "end": 22.36,
+          "en": "grocery store, but when Black entrepreneurs would try to get a loan from the bank, they would be"
+        },
+        {
+          "start": 22.36,
+          "end": 26.36,
+          "en": "met with racist lending policies and denied. Simultaneously, because Asian Americans were"
+        },
+        {
+          "start": 26.36,
+          "end": 30.52,
+          "en": "seen as forever foreigners, employers paid them substandard wages and the only way that they could"
+        },
+        {
+          "start": 30.52,
+          "end": 34.82,
+          "en": "provide for their families was to start their own businesses. Asian Americans applying for business"
+        },
+        {
+          "start": 34.82,
+          "end": 38.08,
+          "en": "loans were also met with racism. They weren't allowed to open up shop in white neighborhoods,"
+        },
+        {
+          "start": 38.08,
+          "end": 42.08,
+          "en": "but they were approved for loans if they planned to open up in black ones. And to an extent,"
+        },
+        {
+          "start": 42.22,
+          "end": 46.3,
+          "en": "this was mutually beneficial, small business wealth creation and access to food and resources"
+        },
+        {
+          "start": 46.3,
+          "end": 50.1,
+          "en": "with easier convenience. But imagine you see someone set up a business in your neighborhood"
+        },
+        {
+          "start": 50.1,
+          "end": 54.26,
+          "en": "that you were denied for. Of course, you're going to be mad. Add in language barriers between"
+        },
+        {
+          "start": 54.26,
+          "end": 58.48,
+          "en": "customers and merchants during disputes and animosity forms and then gets passed down through"
+        },
+        {
+          "start": 58.48,
+          "end": 63.34,
+          "en": "families and communities and compounds over time. But this tension didn't come from thin air. If both"
+        },
+        {
+          "start": 63.34,
+          "end": 67.16,
+          "en": "communities weren't discriminated against, had economic opportunities to get ahead, and weren't"
+        },
+        {
+          "start": 67.16,
+          "end": 70.88,
+          "en": "competing for limited resources, maybe this negative sentiment would have never formed."
+        },
+        {
+          "start": 71.08,
+          "end": 75.24,
+          "en": "Why fight each other when we should be fighting systemic injustice? So to bring it back, Jackie"
+        },
+        {
+          "start": 75.24,
+          "end": 79.52,
+          "en": "Leung's murder is an absolute tragedy and those three teens should be charged as adults, but I also"
+        },
+        {
+          "start": 79.52,
+          "end": 83.8,
+          "en": "don't want to see the news media hijack this headline and try to say it's one minority community"
+        },
+        {
+          "start": 83.8,
+          "end": 86.68,
+          "en": "against the other because that has never been the real story to begin with."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 36,
+      "video_id": "SjQEW0Hk_VE",
+      "channel_title": "DRM News",
+      "title": "Watch: MI6 Chief Blaise Metreweli Quotes Prophet Muhammad ﷺ in Doha Forum Address | AC1E",
+      "duration_sec": 165,
+      "published": "2026-12-06T15:51:54Z",
+      "conv_score": 7.5,
+      "conv_reason": "英式演說｜MI6局長談直言勇氣",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.96,
+          "en": "Our work is about finding and speaking the truth, even when that may be difficult to hear."
+        },
+        {
+          "start": 8.32,
+          "end": 9.78,
+          "en": "As the saying goes,"
+        },
+        {
+          "start": 10.68,
+          "end": 17.02,
+          "en": "Speak the truth, even if it is bitter."
+        },
+        {
+          "start": 18.28,
+          "end": 26.76,
+          "en": "A year ago, in my first speech, I said that we were operating in a space between peace and war, and that conflict was not inevitable."
+        },
+        {
+          "start": 26.76,
+          "end": 31.7,
+          "en": "As 2026 closes, that remains my view."
+        },
+        {
+          "start": 32.88,
+          "end": 35.02,
+          "en": "But the threats have sharpened."
+        },
+        {
+          "start": 35.64,
+          "end": 39.04,
+          "en": "They are more complex, more interconnected and more deadly."
+        },
+        {
+          "start": 39.68,
+          "end": 41.36,
+          "en": "And they are proliferating."
+        },
+        {
+          "start": 42.88,
+          "end": 45.08,
+          "en": "The world has changed."
+        },
+        {
+          "start": 45.9,
+          "end": 47.34,
+          "en": "So must we."
+        },
+        {
+          "start": 48.34,
+          "end": 56.04,
+          "en": "It is now urgent that we back efforts to get to peace, build resilience across our whole society and at home,"
+        },
+        {
+          "start": 56.04,
+          "end": 59.58,
+          "en": "and buckle up for the extraordinary changes ahead."
+        },
+        {
+          "start": 61.72,
+          "end": 66.2,
+          "en": "Standing here, I see three interconnected forces in play."
+        },
+        {
+          "start": 67.42,
+          "end": 69.78,
+          "en": "Conflict, tech and trust."
+        },
+        {
+          "start": 70.98,
+          "end": 72.88,
+          "en": "Conflict is rising and spreading."
+        },
+        {
+          "start": 74.02,
+          "end": 78.82,
+          "en": "There are over 65 conflicts involving states last year"
+        },
+        {
+          "start": 78.82,
+          "end": 82.84,
+          "en": "and the overlaps between them make resolution ever harder."
+        },
+        {
+          "start": 82.84,
+          "end": 88.48,
+          "en": "troops from North Korea and Africa in Russia Iran backed Hezbollah and the"
+        },
+        {
+          "start": 88.48,
+          "end": 95.62,
+          "en": "Houthis extending conflict across Lebanon and Yemen in Palestine and Sudan we see"
+        },
+        {
+          "start": 95.62,
+          "end": 102.74,
+          "en": "continued humanitarian and environmental catastrophe war is spreading into new"
+        },
+        {
+          "start": 102.74,
+          "end": 108.46,
+          "en": "dimensions to into space and below ground and the front line has edged ever"
+        },
+        {
+          "start": 108.46,
+          "end": 114.4,
+          "en": "closer to home with drones sabotage assassination plots cyber and cognitive"
+        },
+        {
+          "start": 114.4,
+          "end": 120.2,
+          "en": "warfare designed to divide us and disrupt our democracies we use words"
+        },
+        {
+          "start": 120.2,
+          "end": 127.92,
+          "en": "like hybrid or sub threshold but what people feel is terror and uncertainty"
+        },
+        {
+          "start": 127.92,
+          "end": 134.26,
+          "en": "the second is exponential technological change this has incredible positive"
+        },
+        {
+          "start": 134.26,
+          "end": 142.04,
+          "en": "potential, but is also accelerating the pace and scale of every threat. As humans, we can"
+        },
+        {
+          "start": 142.04,
+          "end": 147.66,
+          "en": "feel overwhelmed by the need to be always on, to respond to the challenge from autonomous"
+        },
+        {
+          "start": 147.66,
+          "end": 156.98,
+          "en": "systems that never sleep. And this whisks withdrawal or dissociation. Nations can withdraw"
+        },
+        {
+          "start": 156.98,
+          "end": 164.24,
+          "en": "too, throwing up walls around sovereign capability just as we become inextricably interdependent."
+        },
+        {
+          "start": 164.26,
+          "end": 175.18,
+          "en": "frightened."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 37,
+      "video_id": "YCjn2uPDkoI",
+      "channel_title": "Bloomberg Television",
+      "title": "The Mishal Husain Show: Brand’s Trial Reveals Lack Of Progress Since MeToo",
+      "duration_sec": 79,
+      "published": "2026-12-06T11:00:15Z",
+      "conv_score": 7.5,
+      "conv_reason": "深度專訪｜英國律師談司法現況",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 14.68,
+          "en": "2017 was Harvey Weinstein. Here we are nearly 10 years later, and we have another flurry of cases of prominent men, often celebrated celebrities, people who are therefore start feeling entitled."
+        },
+        {
+          "start": 14.82,
+          "end": 20.34,
+          "en": "I mean, there is a lot about male entitlement anyway in our tech run world."
+        },
+        {
+          "start": 20.34,
+          "end": 26.24,
+          "en": "And Russell Brand really exemplified that and the case exemplified it."
+        },
+        {
+          "start": 26.24,
+          "end": 30.8,
+          "en": "But what was so alarming to me was that it was like the bad old days."
+        },
+        {
+          "start": 31.36,
+          "end": 37.46,
+          "en": "Something had sort of slipped back in that the way in which he was defended by,"
+        },
+        {
+          "start": 37.88,
+          "end": 41.36,
+          "en": "obviously, a very experienced lawyer who's a king's counsel."
+        },
+        {
+          "start": 41.74,
+          "end": 44.46,
+          "en": "That's the sort of elite group in our profession."
+        },
+        {
+          "start": 45.5,
+          "end": 50.12,
+          "en": "And the cross-examination was to suggest that you didn't scream."
+        },
+        {
+          "start": 50.64,
+          "end": 53.3,
+          "en": "You didn't fight like a tigress to protect your honour."
+        },
+        {
+          "start": 53.3,
+          "end": 55.8,
+          "en": "You didn't immediately report it to the police."
+        },
+        {
+          "start": 55.8,
+          "end": 63.86,
+          "en": "within hours, those suggestions, we've come to understand that people often are paralysed in"
+        },
+        {
+          "start": 63.86,
+          "end": 69.68,
+          "en": "the aftermath of sexual assault, that people often, that women often feel a sense of shame."
+        },
+        {
+          "start": 69.8,
+          "end": 76.12,
+          "en": "Why did he do this to me? And so it feeds into those things. Those old tropes are still alive"
+        },
+        {
+          "start": 76.12,
+          "end": 78.16,
+          "en": "and well. And that's what was shocking about the case."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 38,
+      "video_id": "_Ye7b1TjfuU",
+      "channel_title": "CNN",
+      "title": "‘SNL’ alum return to spoof Jensen Huang’s Senate hearing",
+      "duration_sec": 55,
+      "published": "2026-12-06T08:01:05Z",
+      "conv_score": 7.5,
+      "conv_reason": "美式幽默｜SNL惡搞黃仁勳聽證會",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.84,
+          "en": "Who's gonna help you, dog?"
+        },
+        {
+          "start": 4.84,
+          "end": 6.6,
+          "en": "Probably not."
+        },
+        {
+          "start": 6.6,
+          "end": 11.84,
+          "en": "Throughout my entire testimony today, I will be making two points very clear."
+        },
+        {
+          "start": 11.84,
+          "end": 15.42,
+          "en": "One, I'm the only person who can run my company."
+        },
+        {
+          "start": 15.42,
+          "end": 19.66,
+          "en": "And two, I have no idea how that company works."
+        },
+        {
+          "start": 19.66,
+          "end": 25.42,
+          "en": "Like many of the smartest men in the world, I am one of the dumbest men in the world."
+        },
+        {
+          "start": 25.42,
+          "end": 28.46,
+          "en": "You have not only betrayed your country."
+        },
+        {
+          "start": 28.46,
+          "end": 30.46,
+          "en": "I'm back, kiddos."
+        },
+        {
+          "start": 32.46,
+          "end": 35.46,
+          "en": "Mama's been hungry for a fight."
+        },
+        {
+          "start": 35.46,
+          "end": 38.46,
+          "en": "I've been waiting a long time for this one."
+        },
+        {
+          "start": 38.46,
+          "end": 40.46,
+          "en": "This is my GTA 6."
+        },
+        {
+          "start": 40.46,
+          "end": 45.46,
+          "en": "For the last two years, Democrats haven't been allowed to do jackass."
+        },
+        {
+          "start": 45.46,
+          "end": 52.46,
+          "en": "I've been holed up in the basement of Congress playing strip mahjong with Chuck Schumer."
+        },
+        {
+          "start": 52.46,
+          "end": 54.46,
+          "en": "That's a game with no winners."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 39,
+      "video_id": "uq1mJgmTq0c",
+      "channel_title": "CNN",
+      "title": "Estonian PM on whether the Trump administration is united in dealing with Putin",
+      "duration_sec": 78,
+      "published": "2026-12-06T22:01:48Z",
+      "conv_score": 7.2,
+      "conv_reason": "國際專訪｜愛沙尼亞總理談美俄",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.1,
+          "en": "There are reports this week that Marco Rubio said exactly that to NATO foreign ministers,"
+        },
+        {
+          "start": 6.34,
+          "end": 12.76,
+          "en": "that he believes Russia is not serious about Ukraine peace negotiations. President Trump"
+        },
+        {
+          "start": 12.76,
+          "end": 19.88,
+          "en": "seems to say, perhaps even believe, that his friend Putin is, and his negotiators say so."
+        },
+        {
+          "start": 20.54,
+          "end": 26.72,
+          "en": "Do you believe there's a unity of opinion from the U.S. side as they approach these talks,"
+        },
+        {
+          "start": 26.72,
+          "end": 31.42,
+          "en": "or is there disagreement from what you can tell inside the Trump administration?"
+        },
+        {
+          "start": 31.96,
+          "end": 38.6,
+          "en": "It's difficult to tell from the European side because to the Europe, the U.S. always has this kind of one position."
+        },
+        {
+          "start": 38.86,
+          "end": 46.22,
+          "en": "And the position on the practical issues is quite clear that Volodymyr Zelenskyy is received inside the White House."
+        },
+        {
+          "start": 46.76,
+          "end": 52.82,
+          "en": "The U.S. is selling weapons to Europe and to Ukraine, providing also military assistance."
+        },
+        {
+          "start": 53.22,
+          "end": 56.2,
+          "en": "And U.S. troops are inside Europe against Russia's threat."
+        },
+        {
+          "start": 56.72,
+          "end": 65.04,
+          "en": "So on the practical level and on the steps level, from European side, there's a lot of rhetoric, but on the practical side,"
+        },
+        {
+          "start": 65.12,
+          "end": 68.12,
+          "en": "US is a clear ally against Russian threat."
+        },
+        {
+          "start": 68.44,
+          "end": 71.44,
+          "en": "So from our side, if that remains so,"
+        },
+        {
+          "start": 71.76,
+          "end": 76.96,
+          "en": "that is a strong cornerstone on the NATO alliance and the transatlantic alliance."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 40,
+      "video_id": "RA9dxwta-7E",
+      "channel_title": "The Daily Show",
+      "title": "Who would’ve thought it would take this long for Trump’s crypto to collapse? #DailyShow #Trump",
+      "duration_sec": 47,
+      "published": "2026-12-06T16:00:37Z",
+      "conv_score": 7.2,
+      "conv_reason": "美式諷刺｜脫口秀談加密幣崩盤",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.34,
+          "en": "Turns out it was a bad weekend all around for the Trump family."
+        },
+        {
+          "start": 3.38,
+          "end": 6.3,
+          "en": "They weren't just struggling with their made-up doors."
+        },
+        {
+          "start": 6.34,
+          "end": 9.34,
+          "en": "They were also struggling with their made-up money."
+        },
+        {
+          "start": 9.38,
+          "end": 14.72,
+          "en": "All right, new this morning, the Trump family's crypto venture, World Liberty Financial, is trying to climb its way back"
+        },
+        {
+          "start": 14.74,
+          "end": 19.86,
+          "en": "after its token had huge losses, shedding nearly half of its value over the weekend."
+        },
+        {
+          "start": 19.88,
+          "end": 27.52,
+          "en": "Yikes. Yikes. And I will say, as a general rule of finance, you never want your chart to look dangerous to ski down."
+        },
+        {
+          "start": 27.52,
+          "end": 32.66,
+          "en": "I'll tell you, I don't know what's crazier, the fact that Trump's money-laundering business"
+        },
+        {
+          "start": 32.66,
+          "end": 37.44,
+          "en": "is collapsing, or that it took until this weekend for it to collapse."
+        },
+        {
+          "start": 38.56,
+          "end": 43.66,
+          "en": "I mean, there were MAGA superfans last week who were thinking, I'm gonna ride this bribe funnel"
+        },
+        {
+          "start": 43.66,
+          "end": 45.6,
+          "en": "for Arab sheiks all the way to retirement."
+        },
+        {
+          "start": 45.84,
+          "end": 46.3,
+          "en": "Cha-ching!"
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 41,
+      "video_id": "3V6F7QsfBa4",
+      "channel_title": "Nightcap",
+      "title": "Ohio State opts out of 2026 bowl games and the Big 3 think is the end of the bowl game era #nightcap",
+      "duration_sec": 147,
+      "published": "2026-12-06T15:55:12Z",
+      "conv_score": 7.2,
+      "conv_reason": "三人對談｜美式體育文化討論",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.1,
+          "en": "The Ohio State Buckeyes have withdrawn from the consideration for a bowl game in 2026."
+        },
+        {
+          "start": 5.24,
+          "end": 8.42,
+          "en": "And well, their 2026 season is over. The bowl is going to be played."
+        },
+        {
+          "start": 8.6,
+          "end": 13.94,
+          "en": "In the statement, Buckeye leadership claimed the bowl would put health and well-being of players at risk."
+        },
+        {
+          "start": 14.08,
+          "end": 17.66,
+          "en": "This is what the statement said. Individuals who will need offseason surgery."
+        },
+        {
+          "start": 17.88,
+          "end": 22.14,
+          "en": "Multiple players going through the NFL draft process. Players entering the transfer portal."
+        },
+        {
+          "start": 22.28,
+          "end": 27.06,
+          "en": "All this is going on. Had you made the college football playoffs, do you think they'd have withdrawn from it?"
+        },
+        {
+          "start": 27.06,
+          "end": 32.38,
+          "en": "No, they wouldn't. They wouldn't. But they're showing you the importance of the playoffs and the importance of playing in a bowl game."
+        },
+        {
+          "start": 32.52,
+          "end": 35.86,
+          "en": "The significance of one is much more important than the other."
+        },
+        {
+          "start": 36.0,
+          "end": 41.74,
+          "en": "We done with backpacks. We done with track suits with the bowl logo on it. That's over. That is over."
+        },
+        {
+          "start": 41.96,
+          "end": 47.34,
+          "en": "And I think the thing and this for me, I think this is a sign of things to come."
+        },
+        {
+          "start": 47.52,
+          "end": 50.38,
+          "en": "Eventually, they're going to have to do away with the bowls because that team is not going to go."
+        },
+        {
+          "start": 51.0,
+          "end": 57.16,
+          "en": "They're not going to go, Uncan Ocho, especially teams who don't meet expectations that they feel like they should have met,"
+        },
+        {
+          "start": 57.34,
+          "end": 60.64,
+          "en": "like Ohio State. You want these schools to play in your bowl games now?"
+        },
+        {
+          "start": 60.72,
+          "end": 62.46,
+          "en": "You're going to have to incentivize it a little bit more."
+        },
+        {
+          "start": 62.58,
+          "end": 64.12,
+          "en": "It has to be worth going now."
+        },
+        {
+          "start": 64.38,
+          "end": 69.02,
+          "en": "You got players making millions of dollars, making NIL, making money out the yin-yang."
+        },
+        {
+          "start": 69.38,
+          "end": 74.42,
+          "en": "So in order for them, in those schools, to participate in these bowl games, it's going to have to be worth it."
+        },
+        {
+          "start": 74.48,
+          "end": 78.36,
+          "en": "We don't want no, we don't want no, like you said, we don't want no CD players."
+        },
+        {
+          "start": 78.46,
+          "end": 79.5,
+          "en": "We don't want no Walkman."
+        },
+        {
+          "start": 79.7,
+          "end": 85.88,
+          "en": "We don't want no. we ain't that no incentivize it make it worth our while or we we often we often not uh i think"
+        },
+        {
+          "start": 85.88,
+          "end": 90.44,
+          "en": "me personally i think this is the first of many to come i think we're gonna see i think we're"
+        },
+        {
+          "start": 90.44,
+          "end": 95.0,
+          "en": "gonna see a lot more college teams do this but because think about it joe you're gonna have more"
+        },
+        {
+          "start": 95.0,
+          "end": 98.68,
+          "en": "teams i mean now you're gonna take you're gonna start a bunch of six and six teams you're gonna"
+        },
+        {
+          "start": 98.68,
+          "end": 102.28,
+          "en": "probably have to dip down and get a couple of five and six teams because what happens when you"
+        },
+        {
+          "start": 102.28,
+          "end": 107.64,
+          "en": "go get a 2014 field but y'all know man that mighty dollar it play a major part hey they're gonna have"
+        },
+        {
+          "start": 107.64,
+          "end": 112.26,
+          "en": "have to up it on i tell you what they got plenty of time to figure it out after this year they got"
+        },
+        {
+          "start": 112.26,
+          "end": 115.96,
+          "en": "11 months to figure it out find the money somewhere if it's if it's important enough you"
+        },
+        {
+          "start": 115.96,
+          "end": 120.72,
+          "en": "can find the money because think about it if you take the top 24 teams they only rank the top 25"
+        },
+        {
+          "start": 120.72,
+          "end": 124.68,
+          "en": "so what about all the bowl players what are the bowl teams what are you gonna get the bowl team"
+        },
+        {
+          "start": 124.68,
+          "end": 130.18,
+          "en": "from joe well listen it's ohio state they're one of the one of the few few schools that can do that"
+        },
+        {
+          "start": 130.18,
+          "end": 134.3,
+          "en": "they can opt out ain't too many schools that can do that i feel like that's a pleito he copped a"
+        },
+        {
+          "start": 134.3,
+          "end": 137.06,
+          "en": "Just download the Price Pick app today."
+        },
+        {
+          "start": 137.18,
+          "end": 141.86,
+          "en": "Use code SHANNON to get $50 in lineups after you play your first $5 lineup."
+        },
+        {
+          "start": 142.16,
+          "end": 146.78,
+          "en": "That's code SHANNON to get $50 in lineups after you play your first $5 lineup."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 42,
+      "video_id": "4V-TOdaWuLo",
+      "channel_title": "DRM News",
+      "title": "Greek PM Mitsotakis Says Trump Was Right, Backs Warning to Europe Over Defence Spending & NATO| AC1N",
+      "duration_sec": 58,
+      "published": "2026-12-06T18:28:14Z",
+      "conv_score": 7.0,
+      "conv_reason": "國際訪談｜希臘總理談歐洲防務",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.86,
+          "en": "But President Trump was right in his own way, you know, he can be quite aggressive sometimes,"
+        },
+        {
+          "start": 5.92,
+          "end": 10.78,
+          "en": "but he was right when he confronted the Europeans and told them, look, we can not always pay for your security."
+        },
+        {
+          "start": 11.14,
+          "end": 13.68,
+          "en": "You have to step up to the plate and do your own thing."
+        },
+        {
+          "start": 14.22,
+          "end": 16.58,
+          "en": "And this is actually strengthening NATO."
+        },
+        {
+          "start": 16.96,
+          "end": 19.32,
+          "en": "And I do believe it's strengthening the transatlantic bond."
+        },
+        {
+          "start": 19.44,
+          "end": 25.2,
+          "en": "So I'm happy when also my other European colleagues are catching up and spending more on defense."
+        },
+        {
+          "start": 25.4,
+          "end": 28.54,
+          "en": "This is also creating an ecosystem of companies."
+        },
+        {
+          "start": 28.54,
+          "end": 36.12,
+          "en": "For example, in Greece, we have a very dynamic new startup community, companies that are active in defense, in space."
+        },
+        {
+          "start": 37.16,
+          "end": 43.34,
+          "en": "And so we're also supporting new industries when we invest in defense."
+        },
+        {
+          "start": 43.7,
+          "end": 46.96,
+          "en": "So President Trump was absolutely right when he called us out."
+        },
+        {
+          "start": 47.42,
+          "end": 54.98,
+          "en": "And I'm happy about the fact that we have responded and taken his advice very seriously."
+        },
+        {
+          "start": 54.98,
+          "end": 57.98,
+          "en": "What's the just stylistic..."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 43,
+      "video_id": "xMylxx4S2G8",
+      "channel_title": "MarketBeat",
+      "title": "5 Big Stock Movers: Which Are Still Buys?",
+      "duration_sec": 165,
+      "published": "2026-12-06T15:00:36Z",
+      "conv_score": 7.0,
+      "conv_reason": "股市評析｜分析師談熱門科技股",
+      "is_top10": false,
+      "transcript_source": "youtube_manual",
+      "segments": [
+        {
+          "start": 0.16,
+          "end": 6.48,
+          "en": "Up 25% in just one day. The market was moving&nbsp; on Monday. Here are some of the biggest movers&nbsp;&nbsp;"
+        },
+        {
+          "start": 6.48,
+          "end": 12.0,
+          "en": "from this week's Market Beat Monday live stream.&nbsp; Up first is Red Cat. This tiny drone stock has&nbsp;&nbsp;"
+        },
+        {
+          "start": 12.0,
+          "end": 19.28,
+          "en": "had a really tough year, it jumped about 25% on&nbsp; Monday. still has a long way to go to recover.&nbsp;&nbsp;"
+        },
+        {
+          "start": 19.28,
+          "end": 23.76,
+          "en": "Revenue more than doubled from last year. So on&nbsp; a year-over-year basis, it was more than doubled.&nbsp;&nbsp;"
+        },
+        {
+          "start": 23.76,
+          "end": 28.16,
+          "en": "But the problem is the company's not profitable&nbsp; yet and certainly seems to be trading with with&nbsp;&nbsp;"
+        },
+        {
+          "start": 28.16,
+          "end": 33.6,
+          "en": "much more pessimism than I think that report lends&nbsp; itself to. Next up are the memory stocks. Micron,&nbsp;&nbsp;"
+        },
+        {
+          "start": 33.6,
+          "end": 38.96,
+          "en": "Western Digital, SanDisk, Seagate, all of them&nbsp; bounced significantly on Monday. But there's one&nbsp;&nbsp;"
+        },
+        {
+          "start": 38.96,
+          "end": 44.96,
+          "en": "memory stock, NLST, it's a smaller company that&nbsp; our analysts say might not be the best move for&nbsp;&nbsp;"
+        },
+        {
+          "start": 44.96,
+          "end": 51.6,
+          "en": "investing in the memory sector. Nasdaq approved&nbsp; its stock for listing on the Global Select Market,&nbsp;&nbsp;"
+        },
+        {
+          "start": 51.6,
+          "end": 57.84,
+          "en": "which is Nasdaq's top tier. Their operating&nbsp; expenses went up significantly. On to energy,&nbsp;&nbsp;"
+        },
+        {
+          "start": 57.84,
+          "end": 64.4,
+          "en": "Bloom Energy, ticker symbol BE, had a huge pop&nbsp; on Monday after a new partnership with SpaceX was&nbsp;&nbsp;"
+        },
+        {
+          "start": 64.4,
+          "end": 69.68,
+          "en": "announced. The new contract finally reinvigorated&nbsp; the market to start buying Bloom Energy again,&nbsp;&nbsp;"
+        },
+        {
+          "start": 69.68,
+          "end": 73.2,
+          "en": "even though our analysts said there's really&nbsp; no reason the stock should have pulled back&nbsp;&nbsp;"
+        },
+        {
+          "start": 73.2,
+          "end": 77.52,
+          "en": "in the first place. This stock was selling off&nbsp; over the last few months even as it was beating&nbsp;&nbsp;"
+        },
+        {
+          "start": 77.52,
+          "end": 81.36,
+          "en": "and raising, even as the analysts were lifting&nbsp; their price targets. They were lifting price&nbsp;&nbsp;"
+        },
+        {
+          "start": 81.36,
+          "end": 87.12,
+          "en": "targets even just over the last couple of weeks.&nbsp; So the market moving lower is really not in line&nbsp;&nbsp;"
+        },
+        {
+          "start": 87.12,
+          "end": 92.32,
+          "en": "with the reality. And right now the analysts are&nbsp; forecasting a pretty substantial upside. I think&nbsp;&nbsp;"
+        },
+        {
+          "start": 92.32,
+          "end": 96.64,
+          "en": "that we're going to start seeing this get priced&nbsp; into the stock. I would expect to see it continue&nbsp;&nbsp;"
+        },
+        {
+          "start": 96.64,
+          "end": 101.6,
+          "en": "to move higher over the next, you know, a few&nbsp; days or a few weeks. Now on to space. ASTS saw&nbsp;&nbsp;"
+        },
+        {
+          "start": 101.6,
+          "end": 106.8,
+          "en": "a nice little bounce on Monday, but it's a sector&nbsp; that's really been struggling. Our analysts say if&nbsp;&nbsp;"
+        },
+        {
+          "start": 106.8,
+          "end": 112.08,
+          "en": "you're interested in investing, it could be a good&nbsp; entry point right now, but the payoff could be a&nbsp;&nbsp;"
+        },
+        {
+          "start": 112.08,
+          "end": 117.84,
+          "en": "long ways down the road. ASTS is a higher risk&nbsp; bet as opposed to something like SpaceX. If it&nbsp;&nbsp;"
+        },
+        {
+          "start": 117.84,
+          "end": 122.16,
+          "en": "hits those milestones, and that 's a big if, but&nbsp; it hits those milestones, today's price is going&nbsp;&nbsp;"
+        },
+        {
+          "start": 122.16,
+          "end": 126.96,
+          "en": "to look like a bargain. Space is really a long&nbsp; game. There's nothing really not to like about&nbsp;&nbsp;"
+        },
+        {
+          "start": 126.96,
+          "end": 132.96,
+          "en": "ASTS, but it has to hit its it it has to hit its&nbsp; targets. And finally, cybersecurity is sector our&nbsp;&nbsp;"
+        },
+        {
+          "start": 132.96,
+          "end": 139.68,
+          "en": "analysts are incredibly bullish on, but one name,&nbsp; Rapid7, ticker symbol RPD, is a stock our analysts&nbsp;&nbsp;"
+        },
+        {
+          "start": 139.68,
+          "end": 145.68,
+          "en": "say may not be the best bet in cybersecurity. This&nbsp; company doesn't perform as well as some others,&nbsp;&nbsp;"
+        },
+        {
+          "start": 145.68,
+          "end": 150.88,
+          "en": "so I see this one either being squeezed out by&nbsp; competition or potentially becoming a takeover&nbsp;&nbsp;"
+        },
+        {
+          "start": 150.88,
+          "end": 156.32,
+          "en": "target. Um I think that the market will probably&nbsp; stay more interested in the bigger names. Those&nbsp;&nbsp;"
+        },
+        {
+          "start": 156.32,
+          "end": 160.72,
+          "en": "are some of the key takeaways from this week's&nbsp; live stream. Make sure to join us every Monday at&nbsp;&nbsp;"
+        },
+        {
+          "start": 160.72,
+          "end": 164.8,
+          "en": "market close and let us know the stocks that&nbsp; you want us to cover live during the show."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 44,
+      "video_id": "SfZXIUmj5uo",
+      "channel_title": "CNN",
+      "title": "How Schumer’s retirement could impact AOC’s calculus on political ambitions",
+      "duration_sec": 79,
+      "published": "2026-12-06T14:53:40Z",
+      "conv_score": 7.0,
+      "conv_reason": "雙人討論｜分析美國政壇接班",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 7.66,
+          "en": "Just this morning, AOC, Alexandria Ocasio-Cortez, who had been seen as a possible challenger of Schumer's in a primary,"
+        },
+        {
+          "start": 7.78,
+          "end": 14.5,
+          "en": "she puts out this lengthy statement this morning talking about praising Chuck Schumer about his tenure in office."
+        },
+        {
+          "start": 14.98,
+          "end": 17.12,
+          "en": "She was ready to hit send on that button, Alex."
+        },
+        {
+          "start": 17.28,
+          "end": 21.68,
+          "en": "Yeah, I mean, the statement came out basically 14 minutes after the New York Times article came out."
+        },
+        {
+          "start": 21.94,
+          "end": 24.78,
+          "en": "It seems that she had a heads up or her team is very fast."
+        },
+        {
+          "start": 26.12,
+          "end": 29.04,
+          "en": "And up early. Yeah, and up early on Sunday."
+        },
+        {
+          "start": 29.04,
+          "end": 31.42,
+          "en": "Or up all night. It is New York."
+        },
+        {
+          "start": 31.56,
+          "end": 37.54,
+          "en": "I can tell you people close to AOC tell me that even though Chuck Schumer was going to get a primary challenge from the left, no matter what,"
+        },
+        {
+          "start": 37.94,
+          "end": 42.8,
+          "en": "that she really did not have a huge appetite to primary challenge the Senate majority leader."
+        },
+        {
+          "start": 43.4,
+          "end": 46.84,
+          "en": "And so that would have made it much more likely that she would run for president."
+        },
+        {
+          "start": 47.34,
+          "end": 50.96,
+          "en": "Now that Chuck Schumer is retiring, that changes her calculus a little bit."
+        },
+        {
+          "start": 50.96,
+          "end": 56.76,
+          "en": "And if she doesn't run for president, then there's that huge left-wing lane open for the Democratic Party,"
+        },
+        {
+          "start": 56.76,
+          "end": 61.5,
+          "en": "which could be filled by Ro Khanna, Abdul El-Sayed, and many other potential people."
+        },
+        {
+          "start": 61.5,
+          "end": 63.46,
+          "en": "Do you think that she's more likely to run for the Senate now?"
+        },
+        {
+          "start": 63.6,
+          "end": 66.52,
+          "en": "I think this makes it more likely now that she runs for Senate."
+        },
+        {
+          "start": 66.64,
+          "end": 68.36,
+          "en": "Now, I still think she hasn't decided."
+        },
+        {
+          "start": 69.14,
+          "end": 73.88,
+          "en": "All my sources tell me that she, like literally, she's set herself up to do either."
+        },
+        {
+          "start": 74.42,
+          "end": 78.64,
+          "en": "But I think this makes it more likely, and I thought it was very telling that she put out the statement right away."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 45,
+      "video_id": "jtksPBw1BnI",
+      "channel_title": "Byron Scott's Fast Break",
+      "title": "Is LUKA the REAL MVP?! #Luka #Lakers",
+      "duration_sec": 52,
+      "published": "2026-12-06T23:00:39Z",
+      "conv_score": 6.5,
+      "conv_reason": "運動播客｜NBA球星表現閒聊",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.24,
+          "en": "Luka, right now to me, MVP."
+        },
+        {
+          "start": 2.88,
+          "end": 6.46,
+          "en": "Before the season started, we all thought that they were going to be okay."
+        },
+        {
+          "start": 6.66,
+          "end": 9.86,
+          "en": "They weren't going to be top four in the Western Conference."
+        },
+        {
+          "start": 10.38,
+          "end": 13.72,
+          "en": "But as we sit here today, that team has surprised the hell out of me."
+        },
+        {
+          "start": 14.6,
+          "end": 16.16,
+          "en": "And I think it surprised you as well."
+        },
+        {
+          "start": 16.26,
+          "end": 24.74,
+          "en": "And I thought that JJ was going to mess some things up by not playing like a guy like Matisse Stiebel or Colin Sexton, the young bull."
+        },
+        {
+          "start": 25.02,
+          "end": 28.12,
+          "en": "But he's given them minutes and he's allowed them to play."
+        },
+        {
+          "start": 28.24,
+          "end": 29.9,
+          "en": "And these guys are showing up."
+        },
+        {
+          "start": 30.0,
+          "end": 31.38,
+          "en": "Who would be your MVP pick?"
+        },
+        {
+          "start": 31.64,
+          "end": 34.28,
+          "en": "Wemby. I don't think a whole lot of people are arguing."
+        },
+        {
+          "start": 34.3,
+          "end": 35.32,
+          "en": "Wemby's doing on both ends."
+        },
+        {
+          "start": 35.44,
+          "end": 38.92,
+          "en": "That's the key. Wemby is my defensive player of the year right now."
+        },
+        {
+          "start": 39.4,
+          "end": 41.18,
+          "en": "He's winning that for the next 10 years."
+        },
+        {
+          "start": 41.62,
+          "end": 43.64,
+          "en": "I thought Luka should have won last year."
+        },
+        {
+          "start": 43.82,
+          "end": 45.1,
+          "en": "And he's having a better year this year."
+        },
+        {
+          "start": 45.36,
+          "end": 48.22,
+          "en": "And the team is at the top in the Western Conference."
+        },
+        {
+          "start": 48.22,
+          "end": 50.4,
+          "en": "Yeah. I mean, they're looking good right now."
+        },
+        {
+          "start": 50.54,
+          "end": 51.86,
+          "en": "So, we'll see how long it lasts."
+        }
+      ],
+      "key_phrases": []
+    },
+    {
+      "rank": 46,
+      "video_id": "TmVwfhkaoDA",
+      "channel_title": "60 Minutes",
+      "title": "Inside the Nvidia scandal rocking Washington #shorts",
+      "duration_sec": 29,
+      "published": "2026-12-06T23:05:35Z",
+      "conv_score": 6.0,
+      "conv_reason": "新聞精選｜輝達華府爭議快報",
+      "is_top10": false,
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.42,
+          "en": "This past week, NVIDIA's Jensen Huang was under oath."
+        },
+        {
+          "start": 3.46,
+          "end": 4.78,
+          "en": "I think you sold out your country."
+        },
+        {
+          "start": 5.04,
+          "end": 8.94,
+          "en": "Answering questions about an affair with a suspected Chinese spy."
+        },
+        {
+          "start": 9.42,
+          "end": 12.32,
+          "en": "He didn't have an affair with a dentist who lived down the street from him."
+        },
+        {
+          "start": 12.54,
+          "end": 18.78,
+          "en": "And for the first time, he admitted some of NVIDIA's restricted chips may have ended up in China."
+        },
+        {
+          "start": 19.04,
+          "end": 22.46,
+          "en": "Think of these chips for a minute like nuclear technology."
+        },
+        {
+          "start": 22.82,
+          "end": 28.42,
+          "en": "It's a scandal of sex, lies, and microchips that reaches all the way to the White House."
+        }
+      ],
+      "key_phrases": []
+    }
+  ]
+}
