@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-08T10:17:39+08:00",
+  "updated_at": "2026-12-09T10:16:35+08:00",
   "dates": [
+    {
+      "date": "2026-12-09",
+      "video_count": 50,
+      "bilingual_count": 10,
+      "generated_at": "2026-12-09T10:16:35+08:00"
+    },
     {
       "date": "2026-12-08",
       "video_count": 50,
