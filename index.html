@@ -50,8 +50,11 @@
     font-weight: 700; font-size: 15px; white-space: nowrap;
   }
   .brand-pill {
-    font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 999px;
+    font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px;
     background: var(--accent-soft); color: #9fc2ff;
+  }
+  .brand-pill.top15 {
+    background: var(--purple-soft); color: #d4c4ff;
   }
   .topbar-right { display: flex; align-items: center; gap: 8px; min-width: 0; }
   .date-select {
@@ -88,25 +91,37 @@
     width: 100%; height: 100%; border: 0; display: block;
   }
 
-  /* Auto-Shadow Countdown Banner */
-  .shadow-banner {
-    display: none; padding: 10px 14px;
+  /* Auto-Shadow & Auto-Next Countdown Banners */
+  .countdown-banner {
+    display: none; padding: 10px 14px; flex-shrink: 0;
+  }
+  .countdown-banner.visible { display: block; }
+  .countdown-banner.shadow-style {
     background: linear-gradient(90deg, rgba(56,201,118,0.18), rgba(79,140,255,0.12));
     border-bottom: 1px solid rgba(56,201,118,0.35);
-    flex-shrink: 0;
   }
-  .shadow-banner.visible { display: block; }
-  .shadow-banner-row {
+  .countdown-banner.next-style {
+    background: linear-gradient(90deg, rgba(79,140,255,0.2), rgba(167,139,250,0.14));
+    border-bottom: 1px solid rgba(79,140,255,0.4);
+  }
+  .countdown-row {
     display: flex; align-items: center; justify-content: space-between; gap: 8px;
-    font-size: 13px; font-weight: 600; color: #8af5b7; margin-bottom: 6px;
+    font-size: 12.5px; font-weight: 600; margin-bottom: 6px;
   }
-  .shadow-bar-track {
+  .shadow-style .countdown-row { color: #8af5b7; }
+  .next-style .countdown-row { color: #b5d0ff; }
+  .countdown-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+  .mini-btn {
+    padding: 3px 8px; font-size: 11.5px; font-weight: 600; border-radius: 7px;
+  }
+  .bar-track {
     width: 100%; height: 6px; border-radius: 999px; background: rgba(255,255,255,0.1); overflow: hidden;
   }
-  .shadow-bar-fill {
-    height: 100%; width: 0%; background: var(--green); border-radius: 999px;
-    transition: width 0.08s linear;
+  .bar-fill {
+    height: 100%; width: 0%; border-radius: 999px; transition: width 0.06s linear;
   }
+  .shadow-style .bar-fill { background: var(--green); }
+  .next-style .bar-fill { background: var(--accent); }
 
   /* Video Info + Controls */
   .meta-card {
@@ -116,7 +131,7 @@
     display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 5px;
   }
   .meta-channel { font-size: 12px; color: var(--muted); font-weight: 600; }
-  .meta-badges { display: flex; gap: 6px; align-items: center; }
+  .meta-badges { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
   .badge {
     font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 999px;
     background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
@@ -127,7 +142,7 @@
   .meta-reason { font-size: 12px; color: var(--muted); margin-top: 4px; }
 
   .controls-block {
-    padding: 12px 14px; display: flex; flex-direction: column; gap: 10px;
+    padding: 12px 14px; display: flex; flex-direction: column; gap: 9px;
   }
   .ctrl-row {
     display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
@@ -139,11 +154,8 @@
   .ctrl-btn.primary {
     background: var(--accent); border-color: var(--accent); color: #fff;
   }
-  .speed-group { display: flex; gap: 5px; flex: 1; }
-  .speed-btn { flex: 1; padding: 7px 4px; font-size: 12px; font-weight: 600; }
-  .ctrl-label { font-size: 11px; color: var(--muted); font-weight: 600; width: 44px; flex-shrink: 0; }
 
-  /* Key Phrases (Top 10) */
+  /* Key Phrases (Top 15) */
   .phrases-box {
     margin: 0 14px 14px; padding: 10px 12px;
     background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius);
@@ -208,7 +220,7 @@
   }
   .mode-en .sent-zh, .mode-en .sent-tip { display: none; }
 
-  /* Video Picker Drawer */
+  /* Drawer: Settings (hidden Speed + Auto-Next + List switcher) + Video List */
   .drawer-backdrop {
     display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.62); z-index: 40;
   }
@@ -225,6 +237,17 @@
     padding: 14px 16px; border-bottom: 1px solid var(--border);
     display: flex; align-items: center; justify-content: space-between; gap: 8px;
   }
+  .drawer-settings {
+    padding: 10px 16px; border-bottom: 1px solid var(--border);
+    display: flex; flex-direction: column; gap: 9px;
+    background: rgba(255,255,255,0.02);
+  }
+  .setting-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  }
+  .setting-label { font-size: 12px; color: var(--muted); font-weight: 600; white-space: nowrap; }
+  .speed-group { display: flex; gap: 5px; flex: 1; max-width: 240px; }
+  .speed-btn { flex: 1; padding: 5px 4px; font-size: 12px; font-weight: 600; }
   .drawer-filters {
     padding: 10px 16px; display: flex; gap: 6px; border-bottom: 1px solid var(--border);
   }
@@ -264,8 +287,7 @@
     .meta-reason { display: none; }
     .phrases-box { display: none !important; }
     .controls-block { padding: 7px 10px; gap: 6px; }
-    .ctrl-btn { padding: 7px 5px; font-size: 12px; min-width: 60px; }
-    .speed-btn { padding: 5px 3px; font-size: 11.5px; }
+    .ctrl-btn { padding: 8px 5px; font-size: 12px; min-width: 60px; }
     .sent-en { font-size: 15px; }
   }
 </style>
@@ -278,7 +300,7 @@
     </div>
     <div class="topbar-right">
       <select class="date-select" id="date-select" aria-label="Select date"></select>
-      <button class="drawer-btn" id="open-drawer-btn">清單 (0)</button>
+      <button class="drawer-btn" id="open-drawer-btn">清單 / 設定</button>
     </div>
   </header>
 
@@ -286,12 +308,26 @@
     <section class="left-pane">
       <div class="video-box"><div id="yt-player"></div></div>
 
-      <div class="shadow-banner" id="shadow-banner">
-        <div class="shadow-banner-row">
+      <div class="countdown-banner shadow-style" id="shadow-banner">
+        <div class="countdown-row">
           <span id="shadow-status-text">請開口跟讀這一句...</span>
-          <span id="shadow-countdown">3.0s</span>
+          <div class="countdown-actions">
+            <span id="shadow-countdown">5.0s</span>
+            <button class="mini-btn" id="btn-skip-shadow">跳過留白</button>
+          </div>
         </div>
-        <div class="shadow-bar-track"><div class="shadow-bar-fill" id="shadow-bar-fill"></div></div>
+        <div class="bar-track"><div class="bar-fill" id="shadow-bar-fill"></div></div>
+      </div>
+
+      <div class="countdown-banner next-style" id="next-banner">
+        <div class="countdown-row">
+          <span id="next-status-text">本片播畢 · 3.0s 後自動播放下一支...</span>
+          <div class="countdown-actions">
+            <button class="mini-btn active" id="btn-go-next-now">立即播</button>
+            <button class="mini-btn" id="btn-cancel-next">取消</button>
+          </div>
+        </div>
+        <div class="bar-track"><div class="bar-fill" id="next-bar-fill"></div></div>
       </div>
 
       <div class="meta-card">
@@ -314,15 +350,6 @@
           <button class="ctrl-btn" id="btn-loop-mode">單句循環：關</button>
         </div>
         <div class="ctrl-row">
-          <span class="ctrl-label">語速</span>
-          <div class="speed-group" id="speed-group">
-            <button class="speed-btn" data-rate="0.75">0.75x</button>
-            <button class="speed-btn" data-rate="0.85">0.85x</button>
-            <button class="speed-btn active" data-rate="1">1.0x</button>
-            <button class="speed-btn" data-rate="1.15">1.15x</button>
-          </div>
-        </div>
-        <div class="ctrl-row">
           <button class="ctrl-btn" id="btn-prev-vid">← 上一支片</button>
           <button class="ctrl-btn" id="btn-next-vid">下一支片 →</button>
         </div>
@@ -339,7 +366,7 @@
         <div class="seg-tabs" id="sub-mode-tabs">
           <button class="seg-tab" data-mode="hide">盲聽</button>
           <button class="seg-tab" data-mode="en">純英文</button>
-          <button class="seg-tab active" data-mode="both">英中＋連音</button>
+          <button class="seg-tab active" data-mode="both">繁中＋英文</button>
         </div>
         <span class="sub-count" id="sub-count">0 句</span>
       </div>
@@ -350,33 +377,60 @@
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
   <aside class="drawer" id="drawer">
     <div class="drawer-head">
-      <strong>今日精選清單</strong>
+      <strong>清單與播放設定</strong>
       <button id="close-drawer-btn" style="padding:5px 10px;font-size:12px;">關閉</button>
     </div>
+
+    <div class="drawer-settings">
+      <div class="setting-row">
+        <span class="setting-label">語速（預設 1.0x）</span>
+        <div class="speed-group" id="speed-group">
+          <button class="speed-btn" data-rate="0.75">0.75x</button>
+          <button class="speed-btn" data-rate="0.85">0.85x</button>
+          <button class="speed-btn active" data-rate="1">1.0x</button>
+          <button class="speed-btn" data-rate="1.15">1.15x</button>
+        </div>
+      </div>
+      <div class="setting-row">
+        <span class="setting-label">播完自動下一支（間隔 3 秒）</span>
+        <button class="seg-tab shadow-on" id="btn-autonext-mode" style="padding:5px 12px;">開</button>
+      </div>
+    </div>
+
     <div class="drawer-filters">
-      <button class="seg-tab active" data-filter="all" id="filter-all">全部</button>
-      <button class="seg-tab" data-filter="top10" id="filter-top10">Top 10（雙語＋連音）</button>
+      <button class="seg-tab" data-list="top15" id="mode-top15">精選 15 支（跟讀排序）</button>
+      <button class="seg-tab active" data-list="all" id="mode-all">全部清單</button>
     </div>
     <div class="drawer-list" id="drawer-list"></div>
   </aside>
 
 <script>
 (() => {
+  const AUTO_NEXT_DELAY_MS = 3000;
+  const MIN_SHADOW_WAIT_SEC = 5.0;
+  const MAX_SHADOW_WAIT_SEC = 20.0;
+
   const state = {
     manifest: null,
     dayData: null,
-    videos: [],
+    listMode: "all",          // "top15" | "all"
+    videos: [],               // active ordered list for current listMode
     vidIdx: 0,
     sentIdx: 0,
     rate: 1.0,
-    subMode: "both",       // "hide" | "en" | "both"
+    subMode: "both",          // "hide" | "en" | "both"
     loopSentence: false,
     autoShadow: false,
+    autoNextVideo: true,      // default ON (3s gap between videos)
     shadowWaiting: false,
     shadowTimer: null,
     shadowEndMs: 0,
     shadowTotalMs: 0,
-    drawerFilter: "all",
+    lastShadowedIdx: -1,
+    seekLockUntilMs: 0,
+    nextWaiting: false,
+    nextTimer: null,
+    nextEndMs: 0,
     player: null,
     ytReady: false,
     pollHandle: null,
@@ -390,6 +444,10 @@
     const m = Math.floor(s / 60);
     const r = s % 60;
     return `${m}:${String(r).padStart(2, "0")}`;
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   }
 
   function playChime() {
@@ -411,6 +469,15 @@
     } catch {}
   }
 
+  function computeShadowWait(seg) {
+    const segDur = Math.max(1.0, ((seg.end || 0) - (seg.start || 0)) / Math.max(0.5, state.rate));
+    const words = (seg.en || "").trim().split(/\s+/).filter(Boolean).length;
+    const byDur = segDur * 1.6;
+    const byWords = words * 0.45 + 1.5;
+    const waitSec = Math.min(MAX_SHADOW_WAIT_SEC, Math.max(MIN_SHADOW_WAIT_SEC, byDur, byWords));
+    return { waitMs: Math.round(waitSec * 1000), waitSec, words };
+  }
+
   function cancelShadowWait() {
     state.shadowWaiting = false;
     if (state.shadowTimer) {
@@ -421,38 +488,91 @@
     document.querySelectorAll(".sent-card.shadowing").forEach((el) => el.classList.remove("shadowing"));
   }
 
-  function startShadowWait(seg) {
+  function cancelNextVideoCountdown() {
+    state.nextWaiting = false;
+    if (state.nextTimer) {
+      clearInterval(state.nextTimer);
+      state.nextTimer = null;
+    }
+    $("next-banner").classList.remove("visible");
+  }
+
+  function cancelAllTimers() {
     cancelShadowWait();
+    cancelNextVideoCountdown();
+  }
+
+  function advanceToNextVideo() {
+    cancelAllTimers();
+    if (state.vidIdx + 1 < state.videos.length) {
+      state.vidIdx++;
+      renderCurrentVideo(true);
+    }
+  }
+
+  function startNextVideoCountdown() {
+    cancelAllTimers();
+    if (!state.autoNextVideo || state.vidIdx + 1 >= state.videos.length) return;
+    state.nextWaiting = true;
+    state.nextEndMs = Date.now() + AUTO_NEXT_DELAY_MS;
+
+    const nextV = state.videos[state.vidIdx + 1];
+    const nextLabel = nextV ? `${nextV.channel_title}` : "下一支";
+    $("next-banner").classList.add("visible");
+
+    const tick = () => {
+      const rem = Math.max(0, state.nextEndMs - Date.now());
+      const pct = Math.min(100, ((AUTO_NEXT_DELAY_MS - rem) / AUTO_NEXT_DELAY_MS) * 100);
+      $("next-status-text").textContent = `本片播畢 · ${(rem / 1000).toFixed(1)}s 後播下一支 (${state.vidIdx + 2}/${state.videos.length} ${nextLabel})`;
+      $("next-bar-fill").style.width = `${pct}%`;
+      if (rem <= 0) {
+        advanceToNextVideo();
+      }
+    };
+    tick();
+    state.nextTimer = setInterval(tick, 60);
+  }
+
+  function finishShadowStep() {
+    cancelShadowWait();
+    const segs = currentSegments();
+    if (state.loopSentence) {
+      jumpToSentence(state.sentIdx, true);
+    } else if (state.sentIdx + 1 < segs.length) {
+      jumpToSentence(state.sentIdx + 1, true);
+    } else if (state.autoNextVideo && state.vidIdx + 1 < state.videos.length) {
+      startNextVideoCountdown();
+    }
+  }
+
+  function startShadowWait(seg) {
+    cancelAllTimers();
     if (!state.player) return;
     state.player.pauseVideo();
     state.shadowWaiting = true;
+    state.lastShadowedIdx = state.sentIdx;
     playChime();
 
-    const segDur = Math.max(1.2, (seg.end - seg.start) / Math.max(0.5, state.rate));
-    const waitMs = Math.round(Math.min(14000, Math.max(2200, segDur * 1350)));
+    const { waitMs, waitSec, words } = computeShadowWait(seg);
     state.shadowTotalMs = waitMs;
     state.shadowEndMs = Date.now() + waitMs;
 
     $("shadow-banner").classList.add("visible");
-    $("shadow-status-text").textContent = `輪到你跟讀（第 ${state.sentIdx + 1} 句）...`;
+    $("shadow-status-text").textContent = `跟讀第 ${state.sentIdx + 1} 句（${words} 字 · 共 ${waitSec.toFixed(1)}s）`;
     const activeCard = document.querySelector(`.sent-card[data-idx="${state.sentIdx}"]`);
     if (activeCard) activeCard.classList.add("shadowing");
 
-    state.shadowTimer = setInterval(() => {
+    const tick = () => {
       const rem = Math.max(0, state.shadowEndMs - Date.now());
       const pct = Math.min(100, ((state.shadowTotalMs - rem) / state.shadowTotalMs) * 100);
       $("shadow-countdown").textContent = `${(rem / 1000).toFixed(1)}s`;
       $("shadow-bar-fill").style.width = `${pct}%`;
       if (rem <= 0) {
-        cancelShadowWait();
-        const segs = currentSegments();
-        if (state.loopSentence) {
-          jumpToSentence(state.sentIdx, true);
-        } else if (state.sentIdx + 1 < segs.length) {
-          jumpToSentence(state.sentIdx + 1, true);
-        }
+        finishShadowStep();
       }
-    }, 60);
+    };
+    tick();
+    state.shadowTimer = setInterval(tick, 60);
   }
 
   function currentVideo() {
@@ -476,10 +596,12 @@
   }
 
   function jumpToSentence(idx, autoPlay = true) {
-    cancelShadowWait();
+    cancelAllTimers();
     const segs = currentSegments();
     if (!segs.length) return;
     const clamped = Math.max(0, Math.min(segs.length - 1, idx));
+    state.lastShadowedIdx = -1;
+    state.seekLockUntilMs = Date.now() + 450;
     setActiveSentenceUI(clamped, true);
     if (state.player && typeof state.player.seekTo === "function") {
       state.player.seekTo(Math.max(0, segs[clamped].start - 0.06), true);
@@ -488,24 +610,71 @@
     }
   }
 
+  function applyListModeVideos(keepVideoId = null) {
+    const allVids = (state.dayData && state.dayData.videos) ? state.dayData.videos : [];
+    const top15Ids = (state.dayData && Array.isArray(state.dayData.top15_ids)) ? state.dayData.top15_ids : [];
+    const byId = new Map(allVids.map((v) => [v.video_id, v]));
+
+    if (state.listMode === "top15") {
+      if (top15Ids.length) {
+        state.videos = top15Ids.map((id) => byId.get(id)).filter(Boolean);
+      } else {
+        state.videos = allVids.slice(0, 15);
+      }
+    } else {
+      state.videos = allVids;
+    }
+
+    if (keepVideoId) {
+      const foundIdx = state.videos.findIndex((v) => v.video_id === keepVideoId);
+      state.vidIdx = foundIdx >= 0 ? foundIdx : 0;
+    } else {
+      const params = new URLSearchParams(location.search);
+      const reqV = Number(params.get("v") || "1") - 1;
+      state.vidIdx = (reqV >= 0 && reqV < state.videos.length) ? reqV : 0;
+    }
+
+    const pill = $("stat-pill");
+    if (state.listMode === "top15") {
+      pill.textContent = `精選 ${state.videos.length} 支 · 雙語連音`;
+      pill.classList.add("top15");
+    } else {
+      pill.textContent = `全部 ${state.videos.length} 支 · 雙語`;
+      pill.classList.remove("top15");
+    }
+
+    $("mode-top15").classList.toggle("active", state.listMode === "top15");
+    $("mode-all").classList.toggle("active", state.listMode === "all");
+    $("mode-all").textContent = `全部清單 (${allVids.length})`;
+    const t15Count = top15Ids.length || Math.min(15, allVids.length);
+    $("mode-top15").textContent = `精選 ${t15Count} 支（跟讀排序）`;
+  }
+
   function renderCurrentVideo(autoPlay = false) {
-    cancelShadowWait();
+    cancelAllTimers();
     const v = currentVideo();
     if (!v) return;
     state.sentIdx = 0;
+    state.lastShadowedIdx = -1;
+    state.seekLockUntilMs = Date.now() + 600;
 
     $("cur-channel").textContent = `${state.vidIdx + 1}/${state.videos.length} · ${v.channel_title}`;
     $("cur-title").textContent = v.title;
-    $("cur-reason").textContent = v.conv_reason ? `評分 ${v.conv_score}/10 — ${v.conv_reason}` : `評分 ${v.conv_score}/10`;
+    const displayScore = (state.listMode === "top15" && v.top15_score != null) ? v.top15_score : v.conv_score;
+    const displayReason = (state.listMode === "top15" && v.top15_reason) ? v.top15_reason : v.conv_reason;
+    $("cur-reason").textContent = displayReason ? `評分 ${displayScore}/10 — ${displayReason}` : `評分 ${displayScore}/10`;
 
     const badges = [];
-    if (v.is_top10) badges.push(`<span class="badge top">Top 10 雙語＋連音</span>`);
+    if (v.is_top15 || v.is_top10) {
+      const rk = v.top15_rank ? `Top 15 #${v.top15_rank}` : "精選雙語＋連音";
+      badges.push(`<span class="badge top">${rk}</span>`);
+    }
     const srcLabel = v.transcript_source === "youtube_manual" ? "人工字幕" : "Whisper";
     badges.push(`<span class="badge src">${srcLabel}</span>`);
     badges.push(`<span class="badge">${fmtTime(v.duration_sec)}</span>`);
     $("cur-badges").innerHTML = badges.join("");
 
-    // Key phrases (Top 10)
+    // Key phrases (Top 15)
     const phrases = Array.isArray(v.key_phrases) ? v.key_phrases : [];
     if (phrases.length) {
       $("phrases-box").style.display = "block";
@@ -561,6 +730,7 @@
               if (autoPlay) state.player.playVideo();
               startPolling();
             },
+            onStateChange: handlePlayerStateChange,
           },
         });
       } else {
@@ -577,15 +747,37 @@
 
     renderDrawer();
     const u = new URL(location.href);
+    u.searchParams.set("list", state.listMode);
     u.searchParams.set("v", String(state.vidIdx + 1));
     history.replaceState(null, "", u.toString());
+  }
+
+  function handlePlayerStateChange(ev) {
+    if (ev.data === YT.PlayerState.ENDED) {
+      if (state.shadowWaiting || state.nextWaiting) return;
+      const segs = currentSegments();
+      if (state.loopSentence && segs.length) {
+        jumpToSentence(state.sentIdx, true);
+        return;
+      }
+      if (state.autoShadow && segs.length && state.lastShadowedIdx !== segs.length - 1) {
+        state.sentIdx = segs.length - 1;
+        setActiveSentenceUI(state.sentIdx, true);
+        startShadowWait(segs[state.sentIdx]);
+        return;
+      }
+      if (state.autoNextVideo && state.vidIdx + 1 < state.videos.length) {
+        startNextVideoCountdown();
+      }
+    }
   }
 
   function startPolling() {
     if (state.pollHandle) clearInterval(state.pollHandle);
     state.pollHandle = setInterval(() => {
       if (!state.player || typeof state.player.getPlayerState !== "function") return;
-      if (state.shadowWaiting) return;
+      if (state.shadowWaiting || state.nextWaiting) return;
+      if (Date.now() < state.seekLockUntilMs) return;
       if (state.player.getPlayerState() !== YT.PlayerState.PLAYING) return;
 
       const t = state.player.getCurrentTime();
@@ -593,12 +785,13 @@
       if (!segs.length) return;
 
       const cur = segs[state.sentIdx];
-      if (cur && t >= cur.end - 0.05) {
-        if (state.autoShadow) {
+      if (cur && t >= cur.end - 0.06) {
+        if (state.autoShadow && state.lastShadowedIdx !== state.sentIdx) {
           startShadowWait(cur);
           return;
         }
         if (state.loopSentence) {
+          state.seekLockUntilMs = Date.now() + 350;
           state.player.seekTo(Math.max(0, cur.start - 0.06), true);
           return;
         }
@@ -607,26 +800,30 @@
       // Sync highlight to playback position
       const found = segs.findIndex((s) => t >= s.start - 0.08 && t < s.end + 0.05);
       if (found !== -1 && found !== state.sentIdx) {
+        state.lastShadowedIdx = -1;
         setActiveSentenceUI(found, true);
       }
     }, 80);
   }
 
   function renderDrawer() {
-    const items = state.videos
-      .map((v, i) => ({ v, i }))
-      .filter(({ v }) => state.drawerFilter === "all" || v.is_top10);
-    $("open-drawer-btn").textContent = `清單 (${state.videos.length})`;
-    $("drawer-list").innerHTML = items.map(({ v, i }) => `
-      <button class="vid-item ${i === state.vidIdx ? "current" : ""}" data-vidx="${i}">
-        <div class="vid-item-top">
-          <span>#${i + 1} · ${escapeHtml(v.channel_title)}</span>
-          <span>${v.is_top10 ? "Top 10 · 雙語" : "EN"} · ${v.conv_score}/10</span>
-        </div>
-        <div class="vid-item-title">${escapeHtml(v.title)}</div>
-        ${v.conv_reason ? `<div class="vid-item-sub">${escapeHtml(v.conv_reason)}</div>` : ""}
-      </button>
-    `).join("");
+    const modeTag = state.listMode === "top15" ? "精選" : "全部";
+    $("open-drawer-btn").textContent = `${modeTag} (${state.videos.length})`;
+    $("drawer-list").innerHTML = state.videos.map((v, i) => {
+      const sc = (state.listMode === "top15" && v.top15_score != null) ? v.top15_score : v.conv_score;
+      const rs = (state.listMode === "top15" && v.top15_reason) ? v.top15_reason : v.conv_reason;
+      const badgeTxt = (v.is_top15 || v.is_top10) ? "雙語＋連音" : "雙語";
+      return `
+        <button class="vid-item ${i === state.vidIdx ? "current" : ""}" data-vidx="${i}">
+          <div class="vid-item-top">
+            <span>#${i + 1} · ${escapeHtml(v.channel_title)}</span>
+            <span>${badgeTxt} · ${sc}/10</span>
+          </div>
+          <div class="vid-item-title">${escapeHtml(v.title)}</div>
+          ${rs ? `<div class="vid-item-sub">${escapeHtml(rs)}</div>` : ""}
+        </button>
+      `;
+    }).join("");
     $("drawer-list").querySelectorAll(".vid-item").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.vidIdx = Number(btn.dataset.vidx);
@@ -645,26 +842,21 @@
     $("drawer-backdrop").classList.remove("open");
   }
 
-  function escapeHtml(s) {
-    return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  }
-
   async function loadDay(dateStr) {
+    cancelAllTimers();
     const res = await fetch(`./data/${dateStr}.json?_=${Date.now()}`);
     if (!res.ok) throw new Error(`Failed to load data/${dateStr}.json`);
     state.dayData = await res.json();
-    state.videos = state.dayData.videos || [];
-    const params = new URLSearchParams(location.search);
-    const reqV = Number(params.get("v") || "1") - 1;
-    state.vidIdx = (reqV >= 0 && reqV < state.videos.length) ? reqV : 0;
-
-    const topCount = state.videos.filter((v) => v.is_top10).length;
-    $("stat-pill").textContent = `${state.videos.length} 支 · Top ${topCount} 雙語`;
+    applyListModeVideos(null);
     renderCurrentVideo(false);
   }
 
   async function init() {
     try {
+      const params = new URLSearchParams(location.search);
+      const reqList = params.get("list");
+      state.listMode = (reqList === "top15") ? "top15" : "all";
+
       const mRes = await fetch(`./data/manifest.json?_=${Date.now()}`);
       if (!mRes.ok) throw new Error("manifest.json not found");
       state.manifest = await mRes.json();
@@ -672,7 +864,6 @@
       const sel = $("date-select");
       sel.innerHTML = dates.map((d) => `<option value="${d.date}">${d.date} (${d.video_count}支)</option>`).join("");
 
-      const params = new URLSearchParams(location.search);
       const reqDate = params.get("date");
       const chosen = dates.some((d) => d.date === reqDate) ? reqDate : (dates[0] && dates[0].date);
       if (chosen) {
@@ -682,6 +873,7 @@
       sel.addEventListener("change", () => {
         const u = new URL(location.href);
         u.searchParams.set("date", sel.value);
+        u.searchParams.set("list", state.listMode);
         u.searchParams.delete("v");
         history.replaceState(null, "", u.toString());
         loadDay(sel.value);
@@ -695,6 +887,9 @@
   $("btn-prev-sent").addEventListener("click", () => jumpToSentence(state.sentIdx - 1, true));
   $("btn-replay-sent").addEventListener("click", () => jumpToSentence(state.sentIdx, true));
   $("btn-next-sent").addEventListener("click", () => jumpToSentence(state.sentIdx + 1, true));
+  $("btn-skip-shadow").addEventListener("click", () => finishShadowStep());
+  $("btn-go-next-now").addEventListener("click", () => advanceToNextVideo());
+  $("btn-cancel-next").addEventListener("click", () => cancelNextVideoCountdown());
   $("btn-prev-vid").addEventListener("click", () => {
     if (state.vidIdx > 0) { state.vidIdx--; renderCurrentVideo(true); }
   });
@@ -703,6 +898,7 @@
   });
   $("btn-shadow-mode").addEventListener("click", (e) => {
     state.autoShadow = !state.autoShadow;
+    state.lastShadowedIdx = -1;
     if (!state.autoShadow) cancelShadowWait();
     e.currentTarget.classList.toggle("shadow-on", state.autoShadow);
     e.currentTarget.textContent = state.autoShadow ? "自動跟讀：開" : "自動跟讀：關";
@@ -711,6 +907,12 @@
     state.loopSentence = !state.loopSentence;
     e.currentTarget.classList.toggle("loop-on", state.loopSentence);
     e.currentTarget.textContent = state.loopSentence ? "單句循環：開" : "單句循環：關";
+  });
+  $("btn-autonext-mode").addEventListener("click", (e) => {
+    state.autoNextVideo = !state.autoNextVideo;
+    if (!state.autoNextVideo) cancelNextVideoCountdown();
+    e.currentTarget.classList.toggle("shadow-on", state.autoNextVideo);
+    e.currentTarget.textContent = state.autoNextVideo ? "開" : "關";
   });
   $("speed-group").querySelectorAll(".speed-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -733,18 +935,15 @@
   $("open-drawer-btn").addEventListener("click", openDrawer);
   $("close-drawer-btn").addEventListener("click", closeDrawer);
   $("drawer-backdrop").addEventListener("click", closeDrawer);
-  $("filter-all").addEventListener("click", () => {
-    state.drawerFilter = "all";
-    $("filter-all").classList.add("active");
-    $("filter-top10").classList.remove("active");
-    renderDrawer();
-  });
-  $("filter-top10").addEventListener("click", () => {
-    state.drawerFilter = "top10";
-    $("filter-top10").classList.add("active");
-    $("filter-all").classList.remove("active");
-    renderDrawer();
-  });
+
+  function switchListMode(newMode) {
+    if (state.listMode === newMode) return;
+    state.listMode = newMode;
+    applyListModeVideos(null);
+    renderCurrentVideo(false);
+  }
+  $("mode-top15").addEventListener("click", () => switchListMode("top15"));
+  $("mode-all").addEventListener("click", () => switchListMode("all"));
 
   // YouTube IFrame API hook
   window.onYouTubeIframeAPIReady = () => {
