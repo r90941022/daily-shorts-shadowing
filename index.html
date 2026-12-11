@@ -155,11 +155,24 @@
     background: var(--accent); border-color: var(--accent); color: #fff;
   }
 
-  /* Key Phrases (Top 15) */
-  .phrases-box {
-    margin: 0 14px 14px; padding: 10px 12px;
+  /* Vocabulary & Key Phrases Cards */
+  .vocab-box, .phrases-box {
+    margin: 0 14px 12px; padding: 10px 12px;
     background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius);
   }
+  .vocab-title {
+    font-size: 12.5px; font-weight: 700; color: var(--green); margin-bottom: 7px;
+  }
+  .vocab-item { font-size: 12.5px; line-height: 1.45; margin-bottom: 7px; }
+  .vocab-item:last-child { margin-bottom: 0; }
+  .vocab-word { font-weight: 700; color: var(--text); }
+  .vocab-pos {
+    display: inline-block; font-size: 10.5px; font-weight: 600;
+    padding: 0 5px; margin: 0 4px; border-radius: 5px;
+    background: var(--green-soft); color: #8af5b7;
+  }
+  .vocab-zh { color: #d5dfef; font-weight: 500; }
+  .vocab-note { display: block; font-size: 11.5px; color: var(--muted); margin-top: 2px; }
   .phrases-title {
     font-size: 12px; font-weight: 700; color: var(--amber); margin-bottom: 6px;
   }
@@ -168,6 +181,7 @@
   .phrase-en { font-weight: 700; color: var(--text); }
   .phrase-zh { color: var(--muted); }
   .phrase-use { display: block; font-size: 11.5px; color: #9eb3d6; margin-top: 1px; }
+  .mobile-vocab-card { display: none; }
 
   /* Right Pane: Subtitle Mode Bar + Sentence List */
   .sub-toolbar {
@@ -205,20 +219,24 @@
   .sent-zh {
     font-size: 13.5px; line-height: 1.45; color: #aeb9cc; margin-top: 5px;
   }
-  .sent-tip {
+  .sent-vocab {
     margin-top: 6px; padding: 5px 9px; border-radius: 8px;
-    background: var(--amber-soft); color: #ffd98a;
-    font-size: 12px; line-height: 1.4;
+    background: var(--green-soft); color: #b5f5cf;
+    font-size: 12px; line-height: 1.45;
   }
-  .mode-hide .sent-en, .mode-hide .sent-zh, .mode-hide .sent-tip {
+  .sent-tip {
+    margin-top: 5px; font-size: 11.5px; line-height: 1.4; color: var(--muted);
+  }
+  .mode-hide .sent-en, .mode-hide .sent-zh, .mode-hide .sent-vocab, .mode-hide .sent-tip {
     filter: blur(7px); user-select: none; opacity: 0.45;
   }
   .mode-hide .sent-card.peek .sent-en,
   .mode-hide .sent-card.peek .sent-zh,
+  .mode-hide .sent-card.peek .sent-vocab,
   .mode-hide .sent-card.peek .sent-tip {
     filter: none; opacity: 1;
   }
-  .mode-en .sent-zh, .mode-en .sent-tip { display: none; }
+  .mode-en .sent-zh, .mode-en .sent-vocab, .mode-en .sent-tip { display: none; }
 
   /* Drawer: Settings (hidden Speed + Auto-Next + List switcher) + Video List */
   .drawer-backdrop {
@@ -285,7 +303,8 @@
     .meta-card { padding: 7px 10px; }
     .meta-title { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .meta-reason { display: none; }
-    .phrases-box { display: none !important; }
+    .vocab-box, .phrases-box { display: none !important; }
+    .mobile-vocab-card { display: block; margin-top: 6px; }
     .controls-block { padding: 7px 10px; gap: 6px; }
     .ctrl-btn { padding: 8px 5px; font-size: 12px; min-width: 60px; }
     .sent-en { font-size: 15px; }
@@ -355,8 +374,13 @@
         </div>
       </div>
 
+      <div class="vocab-box" id="vocab-box" style="display:none;">
+        <div class="vocab-title">本片生字說明</div>
+        <div id="vocab-list"></div>
+      </div>
+
       <div class="phrases-box" id="phrases-box" style="display:none;">
-        <div class="phrases-title">本片必學口說句型</div>
+        <div class="phrases-title">本片必學句型</div>
         <div id="phrases-list"></div>
       </div>
     </section>
@@ -586,7 +610,7 @@
 
   function setActiveSentenceUI(idx, shouldScroll = true) {
     state.sentIdx = idx;
-    const cards = document.querySelectorAll(".sent-card");
+    const cards = document.querySelectorAll(".sent-card[data-idx]");
     cards.forEach((el, i) => {
       el.classList.toggle("active", i === idx);
     });
@@ -636,10 +660,10 @@
 
     const pill = $("stat-pill");
     if (state.listMode === "top15") {
-      pill.textContent = `精選 ${state.videos.length} 支 · 雙語連音`;
+      pill.textContent = `精選 ${state.videos.length} 支 · 雙語生字`;
       pill.classList.add("top15");
     } else {
-      pill.textContent = `全部 ${state.videos.length} 支 · 雙語`;
+      pill.textContent = `全部 ${state.videos.length} 支 · 雙語生字`;
       pill.classList.remove("top15");
     }
 
@@ -674,17 +698,34 @@
     badges.push(`<span class="badge">${fmtTime(v.duration_sec)}</span>`);
     $("cur-badges").innerHTML = badges.join("");
 
-    // Key phrases (Top 15)
+    // Vocabulary (all 50 videos in v2) & Key phrases (Top 15)
+    const vocabItems = Array.isArray(v.vocabulary) ? v.vocabulary : [];
+    const vocabHtml = vocabItems.map((w) => `
+      <div class="vocab-item">
+        <span class="vocab-word">${escapeHtml(w.word || "")}</span>
+        ${w.pos ? `<span class="vocab-pos">${escapeHtml(w.pos)}</span>` : ""}
+        <span class="vocab-zh">${escapeHtml(w.zh || "")}</span>
+        ${w.note ? `<span class="vocab-note">${escapeHtml(w.note)}</span>` : ""}
+      </div>
+    `).join("");
+    if (vocabItems.length) {
+      $("vocab-box").style.display = "block";
+      $("vocab-list").innerHTML = vocabHtml;
+    } else {
+      $("vocab-box").style.display = "none";
+    }
+
     const phrases = Array.isArray(v.key_phrases) ? v.key_phrases : [];
+    const phrasesHtml = phrases.map((p) => `
+      <div class="phrase-item">
+        <span class="phrase-en">${escapeHtml(p.phrase || "")}</span>
+        <span class="phrase-zh"> — ${escapeHtml(p.zh || "")}</span>
+        ${p.usage ? `<span class="phrase-use">${escapeHtml(p.usage)}</span>` : ""}
+      </div>
+    `).join("");
     if (phrases.length) {
       $("phrases-box").style.display = "block";
-      $("phrases-list").innerHTML = phrases.map((p) => `
-        <div class="phrase-item">
-          <span class="phrase-en">${escapeHtml(p.phrase || "")}</span>
-          <span class="phrase-zh"> — ${escapeHtml(p.zh || "")}</span>
-          ${p.usage ? `<span class="phrase-use">${escapeHtml(p.usage)}</span>` : ""}
-        </div>
-      `).join("");
+      $("phrases-list").innerHTML = phrasesHtml;
     } else {
       $("phrases-box").style.display = "none";
     }
@@ -696,7 +737,7 @@
     if (!segs.length) {
       listEl.innerHTML = `<div class="sent-card"><div class="sent-en">此影片暫無可用字幕</div></div>`;
     } else {
-      listEl.innerHTML = segs.map((s, i) => `
+      let cardsHtml = segs.map((s, i) => `
         <div class="sent-card ${i === 0 ? "active" : ""}" data-idx="${i}">
           <div class="sent-head">
             <span>#${i + 1} · ${fmtTime(s.start)} – ${fmtTime(s.end)}</span>
@@ -704,10 +745,19 @@
           </div>
           <div class="sent-en">${escapeHtml(s.en || "")}</div>
           ${s.zh ? `<div class="sent-zh">${escapeHtml(s.zh)}</div>` : ""}
-          ${s.tip ? `<div class="sent-tip">口說重點：${escapeHtml(s.tip)}</div>` : ""}
+          ${s.vocab ? `<div class="sent-vocab">生字：${escapeHtml(s.vocab)}</div>` : (s.tip ? `<div class="sent-tip">備註：${escapeHtml(s.tip)}</div>` : "")}
         </div>
       `).join("");
-      listEl.querySelectorAll(".sent-card").forEach((card) => {
+      if (vocabItems.length || phrases.length) {
+        cardsHtml += `
+          <div class="sent-card mobile-vocab-card">
+            ${vocabItems.length ? `<div class="vocab-title">本片生字說明</div>${vocabHtml}` : ""}
+            ${phrases.length ? `<div class="phrases-title" style="margin-top:${vocabItems.length ? 10 : 0}px;">本片必學句型</div>${phrasesHtml}` : ""}
+          </div>
+        `;
+      }
+      listEl.innerHTML = cardsHtml;
+      listEl.querySelectorAll(".sent-card[data-idx]").forEach((card) => {
         card.addEventListener("click", () => {
           const i = Number(card.dataset.idx);
           if (state.subMode === "hide" && i === state.sentIdx) {
@@ -812,7 +862,7 @@
     $("drawer-list").innerHTML = state.videos.map((v, i) => {
       const sc = (state.listMode === "top15" && v.top15_score != null) ? v.top15_score : v.conv_score;
       const rs = (state.listMode === "top15" && v.top15_reason) ? v.top15_reason : v.conv_reason;
-      const badgeTxt = (v.is_top15 || v.is_top10) ? "雙語＋連音" : "雙語";
+      const badgeTxt = (v.is_top15 || v.is_top10) ? "精選雙語生字" : "雙語生字";
       return `
         <button class="vid-item ${i === state.vidIdx ? "current" : ""}" data-vidx="${i}">
           <div class="vid-item-top">
