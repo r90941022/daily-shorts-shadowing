@@ -20,6 +20,8 @@
     --amber-soft: rgba(245, 185, 66, 0.15);
     --purple: #a78bfa;
     --purple-soft: rgba(167, 139, 250, 0.16);
+    --red: #f25f66;
+    --red-soft: rgba(242, 95, 102, 0.17);
     --radius: 12px;
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -29,15 +31,98 @@
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
     height: 100%; overflow: hidden;
   }
-  button, select {
+  button, select, input {
     font: inherit; color: inherit; background: var(--surface-2);
     border: 1px solid var(--border); border-radius: 10px;
-    cursor: pointer; transition: background 0.15s, border-color 0.15s, transform 0.08s;
+    transition: background 0.15s, border-color 0.15s, transform 0.08s;
   }
+  button, select { cursor: pointer; }
   button:active { transform: scale(0.97); }
   button.active { background: var(--accent-soft); border-color: var(--accent); color: #9fc2ff; }
   button.shadow-on { background: var(--green-soft); border-color: var(--green); color: #7ef0ae; }
   button.loop-on { background: var(--purple-soft); border-color: var(--purple); color: #d4c4ff; }
+  button.rec-on {
+    background: var(--red-soft); border-color: var(--red); color: #ffb3b7;
+  }
+  @keyframes rec-pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.35; transform: scale(0.84); }
+  }
+  .rec-dot {
+    display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+    background: var(--red); margin-right: 6px; vertical-align: middle;
+  }
+  button.rec-on .rec-dot { animation: rec-pulse 1.05s ease-in-out infinite; }
+  .rec-gear-btn {
+    flex: 0 0 auto; min-width: 0; padding: 10px 11px;
+    font-size: 12px; font-weight: 600; color: var(--muted); white-space: nowrap;
+  }
+  .rec-gear-btn.configured { color: #7ef0ae; border-color: rgba(56, 201, 118, 0.35); }
+  .rec-meter-wrap {
+    display: none; width: 100%; height: 4px; border-radius: 999px;
+    background: rgba(255,255,255,0.08); overflow: hidden; margin-top: -2px;
+  }
+  .rec-meter-wrap.visible { display: block; }
+  .rec-meter-fill {
+    height: 100%; width: 4%; border-radius: 999px;
+    background: linear-gradient(90deg, var(--green), var(--amber), var(--red));
+    transition: width 0.06s linear;
+  }
+  .rec-tray {
+    display: none; padding: 8px 10px; border-radius: 10px;
+    background: var(--surface-2); border: 1px solid var(--border);
+    font-size: 12px; line-height: 1.4;
+  }
+  .rec-tray.visible { display: block; }
+  .rec-tray.ok { border-color: rgba(56, 201, 118, 0.45); background: rgba(56, 201, 118, 0.09); }
+  .rec-tray.err { border-color: rgba(242, 95, 102, 0.45); background: rgba(242, 95, 102, 0.09); }
+  .rec-tray-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 6px;
+  }
+  .rec-tray-msg { font-weight: 600; color: var(--text); word-break: break-word; }
+  .rec-tray.ok .rec-tray-msg { color: #8af5b7; }
+  .rec-tray.err .rec-tray-msg { color: #ffb3b7; }
+  .rec-tray-actions {
+    display: flex; align-items: center; gap: 5px; flex-wrap: wrap; margin-top: 6px;
+  }
+  .rec-tray audio {
+    width: 100%; height: 32px; margin-top: 6px; display: none;
+  }
+  .rec-tray audio.visible { display: block; }
+  .drive-config-panel {
+    display: none; flex-direction: column; gap: 7px;
+    padding: 9px 10px; border-radius: 10px;
+    background: var(--bg); border: 1px solid var(--border);
+  }
+  .drive-config-panel.open { display: flex; }
+  .drive-input {
+    width: 100%; padding: 7px 9px; font-size: 12px; border-radius: 8px;
+    background: var(--surface); border: 1px solid var(--border); color: var(--text);
+  }
+  .drive-input:focus { outline: none; border-color: var(--accent); }
+  .drive-help { font-size: 11px; color: var(--muted); line-height: 1.45; }
+  .drive-status-msg { font-size: 11.5px; font-weight: 600; line-height: 1.4; }
+  .drive-status-msg.ok { color: #7ef0ae; }
+  .drive-status-msg.err { color: #ffb3b7; }
+  .rec-history-panel {
+    display: none; flex-direction: column; gap: 6px; max-height: 210px; overflow-y: auto;
+    padding-top: 4px;
+  }
+  .rec-history-panel.open { display: flex; }
+  .rec-hist-item {
+    padding: 7px 9px; border-radius: 8px;
+    background: var(--bg); border: 1px solid var(--border);
+    font-size: 11.5px; display: flex; flex-direction: column; gap: 5px;
+  }
+  .rec-hist-top {
+    display: flex; justify-content: space-between; align-items: center; gap: 6px;
+  }
+  .rec-hist-name { font-weight: 600; color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .rec-hist-badge { font-size: 10.5px; font-weight: 600; white-space: nowrap; }
+  .rec-hist-badge.ok { color: #7ef0ae; }
+  .rec-hist-badge.err { color: #ffb3b7; }
+  .rec-hist-badge.busy { color: #9fc2ff; }
+  .rec-hist-item audio { width: 100%; height: 28px; }
 
   /* Top App Bar */
   .topbar {
@@ -259,6 +344,7 @@
     padding: 10px 16px; border-bottom: 1px solid var(--border);
     display: flex; flex-direction: column; gap: 9px;
     background: rgba(255,255,255,0.02);
+    max-height: 62vh; overflow-y: auto; flex-shrink: 0;
   }
   .setting-row {
     display: flex; align-items: center; justify-content: space-between; gap: 8px;
@@ -307,6 +393,8 @@
     .mobile-vocab-card { display: block; margin-top: 6px; }
     .controls-block { padding: 7px 10px; gap: 6px; }
     .ctrl-btn { padding: 8px 5px; font-size: 12px; min-width: 60px; }
+    .rec-gear-btn { padding: 8px 9px; font-size: 11.5px; }
+    .rec-tray { padding: 6px 8px; font-size: 11.5px; }
     .sent-en { font-size: 15px; }
   }
 </style>
@@ -372,6 +460,21 @@
           <button class="ctrl-btn" id="btn-prev-vid">← 上一支片</button>
           <button class="ctrl-btn" id="btn-next-vid">下一支片 →</button>
         </div>
+        <div class="ctrl-row">
+          <button class="ctrl-btn" id="btn-record"><span class="rec-dot"></span><span id="btn-record-label">開始錄音</span></button>
+          <button class="rec-gear-btn" id="btn-open-drive-cfg" title="Google Drive 錄音自動同步設定">Drive 設定</button>
+        </div>
+        <div class="rec-meter-wrap" id="rec-meter-wrap">
+          <div class="rec-meter-fill" id="rec-meter-fill"></div>
+        </div>
+        <div class="rec-tray" id="rec-tray">
+          <div class="rec-tray-head">
+            <span class="rec-tray-msg" id="rec-tray-msg"></span>
+            <button class="mini-btn" id="btn-close-tray" style="padding:2px 7px;">×</button>
+          </div>
+          <div class="rec-tray-actions" id="rec-tray-actions"></div>
+          <audio id="rec-tray-audio" controls preload="metadata"></audio>
+        </div>
       </div>
 
       <div class="vocab-box" id="vocab-box" style="display:none;">
@@ -419,6 +522,32 @@
         <span class="setting-label">播完自動下一支（間隔 3 秒）</span>
         <button class="seg-tab shadow-on" id="btn-autonext-mode" style="padding:5px 12px;">開</button>
       </div>
+      <div class="setting-row">
+        <span class="setting-label">自動跟讀時僅錄留白（免耳機）</span>
+        <button class="seg-tab shadow-on" id="btn-rec-pause-only" style="padding:5px 12px;">開</button>
+      </div>
+      <div class="setting-row">
+        <span class="setting-label">Google Drive 錄音同步</span>
+        <button class="seg-tab" id="btn-toggle-drive-panel" style="padding:5px 10px;">尚未設定 ▾</button>
+      </div>
+      <div class="drive-config-panel" id="drive-config-panel">
+        <div class="drive-help">
+          存檔路徑：<code>My Drive/English-Recordings/YYYY-MM-DD/</code>（16kHz 單聲道 WAV + 同名英文逐字稿 TXT）。設定僅存於本機瀏覽器。
+        </div>
+        <input class="drive-input" id="input-drive-url" type="url" placeholder="Apps Script 網址 (https://script.google.com/macros/s/.../exec)" autocomplete="off">
+        <input class="drive-input" id="input-drive-token" type="password" placeholder="存取金鑰 (UPLOAD_TOKEN)" autocomplete="off">
+        <div class="ctrl-row" style="gap:6px;">
+          <button class="mini-btn active" id="btn-save-drive" style="flex:1;padding:6px 8px;">儲存並測試</button>
+          <button class="mini-btn" id="btn-copy-pair-link" style="padding:6px 8px;">複製手機配對連結</button>
+          <button class="mini-btn" id="btn-clear-drive" style="padding:6px 8px;">清除</button>
+        </div>
+        <div class="drive-status-msg" id="drive-status-msg"></div>
+      </div>
+      <div class="setting-row" id="rec-history-row" style="display:none;">
+        <span class="setting-label" id="rec-history-label">本次錄音紀錄 (0)</span>
+        <button class="seg-tab" id="btn-toggle-rec-history" style="padding:5px 10px;">展開 ▾</button>
+      </div>
+      <div class="rec-history-panel" id="rec-history-panel"></div>
     </div>
 
     <div class="drawer-filters">
@@ -433,6 +562,13 @@
   const AUTO_NEXT_DELAY_MS = 3000;
   const MIN_SHADOW_WAIT_SEC = 5.0;
   const MAX_SHADOW_WAIT_SEC = 20.0;
+  const WAV_SAMPLE_RATE = 16000;
+  const CLIP_GAP_SEC = 0.4;
+  const CHIME_REC_DELAY_MS = 230;
+  const MAX_CONT_REC_SEC = 600;
+  const LS_DRIVE_URL = "ss_drive_url";
+  const LS_DRIVE_TOKEN = "ss_drive_token";
+  const LS_PAUSE_ONLY = "ss_rec_pause_only";
 
   const state = {
     manifest: null,
@@ -459,6 +595,31 @@
     ytReady: false,
     pollHandle: null,
     audioCtx: null,
+    // Voice recording & Google Drive sync
+    driveUrl: "",
+    driveToken: "",
+    recPauseOnlyPref: true,
+    recStarting: false,
+    recArmed: false,
+    recMode: "continuous",    // "continuous" | "auto-pause"
+    recStream: null,
+    recAudioCtx: null,
+    recAnalyser: null,
+    recMeterRaf: null,
+    recUiTimer: null,
+    recActiveMR: null,
+    recActiveMeta: null,
+    recActiveChunks: [],
+    recActiveStartMs: 0,
+    recPendingStopPromise: null,
+    recChimeDelayTimer: null,
+    recClips: [],
+    recAccumulatedSec: 0,
+    recPracticedSet: new Set(),
+    recVideoSnap: null,
+    recordings: [],
+    latestRecId: null,
+    recSeq: 0,
   };
 
   const $ = (id) => document.getElementById(id);
@@ -472,6 +633,893 @@
 
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+
+  function getTaipeiParts(d = new Date()) {
+    const fmt = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "Asia/Taipei",
+      year: "numeric", month: "2-digit", day: "2-digit",
+      hour: "2-digit", minute: "2-digit", second: "2-digit",
+      hour12: false,
+    });
+    const map = {};
+    fmt.formatToParts(d).forEach((p) => { map[p.type] = p.value; });
+    const hh = map.hour === "24" ? "00" : map.hour;
+    return {
+      dateFolder: `${map.year}-${map.month}-${map.day}`,
+      timeCompact: `${hh}${map.minute}${map.second}`,
+      display: `${map.year}-${map.month}-${map.day} ${hh}:${map.minute}:${map.second} (Asia/Taipei)`,
+    };
+  }
+
+  function asciiSlug(str, fallback) {
+    const clean = String(str || "")
+      .normalize("NFKD")
+      .replace(/[^\x00-\x7F]/g, "")
+      .replace(/[^A-Za-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "")
+      .slice(0, 36);
+    return clean || fallback;
+  }
+
+  function isDriveConfigured() {
+    return Boolean(state.driveUrl && state.driveToken);
+  }
+
+  function isPauseOnlyActive() {
+    return state.recArmed && state.autoShadow && state.recPauseOnlyPref;
+  }
+
+  function loadDriveSettings() {
+    try {
+      state.driveUrl = (localStorage.getItem(LS_DRIVE_URL) || "").trim();
+      state.driveToken = (localStorage.getItem(LS_DRIVE_TOKEN) || "").trim();
+      const po = localStorage.getItem(LS_PAUSE_ONLY);
+      state.recPauseOnlyPref = po === null ? true : po === "1";
+    } catch {}
+    $("input-drive-url").value = state.driveUrl;
+    $("input-drive-token").value = state.driveToken;
+    updateDriveConfigUI();
+    updatePauseOnlyUI();
+    updateRecordButtonUI();
+  }
+
+  function saveDriveSettings(url, token) {
+    state.driveUrl = String(url || "").trim();
+    state.driveToken = String(token || "").trim();
+    try {
+      if (state.driveUrl) localStorage.setItem(LS_DRIVE_URL, state.driveUrl);
+      else localStorage.removeItem(LS_DRIVE_URL);
+      if (state.driveToken) localStorage.setItem(LS_DRIVE_TOKEN, state.driveToken);
+      else localStorage.removeItem(LS_DRIVE_TOKEN);
+    } catch {}
+    $("input-drive-url").value = state.driveUrl;
+    $("input-drive-token").value = state.driveToken;
+    updateDriveConfigUI();
+    updateRecordButtonUI();
+  }
+
+  function updatePauseOnlyUI() {
+    const btn = $("btn-rec-pause-only");
+    btn.classList.toggle("shadow-on", state.recPauseOnlyPref);
+    btn.textContent = state.recPauseOnlyPref ? "開" : "關";
+  }
+
+  function updateDriveConfigUI() {
+    const ok = isDriveConfigured();
+    const toggleBtn = $("btn-toggle-drive-panel");
+    const gearBtn = $("btn-open-drive-cfg");
+    const panelOpen = $("drive-config-panel").classList.contains("open");
+    toggleBtn.classList.toggle("shadow-on", ok);
+    toggleBtn.textContent = (ok ? "已設定 ✓" : "尚未設定") + (panelOpen ? " ▴" : " ▾");
+    gearBtn.classList.toggle("configured", ok);
+    gearBtn.textContent = ok ? "Drive ✓" : "Drive 設定";
+  }
+
+  function setDriveStatusMsg(text, kind = "") {
+    const el = $("drive-status-msg");
+    el.textContent = text;
+    el.className = "drive-status-msg" + (kind ? ` ${kind}` : "");
+  }
+
+  function translateDriveError(errCode) {
+    const code = String(errCode || "");
+    if (code === "token_not_configured") return "Apps Script 尚未修改預設金鑰 (UPLOAD_TOKEN)";
+    if (code === "unauthorized") return "存取金鑰不符，請確認 Apps Script 與此處金鑰一致";
+    if (code === "missing_wav_b64") return "音檔資料為空";
+    return code || "未知錯誤";
+  }
+
+  async function testDriveConnection(showToastOnOk = false) {
+    if (!isDriveConfigured()) {
+      setDriveStatusMsg("請先填入 Apps Script 網址與存取金鑰", "err");
+      return false;
+    }
+    setDriveStatusMsg("連線測試中...", "");
+    try {
+      const pingUrl = `${state.driveUrl}${state.driveUrl.includes("?") ? "&" : "?"}action=ping&token=${encodeURIComponent(state.driveToken)}`;
+      const res = await fetch(pingUrl, { method: "GET", redirect: "follow" });
+      const data = await res.json();
+      if (data && data.ok) {
+        setDriveStatusMsg(`✓ 連線成功！目標：My Drive/${data.root_folder}/YYYY-MM-DD/`, "ok");
+        if (showToastOnOk) {
+          showSimpleTray(`✓ Google Drive 已連線（My Drive/${data.root_folder}/YYYY-MM-DD/）`, "ok");
+        }
+        return true;
+      }
+      setDriveStatusMsg(`連線失敗：${translateDriveError(data && data.error)}`, "err");
+      return false;
+    } catch (e) {
+      setDriveStatusMsg(`連線失敗：${e.message || e}`, "err");
+      return false;
+    }
+  }
+
+  function consumeHashDrivePairing() {
+    const rawHash = (location.hash || "").replace(/^#/, "");
+    if (!rawHash) return false;
+    let url = "";
+    let token = "";
+    try {
+      const hp = new URLSearchParams(rawHash);
+      const b64 = hp.get("drive_setup");
+      if (b64) {
+        const norm = b64.replace(/-/g, "+").replace(/_/g, "/");
+        const padded = norm + "=".repeat((4 - (norm.length % 4)) % 4);
+        const parsed = JSON.parse(decodeURIComponent(escape(atob(padded))));
+        url = (parsed.url || "").trim();
+        token = (parsed.token || "").trim();
+      } else if (hp.get("drive_url") && hp.get("drive_token")) {
+        url = hp.get("drive_url").trim();
+        token = hp.get("drive_token").trim();
+      }
+    } catch {}
+    if (!url || !token || !/^https:\/\//i.test(url)) return false;
+    saveDriveSettings(url, token);
+    history.replaceState(null, "", location.pathname + location.search);
+    testDriveConnection(true);
+    return true;
+  }
+
+  function buildPairingUrl() {
+    const url = ($("input-drive-url").value || state.driveUrl).trim();
+    const token = ($("input-drive-token").value || state.driveToken).trim();
+    if (!url || !token) return "";
+    const json = JSON.stringify({ url, token });
+    const b64 = btoa(unescape(encodeURIComponent(json))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+    return `${location.origin}${location.pathname}#drive_setup=${b64}`;
+  }
+
+  function pickRecorderMimeType() {
+    if (typeof MediaRecorder === "undefined") return "";
+    const candidates = [
+      "audio/webm;codecs=opus",
+      "audio/webm",
+      "audio/mp4;codecs=mp4a.40.2",
+      "audio/mp4",
+      "audio/ogg;codecs=opus",
+    ];
+    for (const m of candidates) {
+      try {
+        if (MediaRecorder.isTypeSupported(m)) return m;
+      } catch {}
+    }
+    return "";
+  }
+
+  function snapshotCurrentVideo() {
+    const v = currentVideo();
+    if (!v) return null;
+    return {
+      video_id: v.video_id,
+      channel_title: v.channel_title || "Channel",
+      title: v.title || "",
+      vidIdx: state.vidIdx,
+      listMode: state.listMode,
+      editionDate: (state.dayData && state.dayData.date) || "",
+      segments: Array.isArray(v.segments) ? v.segments.map((s) => ({ start: s.start, end: s.end, en: s.en || "" })) : [],
+    };
+  }
+
+  function startMicMeter() {
+    stopMicMeter();
+    if (!state.recStream) return;
+    try {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return;
+      state.recAudioCtx = new Ctx();
+      if (state.recAudioCtx.state === "suspended") state.recAudioCtx.resume();
+      const src = state.recAudioCtx.createMediaStreamSource(state.recStream);
+      const analyser = state.recAudioCtx.createAnalyser();
+      analyser.fftSize = 256;
+      src.connect(analyser);
+      state.recAnalyser = analyser;
+      const data = new Uint8Array(analyser.fftSize);
+      $("rec-meter-wrap").classList.add("visible");
+      const loop = () => {
+        if (!state.recArmed || !state.recAnalyser) return;
+        const capturing = Boolean(state.recActiveMR && state.recActiveMR.state === "recording");
+        if (capturing) {
+          analyser.getByteTimeDomainData(data);
+          let sum = 0;
+          for (let i = 0; i < data.length; i++) {
+            const norm = (data[i] - 128) / 128;
+            sum += norm * norm;
+          }
+          const rms = Math.sqrt(sum / data.length);
+          const pct = Math.min(100, Math.max(4, Math.round(rms * 360)));
+          $("rec-meter-fill").style.width = `${pct}%`;
+        } else {
+          $("rec-meter-fill").style.width = "3%";
+        }
+        state.recMeterRaf = requestAnimationFrame(loop);
+      };
+      state.recMeterRaf = requestAnimationFrame(loop);
+    } catch {}
+  }
+
+  function stopMicMeter() {
+    if (state.recMeterRaf) {
+      cancelAnimationFrame(state.recMeterRaf);
+      state.recMeterRaf = null;
+    }
+    state.recAnalyser = null;
+    if (state.recAudioCtx) {
+      try { state.recAudioCtx.close(); } catch {}
+      state.recAudioCtx = null;
+    }
+    $("rec-meter-wrap").classList.remove("visible");
+    $("rec-meter-fill").style.width = "0%";
+  }
+
+  function updateRecordButtonUI() {
+    const btn = $("btn-record");
+    const lbl = $("btn-record-label");
+    if (!state.recArmed) {
+      btn.classList.remove("rec-on");
+      const hint = (state.autoShadow && state.recPauseOnlyPref) ? "開始錄音（留白自動收音）" : "開始錄音";
+      lbl.textContent = hint;
+      return;
+    }
+    btn.classList.add("rec-on");
+    const activeSec = (state.recActiveMR && state.recActiveMR.state === "recording" && state.recActiveStartMs)
+      ? (Date.now() - state.recActiveStartMs) / 1000
+      : 0;
+    const totalSec = state.recAccumulatedSec + activeSec;
+    if (state.recMode === "auto-pause") {
+      if (state.recActiveMR && state.recActiveMR.state === "recording") {
+        const sNo = (state.recActiveMeta && state.recActiveMeta.sentIdx != null) ? state.recActiveMeta.sentIdx + 1 : state.sentIdx + 1;
+        lbl.textContent = `停止並存檔 · 收音中 第${sNo}句 (${fmtTime(totalSec)})`;
+      } else {
+        lbl.textContent = `停止並存檔 · 待命中 (已錄 ${state.recClips.length} 句)`;
+      }
+    } else {
+      lbl.textContent = `停止並存檔 · 連錄中 ${fmtTime(totalSec)}`;
+    }
+  }
+
+  async function waitForPendingClipStop() {
+    if (state.recPendingStopPromise) {
+      try { await state.recPendingStopPromise; } catch {}
+    }
+  }
+
+  function clearChimeDelayTimer() {
+    if (state.recChimeDelayTimer) {
+      clearTimeout(state.recChimeDelayTimer);
+      state.recChimeDelayTimer = null;
+    }
+  }
+
+  async function startClipCapture(meta = {}) {
+    await waitForPendingClipStop();
+    if (!state.recArmed || !state.recStream || state.recActiveMR) return;
+    const mime = pickRecorderMimeType();
+    const opts = mime ? { mimeType: mime } : undefined;
+    let mr;
+    try {
+      mr = opts ? new MediaRecorder(state.recStream, opts) : new MediaRecorder(state.recStream);
+    } catch {
+      mr = new MediaRecorder(state.recStream);
+    }
+    state.recActiveMR = mr;
+    state.recActiveMeta = meta;
+    state.recActiveChunks = [];
+    state.recActiveStartMs = Date.now();
+    mr.ondataavailable = (ev) => {
+      if (ev.data && ev.data.size > 0) {
+        state.recActiveChunks.push(ev.data);
+      }
+    };
+    mr.start(300);
+    updateRecordButtonUI();
+  }
+
+  function stopClipCapture() {
+    clearChimeDelayTimer();
+    if (state.recPendingStopPromise) return state.recPendingStopPromise;
+    const mr = state.recActiveMR;
+    if (!mr) return Promise.resolve(null);
+
+    const chunks = state.recActiveChunks;
+    const meta = state.recActiveMeta || {};
+    const startedAt = state.recActiveStartMs || Date.now();
+    const mimeType = mr.mimeType || "audio/webm";
+    state.recActiveMR = null;
+    state.recActiveMeta = null;
+    state.recActiveChunks = [];
+    state.recActiveStartMs = 0;
+
+    const p = new Promise((resolve) => {
+      let done = false;
+      const finish = () => {
+        if (done) return;
+        done = true;
+        const durSec = Math.max(0, (Date.now() - startedAt) / 1000);
+        const blob = chunks.length ? new Blob(chunks, { type: mimeType }) : null;
+        if (blob && blob.size > 0) {
+          state.recClips.push({ blob, durSec, ...meta });
+          state.recAccumulatedSec += durSec;
+          if (meta.sentIdx != null) state.recPracticedSet.add(meta.sentIdx);
+          resolve({ blob, durSec, ...meta });
+        } else {
+          resolve(null);
+        }
+        updateRecordButtonUI();
+      };
+      if (mr.state === "inactive") {
+        finish();
+        return;
+      }
+      const fallback = setTimeout(finish, 1500);
+      mr.addEventListener("stop", () => {
+        clearTimeout(fallback);
+        finish();
+      }, { once: true });
+      try {
+        mr.stop();
+      } catch {
+        clearTimeout(fallback);
+        finish();
+      }
+    }).finally(() => {
+      if (state.recPendingStopPromise === p) {
+        state.recPendingStopPromise = null;
+      }
+    });
+
+    state.recPendingStopPromise = p;
+    return p;
+  }
+
+  function encodePcm16Wav(samples, sampleRate) {
+    const dataBytes = samples.length * 2;
+    const buf = new ArrayBuffer(44 + dataBytes);
+    const view = new DataView(buf);
+    const writeStr = (off, s) => { for (let i = 0; i < s.length; i++) view.setUint8(off + i, s.charCodeAt(i)); };
+    writeStr(0, "RIFF");
+    view.setUint32(4, 36 + dataBytes, true);
+    writeStr(8, "WAVE");
+    writeStr(12, "fmt ");
+    view.setUint32(16, 16, true);
+    view.setUint16(20, 1, true);
+    view.setUint16(22, 1, true);
+    view.setUint32(24, sampleRate, true);
+    view.setUint32(28, sampleRate * 2, true);
+    view.setUint16(32, 2, true);
+    view.setUint16(34, 16, true);
+    writeStr(36, "data");
+    view.setUint32(40, dataBytes, true);
+    let offset = 44;
+    for (let i = 0; i < samples.length; i++) {
+      const clamped = Math.max(-1, Math.min(1, samples[i]));
+      view.setInt16(offset, clamped < 0 ? clamped * 0x8000 : clamped * 0x7FFF, true);
+      offset += 2;
+    }
+    return buf;
+  }
+
+  async function encodeClipsToWav16k(clips) {
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    const OfflineCtx = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+    const decCtx = new AudioCtx();
+    const gapSamples = Math.round(WAV_SAMPLE_RATE * CLIP_GAP_SEC);
+    const pieces = [];
+    let totalLen = 0;
+    try {
+      for (let i = 0; i < clips.length; i++) {
+        const arr = await clips[i].blob.arrayBuffer();
+        if (!arr || arr.byteLength === 0) continue;
+        let decoded;
+        try {
+          decoded = await decCtx.decodeAudioData(arr.slice(0));
+        } catch {
+          continue;
+        }
+        if (!decoded || decoded.length === 0) continue;
+        const targetLen = Math.max(1, Math.ceil(decoded.duration * WAV_SAMPLE_RATE));
+        const off = new OfflineCtx(1, targetLen, WAV_SAMPLE_RATE);
+        const src = off.createBufferSource();
+        src.buffer = decoded;
+        src.connect(off.destination);
+        src.start(0);
+        const rendered = await off.startRendering();
+        const ch = rendered.getChannelData(0);
+        if (pieces.length > 0 && gapSamples > 0) {
+          pieces.push(new Float32Array(gapSamples));
+          totalLen += gapSamples;
+        }
+        pieces.push(ch);
+        totalLen += ch.length;
+      }
+    } finally {
+      try { await decCtx.close(); } catch {}
+    }
+    if (totalLen === 0) {
+      throw new Error("無法解碼錄音資料（音訊過短或無有效音訊）");
+    }
+    const merged = new Float32Array(totalLen);
+    let pos = 0;
+    for (const p of pieces) {
+      merged.set(p, pos);
+      pos += p.length;
+    }
+    const wavBuf = encodePcm16Wav(merged, WAV_SAMPLE_RATE);
+    return {
+      wavBlob: new Blob([wavBuf], { type: "audio/wav" }),
+      durationSec: totalLen / WAV_SAMPLE_RATE,
+      byteLength: wavBuf.byteLength,
+    };
+  }
+
+  function blobToBase64(blob) {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => {
+        const s = String(reader.result || "");
+        const idx = s.indexOf(",");
+        resolve(idx >= 0 ? s.slice(idx + 1) : s);
+      };
+      reader.onerror = () => reject(reader.error || new Error("讀取音檔失敗"));
+      reader.readAsDataURL(blob);
+    });
+  }
+
+  function buildReferenceTxt({ snap, recMode, clips, practicedIndices, baseName, durationSec, recordedAtDisplay }) {
+    const segs = (snap && Array.isArray(snap.segments)) ? snap.segments : [];
+    const lines = [
+      "=== Shadowing Practice Reference Transcript ===",
+      `Recorded At: ${recordedAtDisplay}`,
+      `Edition Date: ${snap && snap.editionDate ? snap.editionDate : "unknown"} (${snap ? snap.listMode : "all"} #${snap ? snap.vidIdx + 1 : 1})`,
+      `Channel: ${snap ? snap.channel_title : "Unknown"}`,
+      `Title: ${snap ? snap.title : ""}`,
+      `YouTube URL: ${snap && snap.video_id ? `https://www.youtube.com/watch?v=${snap.video_id}` : ""}`,
+      `Recording Mode: ${recMode === "auto-pause" ? "auto-shadow-pauses (silent pauses only)" : "continuous"}`,
+      `Audio File: ${baseName}.wav`,
+      `Audio Duration: ${durationSec.toFixed(1)}s (16kHz mono 16-bit PCM WAV)`,
+      "",
+    ];
+
+    if (recMode === "auto-pause") {
+      lines.push("--- Practiced Sentences (in order recorded) ---");
+      let n = 0;
+      clips.forEach((c) => {
+        if (c.sentIdx != null && segs[c.sentIdx]) {
+          n++;
+          const sg = segs[c.sentIdx];
+          lines.push(`[${n}] (Sentence #${c.sentIdx + 1}, ${fmtTime(sg.start)}-${fmtTime(sg.end)}) ${sg.en}`);
+        }
+      });
+      if (n === 0) lines.push("(No individual sentence metadata)");
+      lines.push("");
+    } else if (practicedIndices && practicedIndices.length) {
+      lines.push("--- Highlighted Sentences During Recording ---");
+      practicedIndices.forEach((idx, i) => {
+        if (segs[idx]) {
+          const sg = segs[idx];
+          lines.push(`[${i + 1}] (Sentence #${idx + 1}, ${fmtTime(sg.start)}-${fmtTime(sg.end)}) ${sg.en}`);
+        }
+      });
+      lines.push("");
+    }
+
+    lines.push("--- Full Video Reference Script (Plain English) ---");
+    if (segs.length) {
+      lines.push(segs.map((s) => s.en).filter(Boolean).join(" "));
+      lines.push("");
+      lines.push("--- Full Video Timestamped Sentences ---");
+      segs.forEach((s, i) => {
+        lines.push(`#${i + 1} [${fmtTime(s.start)}-${fmtTime(s.end)}] ${s.en}`);
+      });
+    } else {
+      lines.push("(No transcript segments available)");
+    }
+    return lines.join("\n") + "\n";
+  }
+
+  function downloadBlob(blob, filename) {
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 4000);
+  }
+
+  async function shareRecordingFiles(entry) {
+    try {
+      const wavFile = new File([entry.wavBlob], `${entry.baseName}.wav`, { type: "audio/wav" });
+      const txtFile = new File([entry.txtBlob], `${entry.baseName}.txt`, { type: "text/plain" });
+      if (navigator.canShare && navigator.canShare({ files: [wavFile, txtFile] })) {
+        await navigator.share({ title: entry.baseName, files: [wavFile, txtFile] });
+        return;
+      }
+      if (navigator.canShare && navigator.canShare({ files: [wavFile] })) {
+        await navigator.share({ title: entry.baseName, files: [wavFile] });
+        return;
+      }
+    } catch (e) {
+      if (e && e.name === "AbortError") return;
+    }
+    downloadBlob(entry.wavBlob, `${entry.baseName}.wav`);
+  }
+
+  function showSimpleTray(msg, kind = "") {
+    state.latestRecId = null;
+    const tray = $("rec-tray");
+    tray.className = "rec-tray visible" + (kind ? ` ${kind}` : "");
+    $("rec-tray-msg").textContent = msg;
+    $("rec-tray-actions").innerHTML = "";
+    const aud = $("rec-tray-audio");
+    aud.classList.remove("visible");
+    aud.removeAttribute("src");
+  }
+
+  function renderLatestTray() {
+    const entry = state.recordings.find((r) => r.id === state.latestRecId);
+    if (!entry) return;
+    const tray = $("rec-tray");
+    const kind = entry.status === "uploaded" ? "ok" : (entry.status === "error" || entry.status === "unconfigured" ? "err" : "");
+    tray.className = "rec-tray visible" + (kind ? ` ${kind}` : "");
+
+    const durLbl = entry.durationSec ? `${entry.durationSec.toFixed(1)}s` : "";
+    if (entry.status === "encoding") {
+      $("rec-tray-msg").textContent = "⏳ 正在轉成 16kHz WAV 並產生英文參考稿...";
+    } else if (entry.status === "uploading") {
+      $("rec-tray-msg").textContent = `⏳ 正在上傳至 Google Drive (${durLbl} WAV + TXT)...`;
+    } else if (entry.status === "uploaded") {
+      $("rec-tray-msg").textContent = `✓ 已存至 Drive：${entry.folderPath}/${entry.baseName}.wav (${durLbl})`;
+    } else if (entry.status === "unconfigured") {
+      $("rec-tray-msg").textContent = `⚠ 尚未設定 Google Drive（已錄好 ${durLbl} WAV + TXT，可先分享或下載）`;
+    } else {
+      $("rec-tray-msg").textContent = `⚠ Drive 上傳失敗：${entry.errorMsg || "網路錯誤"}（錄音已保留）`;
+    }
+
+    const acts = $("rec-tray-actions");
+    acts.innerHTML = "";
+    if (entry.wavUrl) {
+      const playBtn = document.createElement("button");
+      playBtn.className = "mini-btn";
+      playBtn.textContent = "▶ 試聽";
+      playBtn.addEventListener("click", () => {
+        const aud = $("rec-tray-audio");
+        if (aud.src !== entry.wavUrl) aud.src = entry.wavUrl;
+        aud.classList.toggle("visible");
+        if (aud.classList.contains("visible")) aud.play().catch(() => {});
+        else aud.pause();
+      });
+      acts.appendChild(playBtn);
+    }
+    if (entry.status === "error") {
+      const retryBtn = document.createElement("button");
+      retryBtn.className = "mini-btn active";
+      retryBtn.textContent = "重試上傳";
+      retryBtn.addEventListener("click", () => uploadRecordingToDrive(entry));
+      acts.appendChild(retryBtn);
+    }
+    if (entry.status === "unconfigured") {
+      const cfgBtn = document.createElement("button");
+      cfgBtn.className = "mini-btn active";
+      cfgBtn.textContent = "設定 Drive";
+      cfgBtn.addEventListener("click", openDriveSettingsInDrawer);
+      acts.appendChild(cfgBtn);
+    }
+    if (entry.wavBlob) {
+      if (typeof navigator.share === "function") {
+        const shBtn = document.createElement("button");
+        shBtn.className = "mini-btn";
+        shBtn.textContent = "分享";
+        shBtn.addEventListener("click", () => shareRecordingFiles(entry));
+        acts.appendChild(shBtn);
+      }
+      const dlWav = document.createElement("button");
+      dlWav.className = "mini-btn";
+      dlWav.textContent = "下載 WAV";
+      dlWav.addEventListener("click", () => downloadBlob(entry.wavBlob, `${entry.baseName}.wav`));
+      acts.appendChild(dlWav);
+
+      const dlTxt = document.createElement("button");
+      dlTxt.className = "mini-btn";
+      dlTxt.textContent = "下載 TXT";
+      dlTxt.addEventListener("click", () => downloadBlob(entry.txtBlob, `${entry.baseName}.txt`));
+      acts.appendChild(dlTxt);
+    }
+  }
+
+  function renderRecordingHistory() {
+    const row = $("rec-history-row");
+    const panel = $("rec-history-panel");
+    if (!state.recordings.length) {
+      row.style.display = "none";
+      panel.classList.remove("open");
+      return;
+    }
+    row.style.display = "flex";
+    $("rec-history-label").textContent = `本次錄音紀錄 (${state.recordings.length})`;
+    panel.innerHTML = "";
+    state.recordings.forEach((entry) => {
+      const item = document.createElement("div");
+      item.className = "rec-hist-item";
+      const badgeCls = entry.status === "uploaded" ? "ok" : (entry.status === "uploading" || entry.status === "encoding" ? "busy" : "err");
+      const badgeText = entry.status === "uploaded"
+        ? "✓ 已存 Drive"
+        : (entry.status === "uploading" ? "上傳中..." : (entry.status === "encoding" ? "轉檔中..." : "未上傳"));
+      item.innerHTML = `
+        <div class="rec-hist-top">
+          <span class="rec-hist-name" title="${escapeHtml(entry.baseName)}">${escapeHtml(entry.channelTitle)} · ${entry.durationSec ? entry.durationSec.toFixed(1) + "s" : ""}</span>
+          <span class="rec-hist-badge ${badgeCls}">${badgeText}</span>
+        </div>
+      `;
+      if (entry.wavUrl) {
+        const aud = document.createElement("audio");
+        aud.controls = true;
+        aud.preload = "metadata";
+        aud.src = entry.wavUrl;
+        item.appendChild(aud);
+      }
+      const actRow = document.createElement("div");
+      actRow.className = "rec-tray-actions";
+      actRow.style.marginTop = "0";
+      if (entry.status === "error" || entry.status === "unconfigured") {
+        const rb = document.createElement("button");
+        rb.className = "mini-btn active";
+        rb.textContent = isDriveConfigured() ? "上傳 Drive" : "設定 Drive";
+        rb.addEventListener("click", () => {
+          if (isDriveConfigured()) uploadRecordingToDrive(entry);
+          else openDriveSettingsInDrawer();
+        });
+        actRow.appendChild(rb);
+      }
+      if (entry.wavBlob) {
+        const dw = document.createElement("button");
+        dw.className = "mini-btn";
+        dw.textContent = "WAV";
+        dw.addEventListener("click", () => downloadBlob(entry.wavBlob, `${entry.baseName}.wav`));
+        actRow.appendChild(dw);
+        const dt = document.createElement("button");
+        dt.className = "mini-btn";
+        dt.textContent = "TXT";
+        dt.addEventListener("click", () => downloadBlob(entry.txtBlob, `${entry.baseName}.txt`));
+        actRow.appendChild(dt);
+        if (typeof navigator.share === "function") {
+          const sb = document.createElement("button");
+          sb.className = "mini-btn";
+          sb.textContent = "分享";
+          sb.addEventListener("click", () => shareRecordingFiles(entry));
+          actRow.appendChild(sb);
+        }
+      }
+      item.appendChild(actRow);
+      panel.appendChild(item);
+    });
+  }
+
+  async function uploadRecordingToDrive(entry) {
+    if (!isDriveConfigured()) {
+      entry.status = "unconfigured";
+      renderLatestTray();
+      renderRecordingHistory();
+      return;
+    }
+    entry.status = "uploading";
+    entry.errorMsg = "";
+    renderLatestTray();
+    renderRecordingHistory();
+    try {
+      const wavB64 = await blobToBase64(entry.wavBlob);
+      const res = await fetch(state.driveUrl, {
+        method: "POST",
+        redirect: "follow",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({
+          token: state.driveToken,
+          date_folder: entry.dateFolder,
+          base_name: entry.baseName,
+          wav_b64: wavB64,
+          txt_content: entry.txtContent,
+        }),
+      });
+      const data = await res.json();
+      if (data && data.ok) {
+        entry.status = "uploaded";
+        entry.folderPath = data.folder_path || `English-Recordings/${entry.dateFolder}`;
+        entry.driveWavUrl = data.wav_url || "";
+      } else {
+        entry.status = "error";
+        entry.errorMsg = translateDriveError(data && data.error);
+      }
+    } catch (e) {
+      entry.status = "error";
+      entry.errorMsg = e.message || String(e);
+    }
+    renderLatestTray();
+    renderRecordingHistory();
+  }
+
+  async function processAndUploadClips({ clips, snap, recMode, practicedIndices }) {
+    const tp = getTaipeiParts();
+    const posStr = String((snap ? snap.vidIdx : state.vidIdx) + 1).padStart(2, "0");
+    const listTag = (snap ? snap.listMode : state.listMode) === "top15" ? "top15" : "all";
+    const slug = asciiSlug(snap ? snap.channel_title : "", (snap && snap.video_id) || "short");
+    const baseName = `${tp.dateFolder}_${tp.timeCompact}_${listTag}-${posStr}_${slug}`;
+
+    const entry = {
+      id: ++state.recSeq,
+      dateFolder: tp.dateFolder,
+      baseName,
+      channelTitle: (snap && snap.channel_title) || "Recording",
+      durationSec: 0,
+      wavBlob: null,
+      wavUrl: "",
+      txtBlob: null,
+      txtContent: "",
+      status: "encoding",
+      folderPath: `English-Recordings/${tp.dateFolder}`,
+      errorMsg: "",
+    };
+    state.recordings.unshift(entry);
+    state.latestRecId = entry.id;
+    renderLatestTray();
+    renderRecordingHistory();
+
+    try {
+      const encoded = await encodeClipsToWav16k(clips);
+      if (encoded.durationSec < 0.25) {
+        state.recordings = state.recordings.filter((r) => r.id !== entry.id);
+        showSimpleTray("錄音時間過短，已略過存檔", "");
+        renderRecordingHistory();
+        return null;
+      }
+      entry.wavBlob = encoded.wavBlob;
+      entry.wavUrl = URL.createObjectURL(encoded.wavBlob);
+      entry.durationSec = encoded.durationSec;
+      entry.txtContent = buildReferenceTxt({
+        snap,
+        recMode,
+        clips,
+        practicedIndices,
+        baseName,
+        durationSec: encoded.durationSec,
+        recordedAtDisplay: tp.display,
+      });
+      entry.txtBlob = new Blob([entry.txtContent], { type: "text/plain;charset=utf-8" });
+      await uploadRecordingToDrive(entry);
+      return entry;
+    } catch (e) {
+      entry.status = "error";
+      entry.errorMsg = e.message || String(e);
+      renderLatestTray();
+      renderRecordingHistory();
+      return entry;
+    }
+  }
+
+  async function flushCurrentVideoRecording() {
+    await stopClipCapture();
+    const clips = state.recClips.slice();
+    const snap = state.recVideoSnap || snapshotCurrentVideo();
+    const recMode = state.recMode;
+    const practicedIndices = Array.from(state.recPracticedSet).sort((a, b) => a - b);
+
+    state.recClips = [];
+    state.recAccumulatedSec = 0;
+    state.recPracticedSet = new Set();
+
+    if (!clips.length) return false;
+    processAndUploadClips({ clips, snap, recMode, practicedIndices });
+    return true;
+  }
+
+  function prepareRecordingForCurrentVideo() {
+    if (!state.recArmed) return;
+    state.recVideoSnap = snapshotCurrentVideo();
+    state.recClips = [];
+    state.recAccumulatedSec = 0;
+    state.recPracticedSet = new Set([state.sentIdx]);
+    state.recMode = (state.autoShadow && state.recPauseOnlyPref) ? "auto-pause" : "continuous";
+    if (state.recMode === "continuous") {
+      startClipCapture({ sentIdx: state.sentIdx });
+    } else if (state.shadowWaiting) {
+      const segs = currentSegments();
+      const seg = segs[state.sentIdx];
+      startClipCapture({ sentIdx: state.sentIdx, sentText: (seg && seg.en) || "" });
+    }
+    updateRecordButtonUI();
+  }
+
+  async function startRecordingSession() {
+    if (state.recArmed || state.recStarting) return;
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+      showSimpleTray("⚠ 此瀏覽器不支援麥克風錄音（需使用 HTTPS 與 Chrome）", "err");
+      return;
+    }
+    state.recStarting = true;
+    $("btn-record-label").textContent = "開啟麥克風中...";
+    try {
+      state.recStream = await navigator.mediaDevices.getUserMedia({
+        audio: {
+          echoCancellation: true,
+          noiseSuppression: true,
+          autoGainControl: true,
+          channelCount: 1,
+        },
+      });
+    } catch (e) {
+      state.recStarting = false;
+      updateRecordButtonUI();
+      showSimpleTray(`⚠ 無法開啟麥克風權限：${e.message || e}`, "err");
+      return;
+    }
+    state.recStarting = false;
+
+    state.recArmed = true;
+    startMicMeter();
+    prepareRecordingForCurrentVideo();
+
+    if (state.recUiTimer) clearInterval(state.recUiTimer);
+    state.recUiTimer = setInterval(() => {
+      if (!state.recArmed) return;
+      updateRecordButtonUI();
+      if (state.recMode === "continuous" && state.recActiveMR && state.recActiveStartMs) {
+        const elapsed = (Date.now() - state.recActiveStartMs) / 1000;
+        if (elapsed >= MAX_CONT_REC_SEC) {
+          flushCurrentVideoRecording().then(() => {
+            if (state.recArmed) prepareRecordingForCurrentVideo();
+          });
+        }
+      }
+    }, 250);
+  }
+
+  async function stopRecordingSession() {
+    if (!state.recArmed) return;
+    clearChimeDelayTimer();
+    if (state.recUiTimer) {
+      clearInterval(state.recUiTimer);
+      state.recUiTimer = null;
+    }
+    const hadAnything = Boolean(state.recActiveMR || state.recClips.length || state.recPendingStopPromise);
+    state.recArmed = false;
+    updateRecordButtonUI();
+
+    const entry = await flushCurrentVideoRecording();
+    stopMicMeter();
+    if (state.recStream) {
+      state.recStream.getTracks().forEach((t) => { try { t.stop(); } catch {} });
+      state.recStream = null;
+    }
+    if (!hadAnything && !entry) {
+      showSimpleTray("尚未收到跟讀語音（開啟自動跟讀時請在留白期間開口跟讀）", "");
+    }
+  }
+
+  function openDriveSettingsInDrawer() {
+    openDrawer();
+    $("drive-config-panel").classList.add("open");
+    updateDriveConfigUI();
+    setTimeout(() => $("input-drive-url").focus(), 120);
   }
 
   function playChime() {
@@ -504,6 +1552,10 @@
 
   function cancelShadowWait() {
     state.shadowWaiting = false;
+    clearChimeDelayTimer();
+    if (state.recArmed && state.recMode === "auto-pause" && state.recActiveMR) {
+      stopClipCapture();
+    }
     if (state.shadowTimer) {
       clearInterval(state.shadowTimer);
       state.shadowTimer = null;
@@ -536,6 +1588,9 @@
 
   function startNextVideoCountdown() {
     cancelAllTimers();
+    if (state.recArmed) {
+      flushCurrentVideoRecording();
+    }
     if (!state.autoNextVideo || state.vidIdx + 1 >= state.videos.length) return;
     state.nextWaiting = true;
     state.nextEndMs = Date.now() + AUTO_NEXT_DELAY_MS;
@@ -566,6 +1621,8 @@
       jumpToSentence(state.sentIdx + 1, true);
     } else if (state.autoNextVideo && state.vidIdx + 1 < state.videos.length) {
       startNextVideoCountdown();
+    } else if (state.recArmed) {
+      stopRecordingSession();
     }
   }
 
@@ -576,6 +1633,18 @@
     state.shadowWaiting = true;
     state.lastShadowedIdx = state.sentIdx;
     playChime();
+
+    if (isPauseOnlyActive()) {
+      const targetIdx = state.sentIdx;
+      const targetText = (seg && seg.en) || "";
+      clearChimeDelayTimer();
+      state.recChimeDelayTimer = setTimeout(() => {
+        state.recChimeDelayTimer = null;
+        if (state.shadowWaiting && isPauseOnlyActive() && state.sentIdx === targetIdx) {
+          startClipCapture({ sentIdx: targetIdx, sentText: targetText });
+        }
+      }, CHIME_REC_DELAY_MS);
+    }
 
     const { waitMs, waitSec, words } = computeShadowWait(seg);
     state.shadowTotalMs = waitMs;
@@ -610,6 +1679,9 @@
 
   function setActiveSentenceUI(idx, shouldScroll = true) {
     state.sentIdx = idx;
+    if (state.recArmed && state.recMode === "continuous") {
+      state.recPracticedSet.add(idx);
+    }
     const cards = document.querySelectorAll(".sent-card[data-idx]");
     cards.forEach((el, i) => {
       el.classList.toggle("active", i === idx);
@@ -678,6 +1750,13 @@
     cancelAllTimers();
     const v = currentVideo();
     if (!v) return;
+    if (state.recArmed && state.recVideoSnap && state.recVideoSnap.video_id !== v.video_id) {
+      flushCurrentVideoRecording().then(() => {
+        if (state.recArmed) prepareRecordingForCurrentVideo();
+      });
+    } else if (state.recArmed && !state.recVideoSnap) {
+      prepareRecordingForCurrentVideo();
+    }
     state.sentIdx = 0;
     state.lastShadowedIdx = -1;
     state.seekLockUntilMs = Date.now() + 600;
@@ -818,6 +1897,8 @@
       }
       if (state.autoNextVideo && state.vidIdx + 1 < state.videos.length) {
         startNextVideoCountdown();
+      } else if (state.recArmed) {
+        stopRecordingSession();
       }
     }
   }
@@ -893,6 +1974,7 @@
   }
 
   async function loadDay(dateStr) {
+    if (state.recArmed) await stopRecordingSession();
     cancelAllTimers();
     const res = await fetch(`./data/${dateStr}.json?_=${Date.now()}`);
     if (!res.ok) throw new Error(`Failed to load data/${dateStr}.json`);
@@ -903,6 +1985,9 @@
 
   async function init() {
     try {
+      loadDriveSettings();
+      consumeHashDrivePairing();
+
       const params = new URLSearchParams(location.search);
       const reqList = params.get("list");
       state.listMode = (reqList === "top15") ? "top15" : "all";
@@ -952,6 +2037,93 @@
     if (!state.autoShadow) cancelShadowWait();
     e.currentTarget.classList.toggle("shadow-on", state.autoShadow);
     e.currentTarget.textContent = state.autoShadow ? "自動跟讀：開" : "自動跟讀：關";
+    if (state.recArmed) {
+      const nextMode = (state.autoShadow && state.recPauseOnlyPref) ? "auto-pause" : "continuous";
+      if (nextMode !== state.recMode) {
+        state.recMode = nextMode;
+        if (nextMode === "continuous" && !state.recActiveMR) {
+          startClipCapture({ sentIdx: state.sentIdx });
+        } else if (nextMode === "auto-pause" && state.recActiveMR && !state.shadowWaiting) {
+          stopClipCapture();
+        }
+      }
+    }
+    updateRecordButtonUI();
+  });
+  $("btn-record").addEventListener("click", () => {
+    if (state.recArmed) stopRecordingSession();
+    else startRecordingSession();
+  });
+  $("btn-open-drive-cfg").addEventListener("click", openDriveSettingsInDrawer);
+  $("btn-close-tray").addEventListener("click", () => {
+    $("rec-tray").classList.remove("visible");
+    const aud = $("rec-tray-audio");
+    aud.pause();
+    aud.classList.remove("visible");
+  });
+  $("btn-rec-pause-only").addEventListener("click", () => {
+    state.recPauseOnlyPref = !state.recPauseOnlyPref;
+    try { localStorage.setItem(LS_PAUSE_ONLY, state.recPauseOnlyPref ? "1" : "0"); } catch {}
+    updatePauseOnlyUI();
+    if (state.recArmed) {
+      const nextMode = (state.autoShadow && state.recPauseOnlyPref) ? "auto-pause" : "continuous";
+      if (nextMode !== state.recMode) {
+        state.recMode = nextMode;
+        if (nextMode === "continuous" && !state.recActiveMR) {
+          startClipCapture({ sentIdx: state.sentIdx });
+        } else if (nextMode === "auto-pause" && state.recActiveMR && !state.shadowWaiting) {
+          stopClipCapture();
+        }
+      }
+    }
+    updateRecordButtonUI();
+  });
+  $("btn-toggle-drive-panel").addEventListener("click", () => {
+    $("drive-config-panel").classList.toggle("open");
+    updateDriveConfigUI();
+  });
+  $("btn-save-drive").addEventListener("click", async () => {
+    const url = $("input-drive-url").value.trim();
+    const token = $("input-drive-token").value.trim();
+    if (!url || !token) {
+      setDriveStatusMsg("請同時填入 Apps Script 網址與存取金鑰", "err");
+      return;
+    }
+    if (!/^https:\/\//i.test(url)) {
+      setDriveStatusMsg("網址必須以 https:// 開頭（Apps Script Web App /exec 網址）", "err");
+      return;
+    }
+    saveDriveSettings(url, token);
+    const ok = await testDriveConnection(false);
+    if (ok) {
+      state.recordings.forEach((r) => {
+        if (r.status === "unconfigured") r.status = "error";
+      });
+      renderLatestTray();
+      renderRecordingHistory();
+    }
+  });
+  $("btn-copy-pair-link").addEventListener("click", async () => {
+    const link = buildPairingUrl();
+    if (!link) {
+      setDriveStatusMsg("請先填入網址與金鑰才能產生配對連結", "err");
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(link);
+      setDriveStatusMsg("✓ 已複製手機一鍵配對連結！傳到 Fold 7 點開即自動完成設定", "ok");
+    } catch {
+      prompt("複製此連結並在 Fold 7 開啟即可完成配對：", link);
+    }
+  });
+  $("btn-clear-drive").addEventListener("click", () => {
+    saveDriveSettings("", "");
+    setDriveStatusMsg("已清除本機 Google Drive 設定", "");
+  });
+  $("btn-toggle-rec-history").addEventListener("click", () => {
+    const panel = $("rec-history-panel");
+    const open = panel.classList.toggle("open");
+    $("btn-toggle-rec-history").textContent = open ? "收合 ▴" : "展開 ▾";
   });
   $("btn-loop-mode").addEventListener("click", (e) => {
     state.loopSentence = !state.loopSentence;
@@ -986,8 +2158,9 @@
   $("close-drawer-btn").addEventListener("click", closeDrawer);
   $("drawer-backdrop").addEventListener("click", closeDrawer);
 
-  function switchListMode(newMode) {
+  async function switchListMode(newMode) {
     if (state.listMode === newMode) return;
+    if (state.recArmed) await stopRecordingSession();
     state.listMode = newMode;
     applyListModeVideos(null);
     renderCurrentVideo(false);
