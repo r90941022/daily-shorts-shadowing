@@ -203,6 +203,7 @@
   }
   .badge.top { background: var(--amber-soft); color: var(--amber); border-color: rgba(245,185,66,0.35); }
   .badge.src { background: var(--accent-soft); color: #9fc2ff; border-color: rgba(79,140,255,0.3); }
+  .badge.disc { background: rgba(56,201,118,0.16); color: #8af5b7; border-color: rgba(56,201,118,0.38); }
   .meta-title { font-size: 14px; font-weight: 700; line-height: 1.38; margin: 0; }
   .meta-reason { font-size: 12px; color: var(--muted); margin-top: 4px; }
 
@@ -1524,11 +1525,13 @@
     }
 
     const pill = $("stat-pill");
+    const discInView = state.videos.filter((v) => String(v.source_type || "").startsWith("discovery")).length;
+    const discSuffix = discInView ? ` · 含 ${discInView} 新發現` : " · 雙語生字";
     if (state.listMode === "top15") {
-      pill.textContent = `精選 ${state.videos.length} 支 · 雙語生字`;
+      pill.textContent = `精選 ${state.videos.length} 支${discSuffix}`;
       pill.classList.add("top15");
     } else {
-      pill.textContent = `全部 ${state.videos.length} 支 · 雙語生字`;
+      pill.textContent = `全部 ${state.videos.length} 支${discSuffix}`;
       pill.classList.remove("top15");
     }
 
@@ -1564,6 +1567,9 @@
     if (v.is_top15 || v.is_top10) {
       const rk = v.top15_rank ? `Top 15 #${v.top15_rank}` : "精選雙語＋連音";
       badges.push(`<span class="badge top">${rk}</span>`);
+    }
+    if (String(v.source_type || "").startsWith("discovery")) {
+      badges.push(`<span class="badge disc">✨ 新發現</span>`);
     }
     const srcLabel = v.transcript_source === "youtube_manual" ? "人工字幕" : "Whisper";
     badges.push(`<span class="badge src">${srcLabel}</span>`);
@@ -1737,10 +1743,11 @@
       const sc = (state.listMode === "top15" && v.top15_score != null) ? v.top15_score : v.conv_score;
       const rs = (state.listMode === "top15" && v.top15_reason) ? v.top15_reason : v.conv_reason;
       const badgeTxt = (v.is_top15 || v.is_top10) ? "精選雙語生字" : "雙語生字";
+      const discTag = String(v.source_type || "").startsWith("discovery") ? `<span style="color:#8af5b7;margin-left:4px">✨新發現</span>` : "";
       return `
         <button class="vid-item ${i === state.vidIdx ? "current" : ""}" data-vidx="${i}">
           <div class="vid-item-top">
-            <span>#${i + 1} · ${escapeHtml(v.channel_title)}</span>
+            <span>#${i + 1} · ${escapeHtml(v.channel_title)}${discTag}</span>
             <span>${badgeTxt} · ${sc}/10</span>
           </div>
           <div class="vid-item-title">${escapeHtml(v.title)}</div>
