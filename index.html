@@ -213,6 +213,7 @@
   .ctrl-row {
     display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
   }
+  .vid-nav-row, .vote-row { align-items: stretch; }
   .ctrl-btn {
     flex: 1; min-width: 72px; padding: 10px 8px;
     font-size: 13px; font-weight: 600; text-align: center;
@@ -220,6 +221,50 @@
   .ctrl-btn.primary {
     background: var(--accent); border-color: var(--accent); color: #fff;
   }
+  .ctrl-btn.replay-vid {
+    background: rgba(167, 139, 250, 0.14); border-color: rgba(167, 139, 250, 0.42); color: #d8cbff;
+  }
+  .ctrl-btn.nav-dim { opacity: 0.42; }
+  .ctrl-btn.vote-btn { font-weight: 700; }
+  .ctrl-btn.vote-up.voted-up {
+    background: var(--green-soft); border-color: var(--green); color: #8af5b7;
+  }
+  .ctrl-btn.vote-down.voted-down {
+    background: var(--red-soft); border-color: var(--red); color: #ffb3b7;
+  }
+  .vote-sync-pill {
+    flex: 0 0 auto; min-width: 0; padding: 10px 10px;
+    font-size: 11.5px; font-weight: 600; white-space: nowrap; color: var(--muted);
+  }
+  .vote-sync-pill.ok { color: #8af5b7; border-color: rgba(56, 201, 118, 0.38); background: rgba(56, 201, 118, 0.1); }
+  .vote-sync-pill.busy { color: #9fc2ff; border-color: rgba(79, 140, 255, 0.4); background: rgba(79, 140, 255, 0.1); }
+  .vote-sync-pill.warn { color: var(--amber); border-color: rgba(245, 185, 66, 0.4); background: rgba(245, 185, 66, 0.1); }
+  .vid-vote-tag {
+    display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 700;
+  }
+  .vid-vote-tag.up { color: #8af5b7; }
+  .vid-vote-tag.down { color: #ffb3b7; }
+  .fb-panel {
+    display: none; flex-direction: column; gap: 7px;
+    padding: 9px 10px; border-radius: 10px;
+    background: var(--bg); border: 1px solid var(--border);
+    font-size: 12px;
+  }
+  .fb-panel.open { display: flex; }
+  .fb-status { font-size: 11.5px; line-height: 1.45; color: var(--muted); word-break: break-word; }
+  .fb-status.ok { color: #8af5b7; }
+  .fb-status.err { color: #ffb3b7; }
+  .fb-field { display: flex; flex-direction: column; gap: 3px; }
+  .fb-field label { font-size: 11px; color: var(--muted); font-weight: 600; }
+  .fb-input {
+    width: 100%; padding: 6px 8px; font-size: 12px; border-radius: 8px;
+    background: var(--surface-2); border: 1px solid var(--border); color: var(--text);
+  }
+  .fb-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+  .fb-link {
+    font-size: 11.5px; color: #9fc2ff; text-decoration: none;
+  }
+  .fb-link:hover { text-decoration: underline; }
 
   /* Vocabulary & Key Phrases Cards */
   .vocab-box, .phrases-box {
@@ -373,7 +418,8 @@
     .vocab-box, .phrases-box { display: none !important; }
     .mobile-vocab-card { display: block; margin-top: 6px; }
     .controls-block { padding: 7px 10px; gap: 6px; }
-    .ctrl-btn { padding: 8px 5px; font-size: 12px; min-width: 60px; }
+    .ctrl-btn { padding: 8px 5px; font-size: 12px; min-width: 0; }
+    .vote-sync-pill { padding: 8px 8px; font-size: 11px; }
     .rec-tray { padding: 6px 8px; font-size: 11.5px; }
     .sent-en { font-size: 15px; }
   }
@@ -436,9 +482,15 @@
           <button class="ctrl-btn" id="btn-shadow-mode">自動跟讀：關</button>
           <button class="ctrl-btn" id="btn-loop-mode">單句循環：關</button>
         </div>
-        <div class="ctrl-row">
-          <button class="ctrl-btn" id="btn-prev-vid">← 上一支片</button>
-          <button class="ctrl-btn" id="btn-next-vid">下一支片 →</button>
+        <div class="ctrl-row vid-nav-row">
+          <button class="ctrl-btn" id="btn-prev-vid">← 上一部</button>
+          <button class="ctrl-btn replay-vid" id="btn-replay-vid">🔁 重播這部</button>
+          <button class="ctrl-btn" id="btn-next-vid">下一部 →</button>
+        </div>
+        <div class="ctrl-row vote-row">
+          <button class="ctrl-btn vote-btn vote-up" id="btn-vote-up" aria-pressed="false">👍 喜歡</button>
+          <button class="ctrl-btn vote-btn vote-down" id="btn-vote-down" aria-pressed="false">👎 不愛</button>
+          <button class="vote-sync-pill" id="btn-vote-sync-pill" title="評價自動同步設定">⚙ 同步</button>
         </div>
         <div class="ctrl-row">
           <button class="ctrl-btn" id="btn-record"><span class="rec-dot"></span><span id="btn-record-label">開始錄音</span></button>
@@ -509,6 +561,29 @@
         <span class="setting-label">錄完自動下載至 Download/</span>
         <button class="seg-tab shadow-on" id="btn-rec-auto-dl" style="padding:5px 12px;">開</button>
       </div>
+      <div class="setting-row">
+        <span class="setting-label" id="fb-setting-label">評價自動同步（Devin 選片）</span>
+        <button class="seg-tab" id="btn-toggle-fb-panel" style="padding:5px 10px;">設定 ▾</button>
+      </div>
+      <div class="fb-panel" id="fb-panel">
+        <div class="fb-status" id="fb-status-text">尚未配對私人 GitHub Repo（目前評價僅存本機）</div>
+        <div class="fb-field">
+          <label for="fb-repo-input">私人回饋 Repo（owner/repo）</label>
+          <input class="fb-input" id="fb-repo-input" type="text" value="r90941022/shadowing-feedback" autocomplete="off" spellcheck="false">
+        </div>
+        <div class="fb-field">
+          <label for="fb-token-input">GitHub Fine-grained PAT（只存本機 localStorage，僅需該 repo Contents 讀寫）</label>
+          <input class="fb-input" id="fb-token-input" type="password" placeholder="github_pat_..." autocomplete="off" spellcheck="false">
+        </div>
+        <a class="fb-link" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">↗ 前往 GitHub 產生單一 Repo Fine-grained PAT</a>
+        <div class="fb-actions">
+          <button class="mini-btn active" id="btn-fb-save">儲存並同步</button>
+          <button class="mini-btn" id="btn-fb-pair-link">複製手機配對連結</button>
+          <button class="mini-btn" id="btn-fb-sync-now">立即同步</button>
+          <button class="mini-btn" id="btn-fb-export">匯出 JSON</button>
+          <button class="mini-btn" id="btn-fb-clear">清除金鑰</button>
+        </div>
+      </div>
       <div class="setting-row" id="rec-history-row" style="display:none;">
         <span class="setting-label" id="rec-history-label">本次錄音紀錄 (0)</span>
         <button class="seg-tab" id="btn-toggle-rec-history" style="padding:5px 10px;">展開 ▾</button>
@@ -535,6 +610,13 @@
   const DOWNLOAD_STAGGER_MS = 350;
   const LS_PAUSE_ONLY = "ss_rec_pause_only";
   const LS_AUTO_DL = "ss_rec_auto_dl";
+  const DEFAULT_FB_REPO = "r90941022/shadowing-feedback";
+  const DEFAULT_FB_PATH = "votes.json";
+  const LS_FB_VOTES = "ss_feedback_votes_v1";
+  const LS_FB_TOKEN = "ss_gh_feedback_token";
+  const LS_FB_REPO = "ss_gh_feedback_repo";
+  const LS_FB_DIRTY = "ss_feedback_dirty_v1";
+  const LS_FB_LAST_SYNC = "ss_feedback_last_sync";
 
   const state = {
     manifest: null,
@@ -585,6 +667,17 @@
     recordings: [],
     latestRecId: null,
     recSeq: 0,
+    // Upvote / Downvote feedback + Private GitHub Repo auto-sync
+    fbVotes: {},
+    fbToken: "",
+    fbRepo: DEFAULT_FB_REPO,
+    fbRemoteSha: null,
+    fbDirty: false,
+    fbSyncing: false,
+    fbSyncPendingAgain: false,
+    fbSyncTimer: null,
+    fbSyncError: "",
+    fbLastSync: "",
   };
 
   const $ = (id) => document.getElementById(id);
@@ -615,6 +708,420 @@
       timeCompact: `${hh}${map.minute}${map.second}`,
       display: `${map.year}-${map.month}-${map.day} ${hh}:${map.minute}:${map.second} (Asia/Taipei)`,
     };
+  }
+
+  function getTaipeiIso(d = new Date()) {
+    const p = getTaipeiParts(d);
+    const t = p.timeCompact;
+    return `${p.dateFolder}T${t.slice(0, 2)}:${t.slice(2, 4)}:${t.slice(4, 6)}+08:00`;
+  }
+
+  function utf8ToBase64(str) {
+    const bytes = new TextEncoder().encode(str);
+    let bin = "";
+    const chunk = 0x8000;
+    for (let i = 0; i < bytes.length; i += chunk) {
+      bin += String.fromCharCode(...bytes.subarray(i, i + chunk));
+    }
+    return btoa(bin);
+  }
+
+  function base64ToUtf8(b64) {
+    const clean = String(b64 || "").replace(/\s+/g, "");
+    const bin = atob(clean);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder("utf-8").decode(bytes);
+  }
+
+  function toBase64Url(str) {
+    return utf8ToBase64(str).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  }
+
+  function fromBase64Url(b64u) {
+    let s = String(b64u || "").replace(/-/g, "+").replace(/_/g, "/");
+    while (s.length % 4) s += "=";
+    return base64ToUtf8(s);
+  }
+
+  function sanitizeRepoSlug(raw) {
+    const s = String(raw || "").trim().replace(/^https?:\/\/github\.com\//i, "").replace(/\.git$/i, "").replace(/^\/+|\/+$/g, "");
+    return /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(s) ? s : "";
+  }
+
+  function getActiveVoteCounts() {
+    let up = 0, down = 0;
+    Object.values(state.fbVotes || {}).forEach((rec) => {
+      if (!rec) return;
+      if (rec.vote === "up") up++;
+      else if (rec.vote === "down") down++;
+    });
+    return { up, down };
+  }
+
+  function saveFeedbackLocal() {
+    try {
+      localStorage.setItem(LS_FB_VOTES, JSON.stringify(state.fbVotes || {}));
+      localStorage.setItem(LS_FB_DIRTY, state.fbDirty ? "1" : "0");
+      if (state.fbLastSync) localStorage.setItem(LS_FB_LAST_SYNC, state.fbLastSync);
+    } catch {}
+  }
+
+  function loadFeedbackLocal() {
+    try {
+      const rawVotes = localStorage.getItem(LS_FB_VOTES);
+      if (rawVotes) {
+        const parsed = JSON.parse(rawVotes);
+        if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+          state.fbVotes = parsed;
+        }
+      }
+      state.fbToken = (localStorage.getItem(LS_FB_TOKEN) || "").trim();
+      state.fbRepo = sanitizeRepoSlug(localStorage.getItem(LS_FB_REPO) || "") || DEFAULT_FB_REPO;
+      state.fbDirty = localStorage.getItem(LS_FB_DIRTY) === "1";
+      state.fbLastSync = localStorage.getItem(LS_FB_LAST_SYNC) || "";
+    } catch {}
+  }
+
+  function consumePairingHash() {
+    const rawHash = (location.hash || "").replace(/^#/, "");
+    if (!rawHash || !rawHash.includes("pair_gh=")) return false;
+    const match = rawHash.match(/(?:^|&)pair_gh=([^&]+)/);
+    if (!match) return false;
+    try {
+      const decoded = JSON.parse(fromBase64Url(decodeURIComponent(match[1])));
+      const tok = String(decoded.token || "").trim();
+      const repo = sanitizeRepoSlug(decoded.repo || "") || DEFAULT_FB_REPO;
+      if (!tok) return false;
+      state.fbToken = tok;
+      state.fbRepo = repo;
+      try {
+        localStorage.setItem(LS_FB_TOKEN, tok);
+        localStorage.setItem(LS_FB_REPO, repo);
+      } catch {}
+      // Strip secret hash immediately so it never remains in URL bar or history
+      history.replaceState(null, "", location.pathname + location.search);
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  function mergeVoteMaps(localMap, remoteMap) {
+    const merged = {};
+    const keys = new Set([...Object.keys(remoteMap || {}), ...Object.keys(localMap || {})]);
+    let changedRemote = false;
+    for (const vid of keys) {
+      const loc = (localMap || {})[vid];
+      const rem = (remoteMap || {})[vid];
+      if (loc && !rem) {
+        merged[vid] = loc;
+        changedRemote = true;
+      } else if (!loc && rem) {
+        merged[vid] = rem;
+      } else if (loc && rem) {
+        const lt = Date.parse(loc.updated_at || "") || 0;
+        const rt = Date.parse(rem.updated_at || "") || 0;
+        if (lt > rt) {
+          merged[vid] = loc;
+          changedRemote = true;
+        } else if (rt > lt) {
+          merged[vid] = rem;
+        } else {
+          merged[vid] = loc;
+          if (loc.vote !== rem.vote) changedRemote = true;
+        }
+      }
+    }
+    return { merged, changedRemote };
+  }
+
+  function updateFeedbackUI() {
+    const v = currentVideo();
+    const rec = v ? state.fbVotes[v.video_id] : null;
+    const vote = (rec && (rec.vote === "up" || rec.vote === "down")) ? rec.vote : "none";
+
+    const upBtn = $("btn-vote-up");
+    const downBtn = $("btn-vote-down");
+    upBtn.classList.toggle("voted-up", vote === "up");
+    upBtn.setAttribute("aria-pressed", vote === "up" ? "true" : "false");
+    upBtn.textContent = vote === "up" ? "👍 已喜歡" : "👍 喜歡";
+
+    downBtn.classList.toggle("voted-down", vote === "down");
+    downBtn.setAttribute("aria-pressed", vote === "down" ? "true" : "false");
+    downBtn.textContent = vote === "down" ? "👎 已踩" : "👎 不愛";
+
+    const prevBtn = $("btn-prev-vid");
+    const nextBtn = $("btn-next-vid");
+    prevBtn.classList.toggle("nav-dim", state.vidIdx <= 0);
+    nextBtn.classList.toggle("nav-dim", state.vidIdx + 1 >= state.videos.length);
+
+    const pill = $("btn-vote-sync-pill");
+    const statusEl = $("fb-status-text");
+    const labelEl = $("fb-setting-label");
+    const { up, down } = getActiveVoteCounts();
+    const countsText = `👍 ${up} · 👎 ${down}`;
+    labelEl.textContent = `評價同步（${countsText}）`;
+
+    pill.classList.remove("ok", "busy", "warn");
+    statusEl.classList.remove("ok", "err");
+
+    if (state.fbSyncing) {
+      pill.textContent = "↻ 同步中";
+      pill.classList.add("busy");
+      statusEl.textContent = `正在與 ${state.fbRepo} 同步評價（${countsText}）...`;
+    } else if (!state.fbToken) {
+      pill.textContent = (up + down > 0) ? "⚙ 連結同步" : "⚙ 同步";
+      pill.classList.add("warn");
+      statusEl.textContent = `尚未配對私人 GitHub Repo（本機已存 ${countsText}）。貼上單一 Repo PAT 即可在每次點讚／踩時自動同步給 Devin。`;
+    } else if (state.fbSyncError) {
+      pill.textContent = "⚠ 重試同步";
+      pill.classList.add("warn");
+      statusEl.classList.add("err");
+      statusEl.textContent = `同步失敗：${state.fbSyncError}（本機已保留 ${countsText}）`;
+    } else if (state.fbDirty) {
+      pill.textContent = "⏳ 待同步";
+      pill.classList.add("warn");
+      statusEl.textContent = `有尚未上傳的評價變更（${countsText}），連網或點「立即同步」將自動寫入 ${state.fbRepo}。`;
+    } else {
+      pill.textContent = "☁ 已同步";
+      pill.classList.add("ok");
+      statusEl.classList.add("ok");
+      const syncStamp = state.fbLastSync ? state.fbLastSync.replace("T", " ").slice(0, 19) : "剛剛";
+      statusEl.textContent = `✓ 已連線 ${state.fbRepo}（${countsText}）· 上次同步 ${syncStamp}`;
+    }
+
+    const repoIn = $("fb-repo-input");
+    const tokIn = $("fb-token-input");
+    if (document.activeElement !== repoIn) repoIn.value = state.fbRepo;
+    if (document.activeElement !== tokIn && state.fbToken && !tokIn.value) {
+      tokIn.placeholder = "已儲存金鑰（輸入新金鑰可覆蓋）";
+    } else if (!state.fbToken && document.activeElement !== tokIn) {
+      tokIn.placeholder = "github_pat_...";
+    }
+  }
+
+  async function syncFeedbackWithGitHub({ push = false, interactive = false } = {}) {
+    if (!state.fbToken) {
+      updateFeedbackUI();
+      return { ok: false, reason: "no_token" };
+    }
+    if (state.fbSyncing) {
+      if (push) state.fbSyncPendingAgain = true;
+      return { ok: true, queued: true };
+    }
+    const repo = sanitizeRepoSlug(state.fbRepo) || DEFAULT_FB_REPO;
+    const apiUrl = `https://api.github.com/repos/${repo}/contents/${DEFAULT_FB_PATH}`;
+    const headers = {
+      Authorization: `Bearer ${state.fbToken}`,
+      Accept: "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28",
+    };
+
+    state.fbSyncing = true;
+    state.fbSyncError = "";
+    updateFeedbackUI();
+
+    try {
+      for (let attempt = 0; attempt < 2; attempt++) {
+        let remoteSha = null;
+        let remoteVotes = {};
+        let remoteMissing = false;
+
+        const getRes = await fetch(`${apiUrl}?t=${Date.now()}`, { headers, cache: "no-store" });
+        if (getRes.status === 404) {
+          remoteMissing = true;
+        } else if (getRes.status === 401 || getRes.status === 403) {
+          throw new Error(`HTTP ${getRes.status}（金鑰無效或缺少 ${repo} 的 Contents 讀寫權限）`);
+        } else if (!getRes.ok) {
+          throw new Error(`GET HTTP ${getRes.status}`);
+        } else {
+          const data = await getRes.json();
+          remoteSha = data.sha || null;
+          if (data.content) {
+            try {
+              const doc = JSON.parse(base64ToUtf8(data.content));
+              if (doc && typeof doc.votes === "object" && doc.votes) {
+                remoteVotes = doc.votes;
+              }
+            } catch {}
+          }
+        }
+
+        const { merged, changedRemote } = mergeVoteMaps(state.fbVotes, remoteVotes);
+        state.fbVotes = merged;
+        state.fbRemoteSha = remoteSha;
+        saveFeedbackLocal();
+
+        const shouldPut = remoteMissing || changedRemote || (push && state.fbDirty);
+        if (!shouldPut) {
+          state.fbDirty = false;
+          state.fbLastSync = getTaipeiIso();
+          saveFeedbackLocal();
+          break;
+        }
+
+        const nowIso = getTaipeiIso();
+        const payloadDoc = {
+          schema_version: 1,
+          updated_at: nowIso,
+          votes: merged,
+        };
+        const { up, down } = getActiveVoteCounts();
+        const putBody = {
+          message: `Update shadowing votes (up=${up}, down=${down}, ${nowIso})`,
+          content: utf8ToBase64(JSON.stringify(payloadDoc, null, 2) + "\n"),
+        };
+        if (remoteSha) putBody.sha = remoteSha;
+
+        const putRes = await fetch(apiUrl, {
+          method: "PUT",
+          headers: { ...headers, "Content-Type": "application/json" },
+          body: JSON.stringify(putBody),
+        });
+        if ((putRes.status === 409 || putRes.status === 422) && attempt === 0) {
+          continue;
+        }
+        if (putRes.status === 401 || putRes.status === 403) {
+          throw new Error(`HTTP ${putRes.status}（金鑰缺少 Contents: Read and write 寫入權限）`);
+        }
+        if (!putRes.ok) {
+          throw new Error(`PUT HTTP ${putRes.status}`);
+        }
+        const putData = await putRes.json();
+        state.fbRemoteSha = (putData.content && putData.content.sha) || state.fbRemoteSha;
+        state.fbDirty = false;
+        state.fbLastSync = nowIso;
+        saveFeedbackLocal();
+        break;
+      }
+      return { ok: true };
+    } catch (err) {
+      state.fbSyncError = (err && err.message) ? err.message : String(err);
+      if (interactive) {
+        showSimpleTray(`評價同步失敗：${state.fbSyncError}`, "err");
+      }
+      return { ok: false, error: state.fbSyncError };
+    } finally {
+      state.fbSyncing = false;
+      updateFeedbackUI();
+      renderDrawer();
+      if (state.fbSyncPendingAgain) {
+        state.fbSyncPendingAgain = false;
+        syncFeedbackWithGitHub({ push: true });
+      }
+    }
+  }
+
+  function scheduleFeedbackSync() {
+    if (!state.fbToken) return;
+    if (state.fbSyncTimer) clearTimeout(state.fbSyncTimer);
+    state.fbSyncTimer = setTimeout(() => {
+      state.fbSyncTimer = null;
+      syncFeedbackWithGitHub({ push: true });
+    }, 350);
+  }
+
+  function toggleCurrentVideoVote(direction) {
+    const v = currentVideo();
+    if (!v) return;
+    const prev = state.fbVotes[v.video_id];
+    const prevVote = (prev && (prev.vote === "up" || prev.vote === "down")) ? prev.vote : "none";
+    const nextVote = prevVote === direction ? "none" : direction;
+    const nowIso = getTaipeiIso();
+    state.fbVotes[v.video_id] = {
+      vote: nextVote,
+      updated_at: nowIso,
+      video_id: v.video_id,
+      url: `https://www.youtube.com/shorts/${v.video_id}`,
+      channel_id: v.channel_id || "",
+      channel_title: v.channel_title || "",
+      title: v.title || "",
+      edition_date: (state.dayData && state.dayData.date) || "",
+      list_mode: state.listMode,
+      top15_rank: v.top15_rank != null ? v.top15_rank : null,
+      source_type: v.source_type || "subscribed",
+      source_topic: v.source_topic || "",
+      duration_sec: v.duration_sec || 0,
+      conv_score: v.conv_score != null ? v.conv_score : null,
+    };
+    state.fbDirty = true;
+    state.fbSyncError = "";
+    saveFeedbackLocal();
+    updateFeedbackUI();
+    renderDrawer();
+    if (state.fbToken) {
+      scheduleFeedbackSync();
+    }
+  }
+
+  function openFeedbackSettingsPanel() {
+    openDrawer();
+    const panel = $("fb-panel");
+    panel.classList.add("open");
+    $("btn-toggle-fb-panel").textContent = "收合 ▴";
+    panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+
+  function exportVotesJson() {
+    const payload = {
+      schema_version: 1,
+      updated_at: getTaipeiIso(),
+      votes: state.fbVotes || {},
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2) + "\n"], { type: "application/json;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `shadowing_votes_${getTaipeiParts().dateFolder}.json`;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => { a.remove(); URL.revokeObjectURL(url); }, 1000);
+  }
+
+  async function copyPairingLink() {
+    const typedTok = $("fb-token-input").value.trim();
+    const tok = typedTok || state.fbToken;
+    const repo = sanitizeRepoSlug($("fb-repo-input").value) || state.fbRepo || DEFAULT_FB_REPO;
+    if (!tok) {
+      showSimpleTray("請先貼上 GitHub Fine-grained PAT 再複製手機配對連結", "err");
+      return;
+    }
+    const packed = toBase64Url(JSON.stringify({ token: tok, repo }));
+    const pairUrl = `${location.origin}${location.pathname}#pair_gh=${encodeURIComponent(packed)}`;
+    try {
+      await navigator.clipboard.writeText(pairUrl);
+      showSimpleTray("✓ 已複製手機配對連結（點開即自動存進手機本機並清除網址金鑰）", "ok");
+    } catch {
+      window.prompt("複製此連結傳給手機點開（開啟後會自動清除網址參數）：", pairUrl);
+    }
+  }
+
+  function replayCurrentVideo() {
+    cancelAllTimers();
+    const v = currentVideo();
+    if (!v) return;
+    state.sentIdx = 0;
+    state.lastShadowedIdx = -1;
+    state.seekLockUntilMs = Date.now() + 600;
+    setActiveSentenceUI(0, true);
+    if (state.player && typeof state.player.seekTo === "function") {
+      try {
+        const ps = typeof state.player.getPlayerState === "function" ? state.player.getPlayerState() : -1;
+        const ytStates = (typeof YT !== "undefined" && YT.PlayerState) ? YT.PlayerState : null;
+        if (ytStates && (ps === ytStates.ENDED || ps === ytStates.UNSTARTED)) {
+          state.player.loadVideoById({ videoId: v.video_id, startSeconds: 0 });
+        } else {
+          state.player.seekTo(0, true);
+          state.player.playVideo();
+        }
+        state.player.setPlaybackRate(state.rate);
+      } catch {
+        renderCurrentVideo(true);
+      }
+    } else {
+      renderCurrentVideo(true);
+    }
   }
 
   function asciiSlug(str, fallback) {
@@ -1673,6 +2180,7 @@
       }
     }
 
+    updateFeedbackUI();
     renderDrawer();
     const u = new URL(location.href);
     u.searchParams.set("list", state.listMode);
@@ -1744,10 +2252,14 @@
       const rs = (state.listMode === "top15" && v.top15_reason) ? v.top15_reason : v.conv_reason;
       const badgeTxt = (v.is_top15 || v.is_top10) ? "精選雙語生字" : "雙語生字";
       const discTag = String(v.source_type || "").startsWith("discovery") ? `<span style="color:#8af5b7;margin-left:4px">✨新發現</span>` : "";
+      const vRec = state.fbVotes[v.video_id];
+      const voteTag = vRec && vRec.vote === "up"
+        ? `<span class="vid-vote-tag up">👍</span>`
+        : (vRec && vRec.vote === "down" ? `<span class="vid-vote-tag down">👎</span>` : "");
       return `
         <button class="vid-item ${i === state.vidIdx ? "current" : ""}" data-vidx="${i}">
           <div class="vid-item-top">
-            <span>#${i + 1} · ${escapeHtml(v.channel_title)}${discTag}</span>
+            <span>#${i + 1} · ${escapeHtml(v.channel_title)}${discTag}${voteTag}</span>
             <span>${badgeTxt} · ${sc}/10</span>
           </div>
           <div class="vid-item-title">${escapeHtml(v.title)}</div>
@@ -1786,6 +2298,9 @@
   async function init() {
     try {
       loadRecPrefs();
+      loadFeedbackLocal();
+      const pairedNow = consumePairingHash();
+      updateFeedbackUI();
 
       const params = new URLSearchParams(location.search);
       const reqList = params.get("list");
@@ -1803,6 +2318,12 @@
       if (chosen) {
         sel.value = chosen;
         await loadDay(chosen);
+      }
+      if (pairedNow) {
+        const res = await syncFeedbackWithGitHub({ push: true, interactive: true });
+        if (res.ok) showSimpleTray(`✓ 評價同步配對成功！目標：${state.fbRepo}`, "ok");
+      } else if (state.fbToken) {
+        syncFeedbackWithGitHub({ push: state.fbDirty });
       }
       sel.addEventListener("change", () => {
         const u = new URL(location.href);
@@ -1827,8 +2348,69 @@
   $("btn-prev-vid").addEventListener("click", () => {
     if (state.vidIdx > 0) { state.vidIdx--; renderCurrentVideo(true); }
   });
+  $("btn-replay-vid").addEventListener("click", () => replayCurrentVideo());
   $("btn-next-vid").addEventListener("click", () => {
     if (state.vidIdx + 1 < state.videos.length) { state.vidIdx++; renderCurrentVideo(true); }
+  });
+  $("btn-vote-up").addEventListener("click", () => toggleCurrentVideoVote("up"));
+  $("btn-vote-down").addEventListener("click", () => toggleCurrentVideoVote("down"));
+  $("btn-vote-sync-pill").addEventListener("click", () => {
+    if (state.fbToken && (state.fbDirty || state.fbSyncError)) {
+      syncFeedbackWithGitHub({ push: true, interactive: true });
+    } else {
+      openFeedbackSettingsPanel();
+    }
+  });
+  $("btn-toggle-fb-panel").addEventListener("click", () => {
+    const panel = $("fb-panel");
+    const open = panel.classList.toggle("open");
+    $("btn-toggle-fb-panel").textContent = open ? "收合 ▴" : "設定 ▾";
+  });
+  $("btn-fb-save").addEventListener("click", async () => {
+    const repo = sanitizeRepoSlug($("fb-repo-input").value);
+    if (!repo) {
+      showSimpleTray("Repo 格式錯誤，請輸入 owner/repo（例如 r90941022/shadowing-feedback）", "err");
+      return;
+    }
+    const typedTok = $("fb-token-input").value.trim();
+    const tok = typedTok || state.fbToken;
+    if (!tok) {
+      showSimpleTray("請貼上 GitHub Fine-grained PAT", "err");
+      return;
+    }
+    state.fbRepo = repo;
+    state.fbToken = tok;
+    $("fb-token-input").value = "";
+    try {
+      localStorage.setItem(LS_FB_REPO, repo);
+      localStorage.setItem(LS_FB_TOKEN, tok);
+    } catch {}
+    const res = await syncFeedbackWithGitHub({ push: true, interactive: true });
+    if (res.ok) {
+      showSimpleTray(`✓ 評價同步設定完成！目標：${repo}`, "ok");
+    }
+  });
+  $("btn-fb-pair-link").addEventListener("click", () => copyPairingLink());
+  $("btn-fb-sync-now").addEventListener("click", async () => {
+    if (!state.fbToken) {
+      showSimpleTray("請先輸入並儲存 GitHub Fine-grained PAT", "err");
+      return;
+    }
+    const res = await syncFeedbackWithGitHub({ push: true, interactive: true });
+    if (res.ok) showSimpleTray("✓ 已與私人 GitHub Repo 完成雙向同步", "ok");
+  });
+  $("btn-fb-export").addEventListener("click", () => exportVotesJson());
+  $("btn-fb-clear").addEventListener("click", () => {
+    state.fbToken = "";
+    state.fbRemoteSha = null;
+    state.fbSyncError = "";
+    $("fb-token-input").value = "";
+    try { localStorage.removeItem(LS_FB_TOKEN); } catch {}
+    updateFeedbackUI();
+    showSimpleTray("已清除本機同步金鑰（本機評價紀錄已保留）", "");
+  });
+  window.addEventListener("online", () => {
+    if (state.fbToken && state.fbDirty) syncFeedbackWithGitHub({ push: true });
   });
   $("btn-shadow-mode").addEventListener("click", (e) => {
     state.autoShadow = !state.autoShadow;
