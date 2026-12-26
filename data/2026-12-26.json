@@ -1,0 +1,1825 @@
+{
+  "date": "2026-12-26",
+  "schema_version": 3,
+  "generated_at": "2026-12-26T15:02:40+08:00",
+  "video_count": 12,
+  "subscribed_count": 1,
+  "discovery_count": 11,
+  "top15_count": 12,
+  "top15_discovery_count": 11,
+  "top15_ids": [
+    "JGkklGtvC_k",
+    "gEf0tQR1rrk",
+    "uKsuxlgvNVY",
+    "kthcw9OFS3A",
+    "MsMvXGL_qhY",
+    "aoD7GYoq9fg",
+    "u35FiUn-9_w",
+    "45cEHsC4QhY",
+    "CgpsAooP8ik",
+    "yAnyIeQHOQc",
+    "OpBStXoRBHw",
+    "wTeihbVcnTs"
+  ],
+  "top15_mode": "devin:gemini-4-neon-xhigh",
+  "bilingual_count": 12,
+  "top15_enriched_count": 12,
+  "manual_sub_count": 0,
+  "whisper_sub_count": 12,
+  "enrich_mode": "devin:gemini-4-neon-xhigh",
+  "translate_mode": "skipped",
+  "videos": [
+    {
+      "rank": 1,
+      "video_id": "JGkklGtvC_k",
+      "channel_id": "UC3zSaHcwGJEMrcJ5coYkdyA",
+      "channel_title": "The Clip Diary",
+      "title": "Try This 5-Minute Speaking Exercise | Vinh Giang & Raj Shamani #Shorts",
+      "duration_sec": 44,
+      "published": "2026-12-19T07:00:23Z",
+      "source_type": "discovery_search",
+      "source_topic": "english_story",
+      "conv_score": 9.5,
+      "conv_reason": "高階口語｜五分鐘表達自我訓練法",
+      "is_top15": true,
+      "is_top10": true,
+      "top15_rank": 1,
+      "top15_score": 9.7,
+      "top15_reason": "演說教練訪談，分享五分鐘口說練習法且語流自然",
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 7.76,
+          "en": "What is one tactic or one skill that someone who's trying to learn English should know so that they can learn faster?",
+          "zh": "對於正在學英文的人來說，有沒有一個最該掌握的具體技巧或能力，能讓他們學得更快？",
+          "vocab": "TAC-tic (n.) 具體技巧、戰術"
+        },
+        {
+          "start": 7.78,
+          "end": 13.32,
+          "en": "You need to see yourself speak. You have to record a video of yourself speaking for five minutes.",
+          "zh": "你需要親眼看到自己說話的樣子。你得錄一段自己連續講五分鐘的影片。",
+          "vocab": ""
+        },
+        {
+          "start": 13.72,
+          "end": 18.58,
+          "en": "You're not allowed to plan this speech. I don't want 10 takes. I want the first one.",
+          "zh": "這段演講不能事先打草稿。我不要你重錄十次，我要的就是第一次那版。",
+          "vocab": "TAKE (n.) 錄製次數、一鏡"
+        },
+        {
+          "start": 19.02,
+          "end": 23.96,
+          "en": "Leave it for 24 hours because if you watch it straight away, you're going to get really self-conscious.",
+          "zh": "先放著 24 小時再看，因為如果你馬上回放，你會覺得渾身不自在、過度在意自己的表現。",
+          "vocab": "straight a-WAY (adv.) 立刻、馬上；self-CON-scious (adj.) 不自在、自我意識過強"
+        },
+        {
+          "start": 24.08,
+          "end": 28.28,
+          "en": "So you turn up the sound and then you press play, turn the phone over, and just listen.",
+          "zh": "接著把音量調大、按下播放，再把手機反蓋過來，單純用聽的。",
+          "vocab": "turn O-ver (phr. v.) 翻面、反蓋過來"
+        },
+        {
+          "start": 28.28,
+          "end": 31.48,
+          "en": "What do you like? What do you not like?",
+          "zh": "你喜歡哪些部分？又不喜歡哪些部分？",
+          "vocab": ""
+        },
+        {
+          "start": 31.82,
+          "end": 36.38,
+          "en": "Now put the phone on mute and press play and just watch yourself.",
+          "zh": "接下來把手機調成靜音，再按播放，這次只看畫面裡的自己。",
+          "vocab": "put ... on MUTE (phr.) 把⋯⋯調成靜音"
+        },
+        {
+          "start": 36.5,
+          "end": 38.98,
+          "en": "And now as you look at yourself, what are you doing with your hands?",
+          "zh": "現在看著畫面裡的自己，你的雙手都在做些什麼動作？",
+          "vocab": ""
+        },
+        {
+          "start": 39.12,
+          "end": 43.2,
+          "en": "What are you doing with your face? And be really transparent and just write it down.",
+          "zh": "你的臉部表情又是什麼樣子？務必對自己完全坦誠，把它們如實寫下來。",
+          "vocab": "trans-PAR-ent (adj.) 坦誠直白、不掩飾的"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "tactic",
+          "pos": "n.",
+          "zh": "具體技巧、實作戰術",
+          "note": "重音 TAC-tic｜比平淡的 method/way 更強調「可立刻執行的具體招數」，常與宏觀的 strategy 形成對比。Example: Let's align on the strategy first, then decide which tactics to run this quarter."
+        },
+        {
+          "word": "take",
+          "pos": "n.",
+          "zh": "（錄影、錄音的）一次嘗試、一鏡",
+          "note": "比 attempt 或 recording try 更道地，也常搭配 in one take（一鏡到底）。Example: We nailed the keynote demo video in a single take."
+        },
+        {
+          "word": "straight away",
+          "pos": "adv.",
+          "zh": "立刻、馬上",
+          "note": "重音 straight a-WAY｜比教科書式的 immediately 更自然口語，在英澳及國際商務場合非常高頻。Example: Don't send the follow-up email straight away—sleep on it and review it tomorrow."
+        },
+        {
+          "word": "self-conscious",
+          "pos": "adj.",
+          "zh": "不自在、過度在意他人眼光／自我意識過強",
+          "note": "重音 self-CON-scious｜比 shy 或 nervous 更精準，專指「因過度關注自身表現而顯得拘謹、綁手綁腳」。Example: Most non-native speakers get self-conscious about their accent, even when their message is crystal clear."
+        },
+        {
+          "word": "put ... on mute",
+          "pos": "phr.",
+          "zh": "把⋯⋯調成靜音",
+          "note": "比 make it silent 更道地，線上會議與日常操作必備搭配詞。Example: Could everyone put themselves on mute while we walk through the demo?"
+        },
+        {
+          "word": "transparent",
+          "pos": "adj.",
+          "zh": "坦誠的、不掩飾的、公開透明的",
+          "note": "重音 trans-PAR-ent｜職場高階口語升級版，取代籠統的 honest，強調「如實呈現、不藏私、不粉飾」。Example: Let's be completely transparent with the board about the schedule risks."
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "I don't want [X]. I want [Y].",
+          "zh": "我不要⋯⋯，我要的是⋯⋯。",
+          "usage": "用短句對比直接定調高標準或排除干擾，例如：I don't want a 40-slide deck. I want a one-page decision memo."
+        },
+        {
+          "phrase": "Leave it for [time] because if you [X] straight away, you're going to [Y].",
+          "zh": "先放個⋯⋯時間，因為如果你馬上⋯⋯，你就會⋯⋯。",
+          "usage": "建議團隊先沉澱、拉開視角再做覆盤，語氣自然且具說服力。"
+        },
+        {
+          "phrase": "Be really transparent and just [action].",
+          "zh": "就坦誠一點，直接⋯⋯吧。",
+          "usage": "在 1-on-1 或覆盤會議中鼓勵對方說真話、誠實檢視問題時非常好用。"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "video_id": "gEf0tQR1rrk",
+      "channel_id": "UC2yiBOsdSPwUhCWLsX-_d_A",
+      "channel_title": "MindCut Pulse",
+      "title": "Ex-Google Exec: We're handing over superintelligence #shorts",
+      "duration_sec": 39,
+      "published": "2026-12-23T06:41:10Z",
+      "source_type": "discovery_search",
+      "source_topic": "tech_ai",
+      "conv_score": 9.0,
+      "conv_reason": "高管訪談｜前Google高層談AI風險",
+      "is_top15": true,
+      "is_top10": true,
+      "top15_rank": 2,
+      "top15_score": 9.4,
+      "top15_reason": "前谷歌高管談AI反思，高階敘事流暢自然",
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 7.28,
+          "en": "We were genuinely handing over the reins of superintelligence to another being, right?",
+          "zh": "我們當時是真的在把超級智慧的主導權，交到另一個存在的手上，對吧？",
+          "vocab": "GEN-u-ine-ly (adv.) 真心地、確實地；hand O-ver the REINS (phr.) 交出主導權；su-per-in-TEL-li-gence (n.) 超級智慧；BE-ing (n.) 存在、智慧體"
+        },
+        {
+          "start": 7.5,
+          "end": 10.08,
+          "en": "And when you get faced with that,",
+          "zh": "而當你被迫直面那個現實時，",
+          "vocab": "get FACED with (phr.) 被迫面對、直面"
+        },
+        {
+          "start": 10.08,
+          "end": 14.93,
+          "en": "you start to suddenly realize something that we at Google found very difficult to realize,",
+          "zh": "你會突然開始意識到一件我們當年在 Google 很難看清的事，",
+          "vocab": ""
+        },
+        {
+          "start": 14.93,
+          "end": 19.22,
+          "en": "which was that everyone I knew at Google till then",
+          "zh": "那就是在那之前，我在 Google 認識的每個人，",
+          "vocab": ""
+        },
+        {
+          "start": 19.22,
+          "end": 23.65,
+          "en": "was believing that we were making the world a better place.",
+          "zh": "都深信我們正在讓世界變得更美好。",
+          "vocab": ""
+        },
+        {
+          "start": 23.65,
+          "end": 27.56,
+          "en": "And we were. We genuinely were doing amazing things for the world.",
+          "zh": "我們也確實如此。我們真的為這個世界做了許多了不起的事。",
+          "vocab": "GEN-u-ine-ly (adv.) 真心誠意地、確實地"
+        },
+        {
+          "start": 27.56,
+          "end": 32.8,
+          "en": "But then suddenly, there is a moment where you recognize that—",
+          "zh": "但接著突然會有那麼一刻，你會猛然看清——",
+          "vocab": "REC-og-nize (v.) 看清、體認到"
+        },
+        {
+          "start": 33.74,
+          "end": 38.18,
+          "en": "maybe the world will not use what you're making the way you want it to be used.",
+          "zh": "這個世界或許並不會照你所期望的方式，去使用你打造的東西。",
+          "vocab": ""
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "genuinely",
+          "pos": "adv.",
+          "zh": "真心地、貨真價實地、確實地",
+          "note": "重音 GEN-u-ine-ly｜比用爛的 really 或 truly 更有誠意與分量，能展現高管表態時的真誠與篤定。Example: I genuinely believe this architecture gives us a two-year lead."
+        },
+        {
+          "word": "hand over the reins",
+          "pos": "phr.",
+          "zh": "交出主導權、把掌控權移交出去",
+          "note": "重音 hand O-ver the REINS｜源自馬車「韁繩（reins）」，比平鋪直敘的 give up control 更有畫面感，常用於接班、授權或 AI 自治討論。Example: Before we hand over the reins to autonomous agents, we need airtight guardrails."
+        },
+        {
+          "word": "superintelligence",
+          "pos": "n.",
+          "zh": "超級智慧（超越人類認知極限的 AI）",
+          "note": "重音 su-per-in-TEL-li-gence｜AI 戰略與高階科技對話的核心術語，重音落在 TEL 上。Example: The real debate isn't just about building superintelligence, but aligning it with human values."
+        },
+        {
+          "word": "being",
+          "pos": "n.",
+          "zh": "存在、生命體、智慧體",
+          "note": "重音 BE-ing｜在 AI 與科技倫理語境中，比 machine 或 system 更強調「具備自主意識與主體性的他者」。Example: Treating an autonomous model like a mere tool misses the risk if it begins acting like an independent being."
+        },
+        {
+          "word": "be faced with",
+          "pos": "phr.",
+          "zh": "面臨、被迫直面（某種現實或難題）",
+          "note": "比單純的 face 更帶出「情勢所逼、無從迴避」的張力，口語也常說 get faced with。Example: When we're faced with flat budgets, prioritization becomes everything."
+        },
+        {
+          "word": "recognize",
+          "pos": "v.",
+          "zh": "體認到、看清、正視",
+          "note": "重音 REC-og-nize｜比 know 或 see 更具反思與覺察感，適合在會議中承認組織盲點或局勢轉變。Example: We have to recognize that customers won't adopt the platform the way we originally envisioned."
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "When you get faced with that, you start to realize something that [group] found very difficult to realize...",
+          "zh": "當你被迫直面那個現實，你會開始意識到一件（我們過去）很難看清的事⋯⋯",
+          "usage": "適合在覆盤、轉型或策略反思時，不帶指責地引出整個組織過去的盲點。"
+        },
+        {
+          "phrase": "And we were. We genuinely were [doing X]. But then suddenly, there is a moment where you recognize that...",
+          "zh": "我們確實如此，我們真的在做⋯⋯。但突然會有那麼一刻，你會看清⋯⋯",
+          "usage": "「先肯定過去的善意與成果，再優雅轉折到新現實」的高階敘事框架，能大幅降低聽眾的防衛心。"
+        },
+        {
+          "phrase": "Maybe [X] will not use what you're making the way you want it to be used.",
+          "zh": "也許外界並不會照你所期望的方式，去使用你打造的東西。",
+          "usage": "討論產品誤用、AI 安全護欄，或使用者行為與設計初衷落差時的精準句型。"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "video_id": "kthcw9OFS3A",
+      "channel_id": "UCamLstJyCa-t5gfZegxsFMw",
+      "channel_title": "Colin and Samir",
+      "title": "Zach King's 6 Second Rule",
+      "duration_sec": 42,
+      "published": "2026-12-24T20:27:01+00:00",
+      "source_type": "discovery_pool",
+      "source_topic": "creator_biz",
+      "conv_score": 8.5,
+      "conv_reason": "訪談對談｜六秒吸引注意的敘事法",
+      "is_top15": true,
+      "is_top10": true,
+      "top15_rank": 4,
+      "top15_score": 9.1,
+      "top15_reason": "創作者對談談限制與創意，口語連貫節奏佳",
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.96,
+          "en": "What's amazing about Vine, six seconds filmed in-app is an unbelievable constraint.",
+          "zh": "Vine 最驚人的地方在於，只能在 App 裡拍六秒鐘，這真是不可思議的限制條件。",
+          "vocab": "IN-app (adj.) 應用程式內建的；con-STRAINT (n.) 限制條件、約束框架"
+        },
+        {
+          "start": 6.12,
+          "end": 8.12,
+          "en": "Yes. Oh, I love constraints.",
+          "zh": "沒錯。喔，我超愛有限制條件。",
+          "vocab": "con-STRAINT (n.) 策略性的限制與護欄"
+        },
+        {
+          "start": 8.12,
+          "end": 12.78,
+          "en": "But Instagram Video came out and they were kind of trying to pull creators saying, \"You have 15 seconds over here.\"",
+          "zh": "但後來 Instagram 影片功能推出，他們有點想把創作者拉過去，喊出「我們這邊有 15 秒可以用」。",
+          "vocab": "PULL [creators] (v.) 拉攏、挖角吸引（創作者或客戶轉移）"
+        },
+        {
+          "start": 12.78,
+          "end": 17.44,
+          "en": "A bunch of us jumped over there and the videos didn't do as well because we had the extra time.",
+          "zh": "我們一群人跳槽過去，結果影片表現反而沒那麼好，正因為多了那些額外的時間。",
+          "vocab": "JUMP o-ver (phr.) 轉移陣地、跳槽到新平台"
+        },
+        {
+          "start": 17.5,
+          "end": 18.76,
+          "en": "Maybe eight seconds would have been great.",
+          "zh": "也許八秒鐘會剛剛好。",
+          "vocab": ""
+        },
+        {
+          "start": 18.76,
+          "end": 22.71,
+          "en": "And that's what we ended up doing, was going back to the six-second rule for me and my team.",
+          "zh": "所以我們最後實際做的，就是讓我跟團隊回歸這套「六秒原則」。",
+          "vocab": "end UP DO-ing (phr.) 經過試錯後最終決定做某事"
+        },
+        {
+          "start": 22.71,
+          "end": 24.98,
+          "en": "And then you had to earn each second of that video.",
+          "zh": "這麼一來，影片裡的每一秒你都得憑實力掙來。",
+          "vocab": "EARN each SEC-ond (phr.) 讓每一秒都憑內容站得住腳"
+        },
+        {
+          "start": 25.06,
+          "end": 29.78,
+          "en": "Why was the joke going to be funnier or get that many more shares because it was one or two seconds longer?",
+          "zh": "這個笑點憑什麼只因為拉長了一兩秒鐘，就會變得更好笑，或者多出那麼多轉發分享？",
+          "vocab": "THAT ma-ny MORE (phr.) 多出那麼多（用來質疑邊際效益不成比例）"
+        },
+        {
+          "start": 29.94,
+          "end": 33.04,
+          "en": "Then they launched 30 seconds and eventually a minute. Same problem.",
+          "zh": "後來他們又推出 30 秒，最後開放到一分鐘。還是老問題。",
+          "vocab": ""
+        },
+        {
+          "start": 33.04,
+          "end": 36.48,
+          "en": "We were like, \"Oh, let's just make a 30-second video.\" Same thing.",
+          "zh": "我們當時想說：「喔，那不然就來拍支 30 秒影片吧。」結果一模一樣。",
+          "vocab": ""
+        },
+        {
+          "start": 36.48,
+          "end": 41.06,
+          "en": "They kind of failed out the gate because we just had this playground that wasn't focused.",
+          "zh": "那些影片幾乎一開局就失利，因為我們手上的只是個缺乏聚焦的遊樂場。",
+          "vocab": "fail OUT (of) the GATE (phr.) 一開局就失利、剛推出就碰壁；un-FO-cused PLAY-ground (phr.) 缺乏邊界與焦點的實驗場"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "in-app",
+          "pos": "adj.",
+          "zh": "應用程式內建的",
+          "note": "Concise product/tech modifier replacing wordy 'inside the mobile application'. Example: \"Moving checkout in-app cut drop-off by nearly a third.\""
+        },
+        {
+          "word": "constraint",
+          "pos": "n.",
+          "zh": "限制條件、約束框架",
+          "note": "重音 con-STRAINT｜Upgrades flat 'limit' or 'rule'; frames limitations as strategic guardrails that spark focus. Example: \"Tight latency constraints forced our team to rethink the whole pipeline.\""
+        },
+        {
+          "word": "pull [creators / accounts]",
+          "pos": "v.",
+          "zh": "拉攏、挖角吸引（轉移平台）",
+          "note": "Punchy competitive-strategy verb replacing stiff 'attract away from competitors'. Example: \"Rivals are using aggressive pricing to pull mid-market accounts away from us.\""
+        },
+        {
+          "word": "jump over",
+          "pos": "phr.",
+          "zh": "跳槽過去、轉移平台",
+          "note": "重音 JUMP o-ver｜Idiomatic spoken upgrade over formal 'migrate to a competing platform' when describing rapid ecosystem shifts. Example: \"Developers won't jump over unless the tooling feels noticeably faster.\""
+        },
+        {
+          "word": "end up doing",
+          "pos": "phr.",
+          "zh": "最後變成、結果決定做某事",
+          "note": "重音 end UP DO-ing｜Fluid spoken upgrade over 'finally decided to do' when recounting real-world iteration. Example: \"After testing three designs, we ended up shipping the simplest one.\""
+        },
+        {
+          "word": "earn each second",
+          "pos": "phr.",
+          "zh": "讓每一秒都憑實力站得住腳",
+          "note": "重音 EARN each SEC-ond｜Memorable metaphor upgrading 'justify the length'; transfers easily to decks and specs ('earn its place'). Example: \"In a board deck, every single slide has to earn its place.\""
+        },
+        {
+          "word": "that many more",
+          "pos": "phr.",
+          "zh": "多出那麼多（強調誇張差距）",
+          "note": "重音 THAT ma-ny MORE｜Sharp native emphatic quantifier for challenging questionable marginal ROI or feature bloat. Example: \"Are we really going to close that many more enterprise deals by adding one extra integration?\""
+        },
+        {
+          "word": "fail out of the gate",
+          "pos": "phr.",
+          "zh": "一開局就失利、剛推出就碰壁",
+          "note": "Horse-racing idiom replacing flat 'fail at the beginning' (often shortened in speech to 'out the gate'). Example: \"Without clear positioning, the campaign failed right out of the gate.\""
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "What's amazing about [X] is...",
+          "zh": "「[X] 最讓人驚豔的地方在於⋯⋯」",
+          "usage": "開場破題或稱讚某個產品設計、商業機制時使用，語氣熱情又有重點，能迅速抓住聽眾注意力。"
+        },
+        {
+          "phrase": "That's what we ended up doing, was [V-ing]...",
+          "zh": "「我們最後實際採取的做法，就是⋯⋯」",
+          "usage": "美式高階主管復盤常見的口語強調結構，用來交代經過試錯後最終拍板的務實策略。"
+        },
+        {
+          "phrase": "Why was [X] going to be [better] because [minor change]?",
+          "zh": "「憑什麼只因為 [小改動]，[X] 就會更 [好]？」",
+          "usage": "犀利的反問句框架，適合在產品評審或需求會議中挑戰過度設計或無效的規格膨脹（scope creep）。"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "video_id": "u35FiUn-9_w",
+      "channel_id": "UCGcjsZlzXFi-x4lMXVpoLYg",
+      "channel_title": "Mind Unfiltered",
+      "title": "The Question That Made Sonia Shenoy Rethink Conventional Wisdom",
+      "duration_sec": 32,
+      "published": "2026-12-23T19:12:25Z",
+      "source_type": "discovery_search",
+      "source_topic": "negotiation",
+      "conv_score": 8.5,
+      "conv_reason": "思維訪談｜第一性原理與決策反思",
+      "is_top15": true,
+      "is_top10": true,
+      "top15_rank": 7,
+      "top15_score": 8.6,
+      "top15_reason": "第一性原理訪談對話，富含商業與思維表達",
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 8.48,
+          "en": "You know, my biggest takeaway, I think, from this interaction is how you think very differently from a lot of conventional wisdom, right?",
+          "zh": "你知道嗎，我覺得這次對談給我最大的收穫，就是你的思考方式跟許多傳統既定觀念截然不同，對吧？",
+          "vocab": "TAKE-a-way (n.) 核心收穫；in-ter-AC-tion (n.) 交流、對談；con-VEN-tion-al WIS-dom (n.) 傳統共識、主流既定觀念"
+        },
+        {
+          "start": 8.5,
+          "end": 12.46,
+          "en": "And that's something I really enjoy, because I feel like, like you said, right?",
+          "zh": "這點我真的非常欣賞，因為我覺得就像你剛剛說的，對吧？",
+          "vocab": ""
+        },
+        {
+          "start": 12.46,
+          "end": 15.48,
+          "en": "Whether it is system thinking, whether it's first-principle thinking.",
+          "zh": "不論是系統性思維，還是第一性原理思維。",
+          "vocab": "SYS-tems THINK-ing (n.) 系統性思維（講者口語用單數 system，美式商務多作 systems thinking）；FIRST-PRIN-ci-ples THINK-ing (n.) 第一性原理思維"
+        },
+        {
+          "start": 15.58,
+          "end": 19.2,
+          "en": "And first-principle thinking is actually a concept I learned from Mr. Nandan Nilekani.",
+          "zh": "其實第一性原理思維，是我從 Nandan Nilekani 先生那裡學到的思維框架。",
+          "vocab": ""
+        },
+        {
+          "start": 19.24,
+          "end": 23.8,
+          "en": "I had a conversation with him once where he introduced this concept to me of first-principle thinking.",
+          "zh": "我有一次跟他對談時，他向我引介了第一性原理思維這個觀念。",
+          "vocab": "in-tro-DUCE a CON-cept to sb. (phr.) 向某人引介、啟發某個觀念"
+        },
+        {
+          "start": 23.84,
+          "end": 26.18,
+          "en": "And not too many people are even aware about it.",
+          "zh": "而且其實並沒有多少人真正了解這個概念。",
+          "vocab": "be a-WARE of (phr.) 意識到、熟悉（口語偶見 aware about，正式簡報與商務英語務必用 aware of）"
+        },
+        {
+          "start": 26.18,
+          "end": 31.24,
+          "en": "So I'm so glad that I had this chat with you because, you know, I got to learn a little bit more about that.",
+          "zh": "所以我真的很開心能跟你進行這場對談，因為你知道，這讓我有機會對這件事有更深一層的認識。",
+          "vocab": "GET to (+ V) (phr.) 有幸、得以（帶有珍惜或感謝語氣）"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "biggest takeaway",
+          "pos": "n.",
+          "zh": "最大的收穫、核心重點",
+          "note": "重音 BIG-gest TAKE-a-way｜比教科書式的 'the most important thing I learned' 更精煉道地，高階會議或訪談收斂結論時極常用。Ex: My biggest takeaway from the Q3 review is that we need faster enterprise onboarding."
+        },
+        {
+          "word": "interaction",
+          "pos": "n.",
+          "zh": "交流、互動、對談",
+          "note": "重音 in-ter-AC-tion｜涵蓋面比 'meeting' 或 'talk' 更廣且顯得沉穩，常用於回顧客戶接觸點或高層一對一交流。Ex: Every interaction with enterprise buyers reinforces why reliability matters most."
+        },
+        {
+          "word": "conventional wisdom",
+          "pos": "n.",
+          "zh": "傳統共識、主流既定看法",
+          "note": "重音 con-VEN-tion-al WIS-dom｜取代平淡的 'what most people usually think'，主管提出逆向策略或挑戰產業慣例時必備。Ex: We challenged conventional wisdom by shipping a smaller, lower-latency model first."
+        },
+        {
+          "word": "first-principles thinking",
+          "pos": "n.",
+          "zh": "第一性原理思維",
+          "note": "重音 FIRST-PRIN-ci-ples THINK-ing｜矽谷與策略討論高頻詞（講者口語用單數 first-principle，書面與美式簡報多用複數 principles），指剝除表層慣例、回到最根本假設重新推導。Ex: Let's apply first-principles thinking to our inference cost structure."
+        },
+        {
+          "word": "systems thinking",
+          "pos": "n.",
+          "zh": "系統性思維",
+          "note": "重音 SYS-tems THINK-ing｜比 'looking at the big picture' 更具工程與架構深度，強調各元件之間的連鎖影響與動態平衡。Ex: Scaling an AI platform requires systems thinking, not isolated micro-optimizations."
+        },
+        {
+          "word": "get to (+ V)",
+          "pos": "phr.",
+          "zh": "有機會、得以（帶感激或慶幸語氣）",
+          "note": "重音 GET to｜比制式的 'have the opportunity to' 更自然溫暖，能在商務社交中展現真誠的感謝與投入感。Ex: I'm thrilled I got to collaborate with your architecture team on this launch."
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "My biggest takeaway from [this interaction/session] is how [X]...",
+          "zh": "我從這場交流中最大的收穫，就是 [X] 如何……",
+          "usage": "用於高層一對一對談、Podcast 訪談或重要會議尾聲，精準收斂重點並肯定對方觀點。"
+        },
+        {
+          "phrase": "Whether it's [A], whether it's [B]...",
+          "zh": "無論是 [A]，還是 [B]……",
+          "usage": "用重複的平行句型強化語氣與節奏感，適合列舉兩大策略支柱或思考框架。"
+        },
+        {
+          "phrase": "I'm so glad I had this chat with you because I got to...",
+          "zh": "很開心能跟你聊這一場，讓我有機會……",
+          "usage": "自然且高情商的會議收尾句，同時傳達溫度、肯定與專業感。"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "video_id": "aoD7GYoq9fg",
+      "channel_id": "UCJhvq01RcIol-uhwaRiMYfA",
+      "channel_title": "Clip Haven",
+      "title": "Why this founder call AI safety filters rudimentary?",
+      "duration_sec": 44,
+      "published": "2026-12-21T21:19:19Z",
+      "source_type": "discovery_search",
+      "source_topic": "tech_ai",
+      "conv_score": 8.5,
+      "conv_reason": "創辦人訪談｜探討AI安全機制侷限",
+      "is_top15": true,
+      "is_top10": true,
+      "top15_rank": 6,
+      "top15_score": 8.7,
+      "top15_reason": "AI安全機制對談，呈現真實自然科技訪談語感",
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 7.36,
+          "en": "I would say, framework-wise, this is something that I would like to be—to really be at the frontier on.",
+          "zh": "就安全框架這塊來說，這正是我希望能真正走在最前線的領域。",
+          "vocab": "-wise (suffix) 就⋯⋯方面而言；at the fron-TIER (phr.) 處於最前線、引領尖端"
+        },
+        {
+          "start": 7.56,
+          "end": 13.26,
+          "en": "Which is, I think some of these frameworks that exist for existing AI systems today are very rudimentary,",
+          "zh": "也就是說，我認為現在既有 AI 系統所採用的部分安全框架其實非常陽春，",
+          "vocab": "ru-di-MEN-ta-ry (adj.) 陽春的、原始粗糙的"
+        },
+        {
+          "start": 13.26,
+          "end": 16.12,
+          "en": "or very, like, you can tell it's, like, very classifier-based.",
+          "zh": "或者說，你一用就感覺得出來，它高度依賴機械式的分類器在過濾。",
+          "vocab": "you can TELL (phr.) 你明顯看得出來；CLAS-si-fi-er-based (adj.) 基於分類器的"
+        },
+        {
+          "start": 16.26,
+          "end": 22.47,
+          "en": "It's if there's mention of a single keyword, let's block the entire session and then, you know, flag it to the user.",
+          "zh": "邏輯就是只要對話裡提到單一敏感關鍵字，二話不說直接封鎖整個對話階段，然後向使用者跳出違規警示。",
+          "vocab": "MEN-tion of (phr.) 提及、出現某字眼；FLAG [it] to (phr.) 標記警示、向⋯⋯回報風險"
+        },
+        {
+          "start": 22.47,
+          "end": 24.38,
+          "en": "And there's, you know, I don't know if you run into this.",
+          "zh": "而且，不知道你平常有沒有遇過這種情況。",
+          "vocab": "run IN-to (phr.) 遇上、碰到（棘手狀況或邊緣案例）"
+        },
+        {
+          "start": 24.38,
+          "end": 30.5,
+          "en": "You're chatting about something that may mention a certain keyword that sounds like it was in a blocked list,",
+          "zh": "你正在聊某件事，內容剛好帶到某個聽起來像是被列在黑名單裡的關鍵字，",
+          "vocab": "BLOCKED list (n.) 封鎖清單、敏感詞黑名單"
+        },
+        {
+          "start": 30.54,
+          "end": 36.24,
+          "en": "but the intention or the activity that you're working on is not that. It's well-meaning.",
+          "zh": "但你的真實意圖或正在處理的事情完全不是那回事，明明是出於善意的。",
+          "vocab": "well-MEAN-ing (adj.) 出於善意的、無惡意的"
+        },
+        {
+          "start": 36.26,
+          "end": 43.6,
+          "en": "I think it comes back down to the discretion of the agent from the framework that it's trying to operate within.",
+          "zh": "我認為這歸根究柢，還是取決於 AI 代理人在它所處的安全框架內，能發揮多少自主判斷力。",
+          "vocab": "come back DOWN to (phr.) 歸根究柢在於；dis-CRE-tion (n.) 裁量權、自主判斷力；O-pe-rate with-IN (phr.) 在⋯⋯框架／邊界內運作"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "at the frontier",
+          "pos": "phr.",
+          "zh": "處於最前線、引領尖端領域",
+          "note": "重音 at the fron-TIER｜High-status tech/exec upgrade over 'at the top' or 'very advanced' for cutting-edge R&D. Example: \"Our lab aims to stay at the frontier of reasoning and agent safety.\""
+        },
+        {
+          "word": "rudimentary",
+          "pos": "adj.",
+          "zh": "陽春的、原始粗糙的",
+          "note": "重音 ru-di-MEN-ta-ry｜Sharp C1/C2 upgrade over 'very basic' when diagnosing immature tools, filters, or processes. Example: \"Our current attribution model is pretty rudimentary compared to what finance needs.\""
+        },
+        {
+          "word": "classifier-based",
+          "pos": "adj.",
+          "zh": "基於分類器的（機械式判定）",
+          "note": "重音 CLAS-si-fi-er-based｜Concise AI/ML executive compound adjective contrasting rigid label filters with contextual reasoning. Example: \"Purely classifier-based moderation triggers way too many false positives.\""
+        },
+        {
+          "word": "flag [it] to [someone]",
+          "pos": "phr.",
+          "zh": "標記警示、主動向⋯⋯回報風險",
+          "note": "Essential corporate verb upgrading wordy 'point out a potential issue to someone'. Example: \"I want to flag a dependency risk to leadership before we lock the Q3 roadmap.\""
+        },
+        {
+          "word": "run into",
+          "pos": "phr.",
+          "zh": "遇上、碰到（棘手狀況或邊緣案例）",
+          "note": "重音 run IN-to｜Natural spoken upgrade over formal 'encounter' when discussing friction, edge cases, or bugs. Example: \"Enterprise customers keep running into permission errors during SSO setup.\""
+        },
+        {
+          "word": "well-meaning",
+          "pos": "adj.",
+          "zh": "出於善意的、無惡意的",
+          "note": "重音 well-MEAN-ing｜Nuanced adjective replacing 'having good intentions'; great for safety, policy, and org feedback. Example: \"Overly strict guardrails end up punishing well-meaning power users.\""
+        },
+        {
+          "word": "come back down to",
+          "pos": "phr.",
+          "zh": "歸根究柢在於、最終取決於",
+          "note": "Emphatic executive synthesis phrase replacing 'finally depends on' when distilling a debate to its core driver. Example: \"At the end of the day, enterprise retention comes back down to time-to-value.\""
+        },
+        {
+          "word": "discretion",
+          "pos": "n.",
+          "zh": "裁量權、自主判斷力",
+          "note": "重音 dis-CRE-tion｜Sophisticated C1/C2 noun upgrading 'judgment' or 'freedom to choose' for delegation and AI autonomy. Example: \"We should empower frontline leads with more discretion within clear guardrails.\""
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "I would say, [topic]-wise, this is something I'd really like to be at the frontier on.",
+          "zh": "「就［某主題］而言，這正是我希望能真正走在最前線的領域。」",
+          "usage": "用名詞加 `-wise` 俐落切換討論維度，再自然表達策略企圖心，非常適合高階訪談與技術願景溝通。"
+        },
+        {
+          "phrase": "I don't know if you run into this, [relatable pain point]...",
+          "zh": "「不知道你平常有沒有遇過這種情況，就是［具體痛點］⋯⋯」",
+          "usage": "高情商的共鳴開場白，適合用來引出客戶痛點或產品缺陷，不帶說教感卻極具說服力。"
+        },
+        {
+          "phrase": "I think it comes back down to [X] within [Y].",
+          "zh": "「我認為歸根究柢，還是取決於在［Y 框架］下的［X 核心要素］。」",
+          "usage": "強而有力的收斂總結句型，適合在複雜的技術或管理辯論尾聲，把團隊焦點拉回根本原則。"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "video_id": "CgpsAooP8ik",
+      "channel_id": "UCk2U-Oqn7RXf-ydPqfSxG5g",
+      "channel_title": "Mel Robbins",
+      "title": "If You Had a Difficult Year, Watch This | Mel Robbins #shorts",
+      "duration_sec": 44,
+      "published": "2026-12-25T16:00:29+00:00",
+      "source_type": "subscribed",
+      "source_topic": "",
+      "conv_score": 8.0,
+      "conv_reason": "自然口語｜逆境反思與心態調整",
+      "is_top15": true,
+      "is_top10": true,
+      "top15_rank": 9,
+      "top15_score": 8.1,
+      "top15_reason": "溫和闡述低潮與改變，表達真誠但近七日常出現",
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 7.0,
+          "en": "What's your message to someone who had an incredibly difficult year in 2026?",
+          "zh": "對於在 2026 年過得無比艱難的人，你想對他們說些什麼？",
+          "vocab": "in-CRED-i-bly (adv.) 極其、無比"
+        },
+        {
+          "start": 7.18,
+          "end": 9.88,
+          "en": "Often when we're in the midst of a hard time,",
+          "zh": "很多時候，當我們正深陷低潮期，",
+          "vocab": "in the MIDST of (phr.) 正處於……之中、深陷於"
+        },
+        {
+          "start": 9.92,
+          "end": 13.38,
+          "en": "when we look back and say, \"Oh, this was so awful,\"",
+          "zh": "回頭看並感嘆「天啊，這段日子真的太糟了」的時候，",
+          "vocab": "look BACK (on) (phr.) 回顧、回首過去"
+        },
+        {
+          "start": 13.48,
+          "end": 19.2,
+          "en": "it can feel like this is permanent because that feeling feels permanent.",
+          "zh": "很容易誤以為這一切將永無止境，只因為當下那種感受看起來像是永恆的。",
+          "vocab": "PER-ma-nent (adj.) 永久的、長期不變的"
+        },
+        {
+          "start": 19.34,
+          "end": 21.38,
+          "en": "But we know it's not permanent.",
+          "zh": "但我們心裡清楚，這不會是永遠的。",
+          "vocab": ""
+        },
+        {
+          "start": 21.5,
+          "end": 25.88,
+          "en": "If you think about it, your feeling has never lasted forever.",
+          "zh": "仔細想想，你的任何情緒從來沒有永遠持續過。",
+          "vocab": "LAST for-EV-er (phr.) 永遠持續下去（表「持續多久」應用動詞 last，而非 continue）"
+        },
+        {
+          "start": 26.1,
+          "end": 27.72,
+          "en": "Everything changes all the time.",
+          "zh": "世事無時無刻都在變動。",
+          "vocab": ""
+        },
+        {
+          "start": 27.76,
+          "end": 34.16,
+          "en": "Change is hard a lot of times because good things change, often go away,",
+          "zh": "改變之所以常常讓人難受，是因為美好的事物會變、甚至消逝，",
+          "vocab": ""
+        },
+        {
+          "start": 34.2,
+          "end": 39.8,
+          "en": "but change is also great because the bad things also change, you know.",
+          "zh": "但改變同時也很棒，因為糟糕的事同樣也會過去，你知道嗎。",
+          "vocab": ""
+        },
+        {
+          "start": 39.8,
+          "end": 42.6,
+          "en": "So just remember that, that it is going to change.",
+          "zh": "所以請一定要記住，這一切終究會迎來轉變。",
+          "vocab": ""
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "in the midst of",
+          "pos": "phr.",
+          "zh": "正處於……之中、身陷……當下",
+          "note": "比 'in the middle of' 更有畫面感與感染力，極適合在組織轉型、危機應變或鼓舞團隊士氣時使用。Ex: Even in the midst of a tough reorg, we need to keep our focus squarely on customers."
+        },
+        {
+          "word": "incredibly",
+          "pos": "adv.",
+          "zh": "極其、非常、令人難以置信地",
+          "note": "重音 in-CRED-i-bly｜取代過度使用的 'very'，在表達深度同理心或高度肯定團隊表現時更有說服力。Ex: The engineering team showed incredibly strong resilience during the outage."
+        },
+        {
+          "word": "look back (on)",
+          "pos": "phr.",
+          "zh": "回顧、回首過去",
+          "note": "比 'think about the past' 更自然道地，常用於年底復盤、專案回顧（retrospective）或全體會議演講。Ex: When we look back on this quarter, we'll see it as the turning point."
+        },
+        {
+          "word": "permanent",
+          "pos": "adj.",
+          "zh": "永久的、長期結構性的",
+          "note": "重音 PER-ma-nent｜取代繞口的 'stay the same forever'，管理層極常用來區分「短期週期波動（cyclical/temporary）」與「長期結構變化（permanent）」。Ex: This margin pressure is cyclical, not permanent."
+        },
+        {
+          "word": "last forever",
+          "pos": "phr.",
+          "zh": "永遠持續、天長地久",
+          "note": "重音 LAST for-EV-er｜簡短有力的母語搭配（注意英文表示狀態「維持多久」用動詞 last，避免中式英文的 'continue forever'），適合提醒團隊順境與逆境皆有週期。Ex: No competitive moat lasts forever unless we keep innovating."
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "When we're in the midst of [a hard time/transition], it can feel like...",
+          "zh": "當我們正身處 [低潮／轉型期] 時，很容易覺得……",
+          "usage": "先同理對方當下的盲點與壓力再轉折，是高情商領導者在逆境溝通時的絕佳起手式。"
+        },
+        {
+          "phrase": "If you think about it, [perspective shift]...",
+          "zh": "仔細想想，其實 [觀點轉換]……",
+          "usage": "柔和地把聽眾從情緒拉回理性視角，既具說服力又不會顯得說教或強硬。"
+        },
+        {
+          "phrase": "[X] is hard because [downside], but [X] is also great because [upside].",
+          "zh": "[X] 很困難是因為 [負面]，但 [X] 同時也很棒是因為 [正面]。",
+          "usage": "一體兩面的對比重新框架（reframing），極適合用來正面詮釋組織變革、技術轉型或市場波動。"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "video_id": "MsMvXGL_qhY",
+      "channel_id": "UClAFm6uRXTKplgzfw7FN1yA",
+      "channel_title": "Founder Talks Clips",
+      "title": "Instinct founder Noah Shinn on AI assistants | Interview clip #shorts",
+      "duration_sec": 36,
+      "published": "2026-12-20T18:39:14Z",
+      "source_type": "discovery_search",
+      "source_topic": "tech_ai",
+      "conv_score": 8.0,
+      "conv_reason": "創辦人訪談｜文字AI助理產品談",
+      "is_top15": true,
+      "is_top10": true,
+      "top15_rank": 5,
+      "top15_score": 9.0,
+      "top15_reason": "AI創辦人談介面演進，科技觀點清晰句型實用",
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.48,
+          "en": "I think sign of success would be you don't need to open a website, you don't need to open an app.",
+          "zh": "我認為成功的指標就是：你不需要打開任何網站，也不需要點開任何 App。",
+          "vocab": "a SIGN of suc-CESS (phr.) 成功的象徵／指標"
+        },
+        {
+          "start": 4.64,
+          "end": 11.94,
+          "en": "I think it's been a flaw of the last few decades that the majority of our time, of our days,",
+          "zh": "我覺得過去這幾十年一直有個根本缺陷，就是我們絕大多數的時間、每一天的生活，",
+          "vocab": "FLAW (n.) 根本缺陷、設計敗筆"
+        },
+        {
+          "start": 12.08,
+          "end": 17.22,
+          "en": "is spent scrolling through websites and clicking through applications to do things.",
+          "zh": "都耗在滑網頁、一層層點應用程式，只為了把事情辦完。",
+          "vocab": "SCROLL through (phr.) 滑動翻找；CLICK through (phr.) 層層點擊操作"
+        },
+        {
+          "start": 17.54,
+          "end": 20.3,
+          "en": "Why did we even have websites and apps in the first place?",
+          "zh": "我們當初到底為什麼需要網站跟 App？",
+          "vocab": "in the FIRST place (phr.) 當初、一開始（追問本質）"
+        },
+        {
+          "start": 20.3,
+          "end": 22.77,
+          "en": "It's an interface to allow people to do things,",
+          "zh": "它們說穿了只是讓人把事情辦妥的介面而已，",
+          "vocab": "IN-ter-face (n.) 介面、互動媒介層"
+        },
+        {
+          "start": 22.77,
+          "end": 26.68,
+          "en": "and if there's something new that is able to do exactly that action,",
+          "zh": "所以如果有某種新工具能直接完成一模一樣的動作，",
+          "vocab": ""
+        },
+        {
+          "start": 26.68,
+          "end": 33.88,
+          "en": "then all of this time spent on screens and using websites and applications that we barely know how to use today,",
+          "zh": "那麼所有這些花在盯螢幕、操作網站跟各類我們其實只懂皮毛的軟體的時間，",
+          "vocab": "BARE-ly know how to (phr.) 幾乎不太會用、只懂皮毛"
+        },
+        {
+          "start": 33.98,
+          "end": 35.8,
+          "en": "I think will just come down.",
+          "zh": "我想自然就會大幅降下來。",
+          "vocab": "come DOWN (phr.) 降下來、大幅縮減"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "a sign of success",
+          "pos": "phr.",
+          "zh": "成功的象徵／指標",
+          "note": "重音 a SIGN of suc-CESS｜Conversational executive upgrade over rigid 'KPI' or 'success metric' when painting product vision. Example: \"For our AI assistant, the clearest sign of success is zero manual follow-ups.\""
+        },
+        {
+          "word": "flaw",
+          "pos": "n.",
+          "zh": "根本缺陷、設計敗筆",
+          "note": "Sharper and more authoritative than 'problem' or 'weakness' when critiquing an industry paradigm. Example: \"The biggest flaw in legacy ERP tools is forcing humans to act as data-entry clerks.\""
+        },
+        {
+          "word": "scroll through",
+          "pos": "phr.",
+          "zh": "滑動瀏覽、翻找",
+          "note": "Vivid UI action verb replacing generic 'read' or 'look at' to highlight workflow friction. Example: \"Managers shouldn't have to scroll through fifty Slack threads to spot a blocker.\""
+        },
+        {
+          "word": "click through",
+          "pos": "phr.",
+          "zh": "層層點擊操作",
+          "note": "Conveys tedious multi-step UI navigation better than neutral 'use' or 'operate'. Example: \"Nobody wants to click through six screens just to approve a simple purchase order.\""
+        },
+        {
+          "word": "in the first place",
+          "pos": "phr.",
+          "zh": "當初、一開始（追問初衷）",
+          "note": "High-leverage first-principles phrase upgrading flat 'originally'. Example: \"Before we refactor this service, let's check why it existed in the first place.\""
+        },
+        {
+          "word": "interface",
+          "pos": "n.",
+          "zh": "介面、互動媒介",
+          "note": "重音 IN-ter-face｜Reframes software products as replaceable interaction layers rather than the end goal. Example: \"Voice and text are turning into the primary interface for enterprise software.\""
+        },
+        {
+          "word": "barely know how to",
+          "pos": "phr.",
+          "zh": "幾乎不會用、只懂皮毛",
+          "note": "重音 BARE-ly know how to｜Crisp idiomatic chunk upgrading wordy 'almost don't know how to' to spotlight bloated software complexity. Example: \"We're paying enterprise seats for tools most teams barely know how to navigate.\""
+        },
+        {
+          "word": "come down",
+          "pos": "phr.",
+          "zh": "降下來、大幅減少",
+          "note": "Natural spoken upgrade over textbook 'decrease' or 'decline' when discussing costs, latency, or time spent. Example: \"Once caching lands, our inference costs should come down pretty quickly.\""
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "I think a sign of success would be [concrete user outcome].",
+          "zh": "「我認為成功的指標，會是［具體的使用者體驗結果］。」",
+          "usage": "適合在團隊對齊目標或對外介紹產品願景時，用具體畫面取代冰冷數字來定義北極星目標。"
+        },
+        {
+          "phrase": "Why did we even have [X] in the first place?",
+          "zh": "「我們當初到底為什麼需要 [X]？」",
+          "usage": "經典的第一性原理（first-principles）提問句，能在策略討論中跳脫慣性思維、直指本質。"
+        },
+        {
+          "phrase": "I think it's been a flaw of the last [period] that...",
+          "zh": "「我覺得過去這段時間以來一直有個根本缺陷，就是⋯⋯」",
+          "usage": "具說服力的破題鋪陳句，用來指出既有產業範式的痛點，順理成章引出顛覆式解法。"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "video_id": "uKsuxlgvNVY",
+      "channel_id": "UC4QBHK32zckCVflVnA900Jw",
+      "channel_title": "Stephen Petro",
+      "title": "The Question Einstein Thought Mattered More Than Getting the Right Answer",
+      "duration_sec": 113,
+      "published": "2026-12-20T12:42:20Z",
+      "source_type": "discovery_search",
+      "source_topic": "negotiation",
+      "conv_score": 8.0,
+      "conv_reason": "觀點獨白｜提出好問題的思考框架",
+      "is_top15": true,
+      "is_top10": true,
+      "top15_rank": 3,
+      "top15_score": 9.2,
+      "top15_reason": "愛因斯坦技術倫理敘事，發音清晰、篇幅適中",
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.96,
+          "en": "In 1931, Albert Einstein told students at Caltech that the most important thing about their technical work",
+          "zh": "1931 年，愛因斯坦在加州理工學院告訴學生們，他們所做的技術工作最關鍵的一點，",
+          "vocab": ""
+        },
+        {
+          "start": 5.96,
+          "end": 9.06,
+          "en": "was what it would ultimately do to other people.",
+          "zh": "在於它最終會對其他人造成什麼影響。",
+          "vocab": "UL-ti-mate-ly (adv.) 最終、歸根究柢"
+        },
+        {
+          "start": 9.06,
+          "end": 13.42,
+          "en": "Never forget this, he told them, in the midst of your diagrams and equations.",
+          "zh": "他告誡他們：就算埋首在各種圖表與方程式之中，也千萬別忘了這一點。",
+          "vocab": "in the MIDST of (phr.) 在⋯⋯之中；e-QUA-tion (n.) 方程式"
+        },
+        {
+          "start": 13.52,
+          "end": 16.48,
+          "en": "You see, we remember Einstein for his equations and theories,",
+          "zh": "你看，我們之所以記得愛因斯坦，是因為他的方程式和理論，",
+          "vocab": ""
+        },
+        {
+          "start": 16.48,
+          "end": 21.42,
+          "en": "but we often pay far less attention to what he thought they were actually for in the first place.",
+          "zh": "卻往往很少去關注：在他眼裡，這些研究一開始究竟是為了什麼而存在。",
+          "vocab": "in the FIRST place (phr.) 一開始、原本、歸根究柢"
+        },
+        {
+          "start": 21.42,
+          "end": 28.96,
+          "en": "In a 1936 address on education, Einstein argued that schools should produce people who can think and act for themselves",
+          "zh": "在 1936 年一場關於教育的演說中，愛因斯坦主張，學校應該培養出能夠獨立思考與行動的人，",
+          "vocab": "ad-DRESS (n.) 正式演說、致詞；think for one-SELF (phr.) 獨立思考"
+        },
+        {
+          "start": 28.96,
+          "end": 33.13,
+          "en": "while also taking responsibility for the community they live in.",
+          "zh": "同時也願意為自己所處的社群承擔責任。",
+          "vocab": "take re-spon-si-BIL-i-ty for (phr.) 為⋯⋯承擔責任"
+        },
+        {
+          "start": 33.13,
+          "end": 38.87,
+          "en": "He wanted students to develop their own judgment precisely because other people would have to live with what they did with it.",
+          "zh": "他希望學生培養出自己的判斷力，正因為別人得承受他們所作所為帶來的後果。",
+          "vocab": "JUDG-ment (n.) 判斷力；pre-CISE-ly because (phr.) 正是因為；LIVE with (phr. v.) 承受、接受（後果）"
+        },
+        {
+          "start": 38.87,
+          "end": 41.58,
+          "en": "And he took that distinction into politics.",
+          "zh": "而他也把這層區分帶進了對政治的思考。",
+          "vocab": "dis-TINC-tion (n.) 區別、界線"
+        },
+        {
+          "start": 41.62,
+          "end": 48.66,
+          "en": "In his 1949 essay, \"Why Socialism?\", Einstein argued for organizing the economy around human needs.",
+          "zh": "在他 1949 年的文章《為什麼要社會主義？》裡，愛因斯坦主張應該以人的需求為核心來規劃經濟。",
+          "vocab": "AR-gue for (phr. v.) 主張、倡議；OR-ga-nize ... a-ROUND (phr.) 以⋯⋯為核心來規劃"
+        },
+        {
+          "start": 48.66,
+          "end": 54.88,
+          "en": "But he also asked how you could do that without giving a bureaucracy so much power that people lost their freedom.",
+          "zh": "但同時他也追問，你要怎麼做到這一點，卻又不至於讓官僚體系握有過大權力，最後剝奪了人民的自由。",
+          "vocab": "bu-REAU-cra-cy (n.) 官僚體制、科層制度"
+        },
+        {
+          "start": 54.88,
+          "end": 58.7,
+          "en": "And to be clear, you don't have to agree with Einstein's politics to see the point here.",
+          "zh": "說清楚一點，你不需要認同愛因斯坦的政治立場，也能看懂這裡的重點。",
+          "vocab": "to be CLEAR (phr.) 說清楚一點、明確地說"
+        },
+        {
+          "start": 58.7,
+          "end": 61.58,
+          "en": "Figuring out how to organize an economy",
+          "zh": "搞懂怎麼規劃一套經濟體系，",
+          "vocab": ""
+        },
+        {
+          "start": 61.58,
+          "end": 67.75,
+          "en": "doesn't settle what you want that economy to do or what you're unwilling to sacrifice to get there.",
+          "zh": "並無法替你拍板你希望它達成什麼目標，也無法決定為了走到那一步，有哪些底線是你絕不願犧牲的。",
+          "vocab": "SET-tle (v.) 定論、拍板定案；SAC-ri-fice (v.) 犧牲、割捨"
+        },
+        {
+          "start": 67.75,
+          "end": 74.1,
+          "en": "And that's what Harvard psychologist Howard Gardner calls the ethical mind in his book, 5 Minds for the Future.",
+          "zh": "這正是哈佛心理學家霍華德・嘉德納在《邁向未來的五種心智》一書中所稱的「倫理心智」。",
+          "vocab": "ETH-i-cal mind (n. phr.) 倫理心智"
+        },
+        {
+          "start": 74.16,
+          "end": 79.38,
+          "en": "Technical knowledge matters because it tells us what's possible, what's likely to work, and what might go wrong.",
+          "zh": "專業技術知識很重要，因為它告訴我們什麼做得到、什麼行得通，以及哪裡可能會出錯。",
+          "vocab": ""
+        },
+        {
+          "start": 79.38,
+          "end": 85.3,
+          "en": "Okay, but none of those answers can decide what's worth pursuing or who should bear the cost.",
+          "zh": "沒錯，但這些答案沒有一個能替你決定：什麼才值得追求，又該由誰來承擔代價。",
+          "vocab": "worth pur-SU-ing (phr.) 值得追求的；bear the COST (phr.) 承擔代價、吸收成本"
+        },
+        {
+          "start": 85.3,
+          "end": 91.62,
+          "en": "So whatever you're learning to do well, ask yourself: What do I want to make possible with this skill?",
+          "zh": "所以不管你現在正專注精進哪一項本領，都問問自己：我想用這項技能成就什麼可能？",
+          "vocab": ""
+        },
+        {
+          "start": 91.62,
+          "end": 96.48,
+          "en": "Who stands to benefit? And what would make me refuse to use it even if I knew it would work?",
+          "zh": "誰會因此受惠？又有什麼底線，會讓我明知道這招有效，卻依然選擇拒絕使用？",
+          "vocab": "stand to BEN-e-fit (phr.) 有望獲益、將成為受益者"
+        },
+        {
+          "start": 96.48,
+          "end": 102.92,
+          "en": "After all, the better you get at solving technical problems, the more power you have to act on your answers.",
+          "zh": "畢竟，你解決技術問題的能力越強，你就越有能力把你的答案付諸實現。",
+          "vocab": "ACT on (phr. v.) 根據⋯⋯採取行動、付諸實踐"
+        },
+        {
+          "start": 102.94,
+          "end": 105.26,
+          "en": "And that makes it more important, not less,",
+          "zh": "而這只會讓以下這個問題變得更重要，而不是更次要：",
+          "vocab": ""
+        },
+        {
+          "start": 105.28,
+          "end": 112.18,
+          "en": "to ask what the project or solution you're working on is ultimately for and whom it will benefit or harm.",
+          "zh": "你正在推動的專案或解決方案，終究是為了什麼？又會造福誰、傷害誰？",
+          "vocab": "UL-ti-mate-ly (adv.) 終究、歸根究柢"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "ultimately",
+          "pos": "adv.",
+          "zh": "歸根究柢、最終",
+          "note": "重音 UL-ti-mate-ly｜比平淡的 finally 或 in the end 更能拉高層次、直指本質與長遠後果。Example: Ultimately, our architecture choices have to serve customer reliability, not internal elegance."
+        },
+        {
+          "word": "in the midst of",
+          "pos": "phr.",
+          "zh": "在⋯⋯之中、正值⋯⋯當下",
+          "note": "比 during 或 in the middle of 更精煉有力，適合形容在高壓或繁忙中仍保持清醒。Example: Even in the midst of a tight tape-out schedule, we can't lose sight of maintainability."
+        },
+        {
+          "word": "in the first place",
+          "pos": "phr.",
+          "zh": "一開始、原本、歸根究柢",
+          "note": "會議中把討論拉回「初衷／第一性原理」的利器，比 originally 更有追問力道。Example: Before optimizing this pipeline, let's verify why we built it in the first place."
+        },
+        {
+          "word": "address",
+          "pos": "n.",
+          "zh": "正式演說、致詞",
+          "note": "重音 ad-DRESS / AD-dress｜作「演講」用時比 speech 更莊重，常指領袖或學者的重要公開發表（美式常重讀第一音節 AD-dress，英式多讀 ad-DRESS）。Example: In his keynote address, the CEO laid out the next five years of AI infrastructure."
+        },
+        {
+          "word": "live with",
+          "pos": "phr. v.",
+          "zh": "承受、接受（難以改變的後果或取捨）",
+          "note": "高階決策場合極常用的動詞片語，比 accept 更具體表達「得長期承擔這個決定帶來的代價」。Example: Before locking the API contract, ask whether we can live with those constraints for five years."
+        },
+        {
+          "word": "bureaucracy",
+          "pos": "n.",
+          "zh": "官僚體制、繁瑣的科層流程",
+          "note": "重音 bu-REAU-cra-cy｜比抽象的 complex rules 更精準指出「權力集中與層層審批導致的組織僵化」。Example: As the org scales, we need guardrails without turning engineering into a bureaucracy."
+        },
+        {
+          "word": "settle",
+          "pos": "v.",
+          "zh": "解決、定論、拍板定案",
+          "note": "重音 SET-tle｜比 decide 或 fully answer 更有「塵埃落定、蓋棺論定」的果斷感。Example: Benchmarking the latency won't settle the product question on its own."
+        },
+        {
+          "word": "bear the cost",
+          "pos": "phr.",
+          "zh": "承擔代價、吸收成本",
+          "note": "高階商業與決策常用搭配詞，比 pay the price 更冷靜客觀，涵蓋財務、技術債與社會代價。Example: If we cut corners on validation now, downstream teams will bear the cost for years."
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "And to be clear, you don't have to agree with [X] to see the point here.",
+          "zh": "說清楚一點，你不必認同⋯⋯，也能看懂這裡的核心論點。",
+          "usage": "在討論敏感或具爭議性的案例時，先把立場抽離、聚焦到共同原則，非常適合高階跨部門溝通。"
+        },
+        {
+          "phrase": "Figuring out how to [X] doesn't settle what you want [X] to do—or what you're unwilling to sacrifice to get there.",
+          "zh": "搞懂怎麼做⋯⋯，並無法替你拍板你希望它達成什麼目標，也無法決定有哪些底線你不願犧牲。",
+          "usage": "用來區分「技術可行性（how）」與「戰略取捨／價值底線（why & tradeoffs）」的經典領導力句型。"
+        },
+        {
+          "phrase": "The better you get at [X], the more [Y] you have—and that makes it more important, not less, to ask [Z].",
+          "zh": "你越擅長⋯⋯，就越擁有⋯⋯——而這只會讓追問⋯⋯變得更重要，而非更次要。",
+          "usage": "用於提醒頂尖技術團隊：能力與影響力越大，越不能省去對目標與後果的反思。"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "video_id": "45cEHsC4QhY",
+      "channel_id": "UCDvkU-7BBDmX9jAfltiAawg",
+      "channel_title": "QuipYard",
+      "title": "How Quickly People Trust Instinct With Payments #podcast #shorts",
+      "duration_sec": 27,
+      "published": "2026-12-19T17:27:59Z",
+      "source_type": "discovery_search",
+      "source_topic": "tech_ai",
+      "conv_score": 8.0,
+      "conv_reason": "創辦人訪談｜AI支付的信任建立",
+      "is_top15": true,
+      "is_top10": true,
+      "top15_rank": 8,
+      "top15_score": 8.4,
+      "top15_reason": "產品信任與轉換率解析，商務語調俐落精準",
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.48,
+          "en": "The average time to connect a credit card to Instinct, or give access to the personal credit card,",
+          "zh": "使用者將信用卡綁定到 Instinct，也就是授權個人信用卡存取權限的平均時間，",
+          "vocab": "give AC-cess to (phr.) 開放存取、授權使用（正式企業安全語境常用 grant access to）"
+        },
+        {
+          "start": 4.48,
+          "end": 8.64,
+          "en": "is coming down from—I believe it was 15 days a few months ago—to now two days.",
+          "zh": "已經從幾個月前的大約十五天，大幅縮短到現在的兩天。",
+          "vocab": "come DOWN from X to Y (phr.) 從 X 下降／縮短至 Y"
+        },
+        {
+          "start": 8.76,
+          "end": 10.66,
+          "en": "And that curve is trust building,",
+          "zh": "而這條下降曲線，代表信任正在逐步建立，",
+          "vocab": "CURVE (n.) 趨勢曲線、變化軌跡；TRUST build-ing (n.) 信任累積"
+        },
+        {
+          "start": 10.66,
+          "end": 15.72,
+          "en": "not just through an onboarding experience that makes it very clear what is possible, not possible.",
+          "zh": "這不只是靠新手導入體驗，把系統能做與不能做的界線講得非常清楚。",
+          "vocab": "ON-board-ing ex-PE-ri-ence (n.) 新手導入體驗、用戶引導流程"
+        },
+        {
+          "start": 15.74,
+          "end": 18.06,
+          "en": "With our controls, they can revoke it at any moment.",
+          "zh": "透過我們的權限控管機制，他們隨時都能撤銷授權。",
+          "vocab": "con-TROLS (n.) 控管機制；re-VOKE (v.) 撤銷、收回（權限）"
+        },
+        {
+          "start": 18.06,
+          "end": 19.78,
+          "en": "And then really delivering on the value.",
+          "zh": "接著，關鍵在於真正兌現產品價值。",
+          "vocab": "de-LIV-er on (phr.) 兌現、落實（承諾或價值）"
+        },
+        {
+          "start": 19.78,
+          "end": 21.88,
+          "en": "If you connect a credit card, here's why it's valuable.",
+          "zh": "一旦你綁定信用卡，這就是它帶來的實質好處。",
+          "vocab": ""
+        },
+        {
+          "start": 21.92,
+          "end": 23.98,
+          "en": "Here are the areas where you can spend.",
+          "zh": "這些是你可以拿來消費的場景。",
+          "vocab": ""
+        },
+        {
+          "start": 23.98,
+          "end": 27.0,
+          "en": "Here's how Instinct can help you to even save more money.",
+          "zh": "這也是 Instinct 如何進一步幫你省下更多錢的方式。",
+          "vocab": ""
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "come down from X to Y",
+          "pos": "phr.",
+          "zh": "從 X 降至／縮短至 Y",
+          "note": "比書面化的 'decrease from X to Y' 更自然流暢，口頭報告延遲、成本或轉換天數下降時必備。Ex: Our average latency came down from 800 milliseconds to under 120."
+        },
+        {
+          "word": "curve",
+          "pos": "n.",
+          "zh": "趨勢曲線、變化軌跡",
+          "note": "高階主管解讀數據背後意涵的精準用語，取代平淡的 'trend line'，常用於採用率、信任度或成本曲線。Ex: That adoption curve shows enterprise teams are moving from pilots into production."
+        },
+        {
+          "word": "onboarding experience",
+          "pos": "n.",
+          "zh": "新手導入體驗、用戶引導流程",
+          "note": "重音 ON-board-ing ex-PE-ri-ence｜SaaS 與 AI 產品討論轉換率與留存的核心詞彙，涵蓋註冊到首次感受到產品價值的完整體驗。Ex: A frictionless onboarding experience cut our first-week drop-off rate in half."
+        },
+        {
+          "word": "controls",
+          "pos": "n.",
+          "zh": "控管機制、安全與權限設定（常用複數）",
+          "note": "重音 con-TROLS｜談論 AI Agent、企業安全或合規治理時，比 'settings' 更顯專業與嚴謹（常見搭配 granular controls / guardrails and controls）。Ex: Enterprise customers won't deploy autonomous agents without granular controls."
+        },
+        {
+          "word": "revoke",
+          "pos": "v.",
+          "zh": "撤銷、收回（權限、憑證、授權）",
+          "note": "重音 re-VOKE｜取代口語鬆散的 'cancel permission' 或 'take back access'，是資安、IAM 與 API 權限管理的標準動詞。Ex: Admins can revoke API keys instantly if they detect anomalous traffic."
+        },
+        {
+          "word": "deliver on",
+          "pos": "phr.",
+          "zh": "兌現、確實達成（價值、承諾、目標）",
+          "note": "重音 de-LIV-er on｜比 'provide value' 更有執行力與當責感，強調說到做到（常見搭配 deliver on the promise / deliver on the value）。Ex: Hype gets users in the door, but only delivering on the value keeps them."
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "The average time to [action] is coming down from [X] to [Y].",
+          "zh": "完成 [某動作] 的平均時間正從 [X] 縮短到 [Y]。",
+          "usage": "產品成長、營運效率或效能優化簡報中，一句話亮出量化進步的黃金開頭。"
+        },
+        {
+          "phrase": "With our controls, [users] can revoke [access] at any moment.",
+          "zh": "透過我們的控管機制，[使用者] 隨時都能撤銷 [授權]。",
+          "usage": "向企業客戶或投資人消除 AI 安全性與失控疑慮時的強效定心丸句型。"
+        },
+        {
+          "phrase": "Here's why it's valuable. Here are [A]. Here's how [product] can help you [B].",
+          "zh": "這就是它的價值所在：這是 [A]，而這正是 [產品] 幫你達成 [B] 的方式。",
+          "usage": "用三個平行的 'Here's...' 排比拆解產品價值主張，口語節奏極強、聽眾一目了然。"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "video_id": "OpBStXoRBHw",
+      "channel_id": "UCXR8UWPbulq9-px4OhxdhXA",
+      "channel_title": "Sticklish",
+      "title": "His boss said “wrap up”. He started rapping. #Shorts",
+      "duration_sec": 47,
+      "published": "2026-12-19T10:30:38Z",
+      "source_type": "discovery_search",
+      "source_topic": "english_story",
+      "conv_score": 8.0,
+      "conv_reason": "職場英語｜wrap up發音與情境",
+      "is_top15": true,
+      "is_top10": true,
+      "top15_rank": 11,
+      "top15_score": 7.1,
+      "top15_reason": "職場片語雙關短劇，輕鬆易懂但對話偏碎",
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.84,
+          "en": "Okay team, let's wrap up.",
+          "zh": "好了各位，我們來收尾吧。",
+          "vocab": "wrap up (phr.) 收尾、結束會議（w 不發音，連音念成 ra-PUP）"
+        },
+        {
+          "start": 1.88,
+          "end": 6.72,
+          "en": "Rap? Yo, my name is Stix. Yo, he's new and he's cool.",
+          "zh": "饒舌？Yo，我叫 Stix。Yo，他是新來的而且很酷。",
+          "vocab": "rap (v.) 唱饒舌（與 wrap 完全同音 /ræp/，製造諧音笑點）"
+        },
+        {
+          "start": 7.34,
+          "end": 11.86,
+          "en": "No rapping, wrap up. Wrap up? This paper? Like a gift?",
+          "zh": "不是叫你唱饒舌，是說收尾！包起來？把這張紙包起來？像包禮物那樣嗎？",
+          "vocab": "wrap (v.) 包裝、包裹（字面意思為包禮物，與會議用法形成雙關）"
+        },
+        {
+          "start": 12.42,
+          "end": 17.44,
+          "en": "Ah, fine. The meeting's done, yo. Oh, wrap up means finish.",
+          "zh": "唉，好吧，會議結束了，yo。喔！原來 wrap up 就是結束的意思。",
+          "vocab": "be done (phr.) 結束了、搞定了（口語取代正式的 finished）"
+        },
+        {
+          "start": 22.32,
+          "end": 27.56,
+          "en": "Wrap. Wrap. Wrap up. Wrap up.",
+          "zh": "Wrap。Wrap。Wrap up。Wrap up。",
+          "vocab": "wrap up (phr.) 連音練習：/ræp ʌp/ 念成 ra-PUP，重音落在 UP"
+        },
+        {
+          "start": 31.22,
+          "end": 34.12,
+          "en": "Okay, let's wrap up the meeting.",
+          "zh": "好了，我們今天就開到這邊吧。",
+          "vocab": "wrap up the meeting (phr.) 結束會議、為這場會議收尾"
+        },
+        {
+          "start": 38.26,
+          "end": 40.4,
+          "en": "Okay, let's wrap up the meeting.",
+          "zh": "好了，我們今天就開到這邊吧。",
+          "vocab": ""
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "wrap up",
+          "pos": "phr.",
+          "zh": "結束、收尾（會議、專案、討論）",
+          "note": "比生硬的 \"finish\" 或 \"end\" 自然得多；w 不發音，連音讀作 ra-PUP（重音在 up）。Ex: We have five minutes left, so let's wrap up the action items."
+        },
+        {
+          "word": "wrap up the meeting",
+          "pos": "phr.",
+          "zh": "結束會議、為會議收尾",
+          "note": "高階主管主持會議控時必備搭配，比 \"stop the meeting\" 更有主導感且不顯唐突。Ex: Unless there are any blockers, let's wrap up the meeting early."
+        },
+        {
+          "word": "wrap",
+          "pos": "v.",
+          "zh": "包裝、包裹",
+          "note": "字首 w 不發音（/ræp/），與 rap 完全同音；理解本義「打包收好」就能直覺記住 wrap up 的「收尾」延伸義。Ex: Can you wrap this up before the Friday code freeze?"
+        },
+        {
+          "word": "rap",
+          "pos": "v.",
+          "zh": "唱饒舌、說唱",
+          "note": "與 wrap 同音（/ræp/），母語者聽力常靠語境區分，同時注意和 rep（representative 代表，/rɛp/）母音開口度不同。Ex: He joked about rapping when the manager asked to wrap up."
+        },
+        {
+          "word": "be done",
+          "pos": "phr.",
+          "zh": "結束了、完成了、搞定了",
+          "note": "口語中比教科書式的 \"be completed\" 俐落得多，適合快速確認進度或宣布散會。Ex: Alright, we're done with the review—thanks everyone."
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "Okay team, let's wrap up.",
+          "zh": "好了各位，我們來收尾吧。",
+          "usage": "會議時間快到、想禮貌打斷冗長討論並拉回結論時，最自然有力的控場轉折句。"
+        },
+        {
+          "phrase": "Let's wrap up the meeting.",
+          "zh": "我們今天就開到這邊吧。",
+          "usage": "正式宣布結束會議的標準道地說法，也可延伸說 \"Let's wrap this up and give everyone 5 minutes back.\""
+        },
+        {
+          "phrase": "X means Y.",
+          "zh": "X 的意思是 Y。",
+          "usage": "跨文化會議中快速核對專有名詞、縮寫或對方口語片語時，最直接高效的確認句型。"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "video_id": "yAnyIeQHOQc",
+      "channel_id": "UCvDtOJsUC0TmCjWco4GroYQ",
+      "channel_title": "Binaa Roy - The Influential English",
+      "title": "5 tedx talks ✅ to improve communication skills",
+      "duration_sec": 77,
+      "published": "2026-12-20T02:37:25Z",
+      "source_type": "discovery_search",
+      "source_topic": "english_story",
+      "conv_score": 7.5,
+      "conv_reason": "口語教學｜提升溝通力的演講推薦",
+      "is_top15": true,
+      "is_top10": true,
+      "top15_rank": 10,
+      "top15_score": 7.8,
+      "top15_reason": "溝通技巧TED推薦清單，架構清晰但略為制式",
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.76,
+          "en": "5 TED Talks, only 5 days will make you 10 times better in communication.",
+          "zh": "五場 TED 演講，只要花五天，就能讓你的溝通能力提升十倍。",
+          "vocab": ""
+        },
+        {
+          "start": 6.12,
+          "end": 8.92,
+          "en": "Number 1 is \"Think Fast and Talk Smart.\"",
+          "zh": "第一場是《敏捷思考、俐落表達》。",
+          "vocab": "think fast, talk smart (phr.) 敏捷思考、即席精準表達"
+        },
+        {
+          "start": 9.0,
+          "end": 12.74,
+          "en": "Here, you are going to learn how to give clear and short answers,",
+          "zh": "在這場演講裡，你會學到如何給出簡潔明確的回答，",
+          "vocab": ""
+        },
+        {
+          "start": 12.74,
+          "end": 16.44,
+          "en": "and yes, of course, how to handle nervousness while speaking.",
+          "zh": "當然，還有在開口演說時該如何克服緊張感。",
+          "vocab": "handle nervousness (phr.) 駕馭／應對緊張情緒；NER-vous-ness (n.) 緊張感"
+        },
+        {
+          "start": 17.02,
+          "end": 19.42,
+          "en": "Number 2 is \"You Are Contagious.\"",
+          "zh": "第二場是《你其實很有感染力》。",
+          "vocab": "con-TA-gious (adj.) 具感染力的、會渲染他人的"
+        },
+        {
+          "start": 19.68,
+          "end": 25.12,
+          "en": "Here, you are going to learn the importance of body language, your facial expressions, gestures,",
+          "zh": "在這裡，你會學到肢體語言、臉部表情和手勢的重要性，",
+          "vocab": "FA-cial ex-PRES-sion (n.) 臉部表情；GES-ture (n.) 手勢、肢體動作"
+        },
+        {
+          "start": 25.12,
+          "end": 28.62,
+          "en": "and how to influence people around you.",
+          "zh": "以及如何影響身邊的人。",
+          "vocab": "IN-flu-ence (v.) 影響、帶動（重音在第一音節）"
+        },
+        {
+          "start": 28.62,
+          "end": 32.78,
+          "en": "Number 3, \"How to Speak So That People Want to Listen.\"",
+          "zh": "第三場，《如何說話才能讓大家想聽》。",
+          "vocab": ""
+        },
+        {
+          "start": 32.78,
+          "end": 39.92,
+          "en": "Here, you are going to learn how to speak in a way that makes people interested in listening to you.",
+          "zh": "你會在這裡學到如何調整表達方式，讓聽眾真正對你想說的內容感興趣。",
+          "vocab": "in a way that... (phr.) 以某種能達成……效果的方式"
+        },
+        {
+          "start": 39.92,
+          "end": 43.8,
+          "en": "Number 4, \"10 Ways to Have a Better Conversation.\"",
+          "zh": "第四場，《讓對話更深入的十個方法》。",
+          "vocab": ""
+        },
+        {
+          "start": 43.8,
+          "end": 48.4,
+          "en": "Here, you are going to learn how to listen to understand, not just to reply.",
+          "zh": "你會學到如何為了「理解」而傾聽，而不只是急著想回話。",
+          "vocab": "listen to understand (phr.) 帶著理解去傾聽（深度傾聽）"
+        },
+        {
+          "start": 48.4,
+          "end": 53.44,
+          "en": "And number 5, \"110 Techniques of Communication and Public Speaking,\"",
+          "zh": "最後第五場是《溝通與公眾演說的 110 個技巧》，",
+          "vocab": "tech-NIQUE (n.) 技巧、手法（重音在第二音節 -NIQUE，尾音念 /tiːk/）"
+        },
+        {
+          "start": 53.44,
+          "end": 59.3,
+          "en": "where it focuses on how to make speakers engaging, confident, and influential.",
+          "zh": "重點在於如何讓講者抓住聽眾目光、展現自信並發揮影響力。",
+          "vocab": "en-GA-ging (adj.) 引人入勝的、能抓住聽眾的；in-flu-EN-tial (adj.) 有影響力的"
+        },
+        {
+          "start": 59.56,
+          "end": 63.16,
+          "en": "So what are you waiting for? Start watching and practicing,",
+          "zh": "還在等什麼？趕快開始看、開始練習吧！",
+          "vocab": ""
+        },
+        {
+          "start": 63.16,
+          "end": 68.06,
+          "en": "and of course, if you want to learn more, don't forget to follow this channel,",
+          "zh": "當然，如果你想學更多，別忘了追蹤這個頻道，",
+          "vocab": ""
+        },
+        {
+          "start": 68.06,
+          "end": 71.22,
+          "en": "and yes, feel free to reach out. Keep practicing.",
+          "zh": "有需要也歡迎隨時聯繫我，繼續練下去吧！",
+          "vocab": "reach out (phr. v.) 主動聯繫、隨時找我"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "contagious",
+          "pos": "adj.",
+          "zh": "具感染力的、會渲染他人的",
+          "note": "重音 con-TA-gious｜比平淡的 \"affect people's mood\" 更有畫面感，常用於形容領導者的氣場、情緒或團隊動能的擴散。Ex: A leader's calm energy is contagious during an outage."
+        },
+        {
+          "word": "engaging",
+          "pos": "adj.",
+          "zh": "引人入勝的、能抓住聽眾注意力的",
+          "note": "重音 en-GA-ging｜取代基礎字 \"interesting\"，在評價簡報、講者台風或產品 demo 時更精準專業。Ex: Her keynote was super engaging from the very first slide."
+        },
+        {
+          "word": "influential",
+          "pos": "adj.",
+          "zh": "有影響力的、具說服力的",
+          "note": "重音 in-flu-EN-tial｜比 \"powerful\" 更適合描述跨團隊協作中的軟實力與號召力；注意名詞/動詞 IN-flu-ence 重音在第一音節，但形容詞重音移到 -EN-。Ex: He's one of the most influential architects in the org."
+        },
+        {
+          "word": "handle nervousness",
+          "pos": "phr.",
+          "zh": "駕馭／應對緊張情緒",
+          "note": "重音 HAN-dle NER-vous-ness｜比直譯的 \"control being nervous\" 道地得多；進階主管簡報語境也常用 \"channel your nervousness\"（把緊張轉化為能量）。Ex: Practicing the opening 30 seconds is the best way to handle nervousness before a board review."
+        },
+        {
+          "word": "gesture",
+          "pos": "n.",
+          "zh": "手勢、肢體動作；善意舉動",
+          "note": "重音 GES-ture｜除演說手勢（比 \"hand movement\" 精煉）外，在商務談判與領導場合常指「表態／善意舉動」（goodwill gesture）。Ex: Use open hand gestures on stage to project confidence."
+        },
+        {
+          "word": "facial expression",
+          "pos": "n.",
+          "zh": "臉部表情",
+          "note": "重音 FA-cial ex-PRES-sion｜談非語言溝通（nonverbal cues）或視訊會議「讀空氣」（reading the room）時的道地搭配，比 \"face look\" 精準得多。Ex: Watch their facial expressions closely when we pitch the revised timeline."
+        },
+        {
+          "word": "reach out",
+          "pos": "phr. v.",
+          "zh": "主動聯繫、隨時找我",
+          "note": "比生硬的 \"contact me\" 更親切自然，是美式職場最常用的溝通邀請語；後面常接 \"to + 人\" 或 \"with + 問題\"。Ex: Feel free to reach out if anything blocks the release."
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "think fast, talk smart",
+          "zh": "敏捷思考、即席精準表達",
+          "usage": "源於史丹佛商學院名師 Matt Abrahams 的經典演講《Think Fast, Talk Smart》，適合用來形容高管在 Q&A、突發危機或即席報告時臨危不亂的反應力。"
+        },
+        {
+          "phrase": "listen to understand, not just to reply",
+          "zh": "為了理解而傾聽，而不只是為了回話",
+          "usage": "適合在 1-on-1、團隊回顧會（retrospective）或跨部門對齊會議中強調深度傾聽與同理心，避免各說各話。"
+        },
+        {
+          "phrase": "speak in a way that makes people...",
+          "zh": "用能讓聽眾……的方式表達",
+          "usage": "給下屬簡報回饋或溝通指導時非常實用的萬用框架，後面可接 feel confident / buy in / stay focused。"
+        },
+        {
+          "phrase": "feel free to reach out",
+          "zh": "有任何需要歡迎隨時找我",
+          "usage": "會議結尾、跨團隊合作開場或信件收尾時展現開放與支持態度的黃金美式職場收尾句。"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "video_id": "wTeihbVcnTs",
+      "channel_id": "UCDszIW9H_NuANBcep2S8yVg",
+      "channel_title": "DailyFeels",
+      "title": "Cristiano Ronaldo Shows What True Leadership Looks Like 🐐❤️",
+      "duration_sec": 30,
+      "published": "2026-12-21T17:23:07Z",
+      "source_type": "discovery_search",
+      "source_topic": "exec_comm",
+      "conv_score": 5.5,
+      "conv_reason": "領導故事｜記者會暖心護航短評",
+      "is_top15": true,
+      "is_top10": true,
+      "top15_rank": 12,
+      "top15_score": 6.2,
+      "top15_reason": "旁白偏多且對話極短，實用口說素材有限",
+      "transcript_source": "mlx_whisper",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.3,
+          "en": "Everyone started laughing when this little boy spoke Portuguese at Cristiano Ronaldo's press conference.",
+          "zh": "當這個小男孩在 C 羅的記者會上講葡萄牙語時，現場所有人都笑了起來。",
+          "vocab": "por-tu-GUESE (n.) 葡萄牙語（重音在最後音節）；PRESS con-fer-ence (n.) 記者會"
+        },
+        {
+          "start": 5.3,
+          "end": 10.68,
+          "en": "But Ronaldo clearly wasn't having it. What he did next showed everyone what true leadership looks like.",
+          "zh": "但 C 羅顯然看不下去。他接下來的舉動，向大家展現了什麼才叫真正的領導風範。",
+          "vocab": "not have it (phr.) 不吃這一套、絕不縱容；LEA-der-ship (n.) 領導風範；what ... looks like (phr.) ……真正的樣貌"
+        },
+        {
+          "start": 15.68,
+          "end": 22.0,
+          "en": "Why they smile? Why?",
+          "zh": "他們在笑什麼？為什麼？",
+          "vocab": ""
+        },
+        {
+          "start": 24.56,
+          "end": 26.78,
+          "en": "You speak good Portuguese.",
+          "zh": "你的葡萄牙語講得很好。",
+          "vocab": ""
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "not have it",
+          "pos": "phr.",
+          "zh": "不買帳、絕不接受、看不下去",
+          "note": "Replaces flat \"did not accept it\" with punchy spoken disapproval. Ex: \"When the vendor tried to slip the schedule again, the VP wasn't having it.\""
+        },
+        {
+          "word": "what ... looks like",
+          "pos": "phr.",
+          "zh": "……具體的樣貌、什麼才叫……",
+          "note": "Replaces stiff textbook \"the definition/example of\" in executive alignment. Ex: \"Before we kick off Q3, let's align on what success looks like.\""
+        },
+        {
+          "word": "press conference",
+          "pos": "n.",
+          "zh": "記者會、媒體發布會",
+          "note": "重音 PRESS con-fer-ence｜Standard media-relations collocation with primary stress on \"press\" (more natural than \"news meeting\"). Ex: \"The CEO unveiled the new roadmap at yesterday's press conference.\""
+        },
+        {
+          "word": "leadership",
+          "pos": "n.",
+          "zh": "領導力、領導風範",
+          "note": "重音 LEA-der-ship｜Pairs naturally with verbs like \"show / demonstrate\" and adjectives like \"true / decisive\" rather than generic \"good\". Ex: \"Taking responsibility during an outage shows true leadership.\""
+        },
+        {
+          "word": "clearly",
+          "pos": "adv.",
+          "zh": "顯然、擺明地",
+          "note": "重音 CLEAR-ly｜Placed right before the verb as a crisp stance adverb, tighter than \"it was obvious that\". Ex: \"The customer clearly wasn't convinced by the preliminary numbers.\""
+        },
+        {
+          "word": "Portuguese",
+          "pos": "n.",
+          "zh": "葡萄牙語",
+          "note": "重音 por-tu-GUESE｜Stress lands on the final syllable (-GUESE), like Japanese and Chinese—a common pronunciation slip in global settings. Ex: \"She opened the São Paulo keynote with a brief greeting in Portuguese.\""
+        }
+      ],
+      "key_phrases": [
+        {
+          "phrase": "[someone] wasn't having it",
+          "zh": "某人絕不買帳／不吃這一套",
+          "usage": "在會議敘事或日常分享中，生動表達某人當場拒絕妥協、不容忍敷衍或失禮行為，例如：\"They tried to brush off the quality issue, but our client wasn't having it.\""
+        },
+        {
+          "phrase": "what [X] looks like",
+          "zh": "……具體長什麼樣子／什麼才叫……",
+          "usage": "高階主管極常使用的聚焦句型，把抽象概念（如 leadership、success、accountability）具象化，例如：\"Let's be clear about what real ownership looks like on this project.\""
+        },
+        {
+          "phrase": "What [someone] did next showed everyone ...",
+          "zh": "某人接下來的舉動，向大家展現了……",
+          "usage": "適合用於 All-hands、簡報開場或案例分享的轉折句型，先拉高聽眾注意力再帶出核心價值，例如：\"What the engineering lead did next showed everyone how we handle a crisis.\""
+        }
+      ]
+    }
+  ]
+}
