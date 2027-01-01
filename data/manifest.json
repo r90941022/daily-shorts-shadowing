@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T22:33:32+08:00",
+  "updated_at": "2027-01-01T22:45:52+08:00",
   "dates": [
+    {
+      "date": "2027-01-02",
+      "video_count": 50,
+      "top15_count": 15,
+      "bilingual_count": 50,
+      "discovery_count": 20,
+      "generated_at": "2027-01-01T22:45:52+08:00"
+    },
     {
       "date": "2027-01-01",
       "video_count": 50,
@@ -104,14 +112,6 @@
       "bilingual_count": 45,
       "discovery_count": 0,
       "generated_at": "2026-12-19T05:22:57+08:00"
-    },
-    {
-      "date": "2026-12-18",
-      "video_count": 50,
-      "top15_count": 15,
-      "bilingual_count": 50,
-      "discovery_count": 0,
-      "generated_at": "2026-12-18T05:19:54+08:00"
     }
   ]
 }
